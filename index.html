@@ -28,7 +28,7 @@ button,input,select{font:inherit;color:inherit}
 .top p{margin:0 0 14px;opacity:.85;font-size:15px}
 .sbox{display:flex;gap:8px;max-width:820px}
 .sbox input{flex:1;height:48px;border:0;border-radius:10px;padding:0 14px;font-size:16px;background:#fff;color:#1d0b0e}
-.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.tools button{height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.45);border-radius:99px;background:transparent;color:#fff;font-weight:600;cursor:pointer}.tools button:hover{background:rgba(255,255,255,.15)}#lstnote{font-size:13px;opacity:.85}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}.tools button{height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.45);border-radius:99px;background:transparent;color:#fff;font-weight:600;cursor:pointer}.tools button:hover{background:rgba(255,255,255,.15)}#lstnote{font-size:13px;opacity:.85}.auth{display:flex;gap:6px;align-items:center;font-size:13px;margin-left:auto}.auth input{height:40px;border-radius:99px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;padding:0 14px;font-size:16px;width:min(220px,60vw)}.auth input::placeholder{color:rgba(255,255,255,.7)}
 .sbox button{height:48px;border:0;border-radius:10px;padding:0 14px;background:rgba(255,255,255,.18);color:#fff;font-weight:600;cursor:pointer}
 </style>
 <header class="top">
@@ -38,7 +38,7 @@ button,input,select{font:inherit;color:inherit}
     <input id="q" type="search" placeholder="Film, yönetmen veya oyuncu ara" autocomplete="off" aria-label="Ara">
     <button id="tg" type="button" aria-expanded="false" aria-controls="flt">Filtreler</button>
   </div>
-  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><span id="lstnote"></span></div>
+  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><span id="lstnote"></span><span id="auth" class="auth"></span></div>
 </header>
 
 <style>
@@ -149,6 +149,7 @@ button,input,select{font:inherit;color:inherit}
   <p><b>Ödül filtresi:</b> Birden fazla ödül seçersen hepsini almış filmler gelir. Ödüller kazanılanları gösterir; festivallerde ana ödülün yanında yan ödüller (jüri özel ödülü, FIPRESCI vb.) de sayılır. Adaylıklar sayılmaz (Oscar adaylığı ayrı seçenek). Altın Ahududu "en kötü film" ödülüdür.</p>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 {
 const CATS_UNUSED={"21":"Yabancı Filmler","20":"Yerli Filmler","40":"Animasyon","121":"Komedi","120":"Korku","119":"Vahşi Batı","39":"Belgesel ve Dini","123":"Eleştirmenlerin Favorisi","96":"Gişe Rekortmenleri","23":"Yeşilçam","60":"Kemal Sunal","80":"4K Marvel","100":"Hint Filmleri","97":"Yılbaşı Filmleri","90":"Kovboy Filmleri","47":"Jackie Chan","89":"Jason Statham","104":"James Bond","105":"Bruce Lee","87":"Yılmaz Güney","116":"Ferdi Tayfur","118":"Van Damme","99":"Tiyatro"};
@@ -264,9 +265,7 @@ function saveProf(){lsSave();refreshMarks();write('P-profil',{fav:PROF.fav||[]})
 function fillLst(){const sel=$('lst'),v=sel.value;sel.querySelectorAll('option[data-l]').forEach(o=>o.remove());[...LISTS].sort((a,b)=>(a[1].c||0)-(b[1].c||0)).forEach(([id,L])=>{const o=document.createElement('option');o.value='L:'+id;o.dataset.l='1';o.textContent='Liste: '+L.name;sel.append(o)});sel.value=v;if(sel.value!==v)sel.value=''}
 fillLst();
 const KEY=new Map();function byKey(k){if(!KEY.size)F.forEach(f=>KEY.set(f.key,f));return KEY.get(k)}
-(async()=>{try{if(!window.claude||!claude.use)return;const db=await claude.use('db'),u=await claude.use('user');const id=u&&await u.id();if(!db||!id){$('lstnote').textContent='Kişisel verilerin yalnızca bu cihazda tutuluyor.';return}
-  DBC=db.collection('data/users/'+id);let first=true;
-  DBC.onSnapshot(s=>{const fs=new Map(),ls=new Map();let pf=null;
+let first=true;const H=s=>{const fs=new Map(),ls=new Map();let pf=null;
     s.docs.forEach(d=>{const x=d.data()||{};if(d.id.startsWith('L-'))ls.set(d.id.slice(2),{name:String(x.name||'Liste'),items:Array.isArray(x.items)?x.items:[],c:x.c||0});else if(d.id==='P-profil')pf={fav:Array.isArray(x.fav)?x.fav:[]};else if(has(x))fs.set(d.id,{s:x.s||'',r:x.r||0,log:Array.isArray(x.log)?x.log:[]})});
     if(first){if(s.metadata.fromCache)return;first=false;
       ST.forEach((v,k)=>{if(!fs.has(k)){fs.set(k,v);setTimeout(()=>persist(k))}});LISTS.forEach((v,k)=>{if(!ls.has(k)){ls.set(k,v);setTimeout(()=>saveList(k))}});
@@ -274,8 +273,21 @@ const KEY=new Map();function byKey(k){if(!KEY.size)F.forEach(f=>KEY.set(f.key,f)
     wq.forEach((_,k)=>{if(k.startsWith('L-')){const i=k.slice(2);if(LISTS.has(i))ls.set(i,LISTS.get(i));else ls.delete(i)}else if(k==='P-profil')pf=PROF;else{if(ST.has(k))fs.set(k,ST.get(k));else fs.delete(k)}});
     PM=null;PC.clear();ST.clear();fs.forEach((v,k)=>ST.set(k,v));LISTS.clear();ls.forEach((v,k)=>LISTS.set(k,v));if(pf)PROF=pf;
     $('lstnote').textContent='';lsSave();fillLst();refreshMarks();if($('lst').value&&F.length)apply();
-    const ae=document.activeElement;if(!$('ov').hidden&&!(ae&&$('sh').contains(ae)&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))&&$('sh')._re)$('sh')._re()},
-  e=>{$('lstnote').textContent='Kişisel verilerin yalnızca bu cihazda tutuluyor.'})}catch(e){}})();
+    const ae=document.activeElement;if(!$('ov').hidden&&!(ae&&$('sh').contains(ae)&&/INPUT|TEXTAREA|SELECT/.test(ae.tagName))&&$('sh')._re)$('sh')._re()};
+const SB=window.supabase?supabase.createClient('https://nzzftbwqjwtfsnbpoxba.supabase.co','sb_publishable_jFX2qwMRr4_76yU53_cSqA_WU9tNEJG'):null;
+const chk=r=>{if(r.error)throw r.error};
+async function sync(){if(!DBC)return;try{const r=await SB.from('user_docs').select('id,data');chk(r);H({docs:r.data.map(x=>({id:x.id,data:()=>x.data})),metadata:{fromCache:false}})}catch(e){$('lstnote').textContent='Eşitlenemedi, değişiklikler bu cihazda.'}}
+function authUI(u){const el=$('auth');if(!SB){el.textContent='';return}
+  if(u){el.innerHTML=`<span>${esc(u.email||'')}</span> <button type="button" id="aout">Çıkış</button>`;$('aout').onclick=async()=>{await SB.auth.signOut()}}
+  else{el.innerHTML=`<input id="aem" type="email" placeholder="E-posta" autocomplete="email"> <button type="button" id="ago">Giriş yap</button>`;
+    $('ago').onclick=async()=>{const em=$('aem').value.trim();if(!/^\S+@\S+\.\S+$/.test(em)){$('aem').focus();return}$('ago').disabled=true;
+      const r=await SB.auth.signInWithOtp({email:em,options:{emailRedirectTo:location.origin+location.pathname}});
+      el.textContent=r.error?'Gönderilemedi: '+r.error.message:'Giriş bağlantısı '+em+' adresine gönderildi. Maildeki bağlantıya tıkla.'}}}
+if(SB){SB.auth.onAuthStateChange((ev,ses)=>{const u=ses&&ses.user;authUI(u);
+  if(u&&(!DBC||ev==='SIGNED_IN')){DBC={doc:id=>({set:o=>SB.from('user_docs').upsert({id,data:o,updated_at:new Date().toISOString()}).then(chk),delete:()=>SB.from('user_docs').delete().eq('id',id).then(chk)})};first=true;$('lstnote').textContent='';sync()}
+  if(!u){DBC=null;$('lstnote').textContent='Giriş yaparsan verilerin tüm cihazlarında eşitlenir.'}});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})}
+else $('lstnote').textContent='Kişisel verilerin yalnızca bu cihazda tutuluyor.';
 
 /* ---- Benzer filmler ---- */
 function similar(f){const sc=new Map();const ds=new Set(f.ds),as=new Set(f.as.slice(0,6)),gs=new Set(f.gs.filter(g=>g!=='Yeşilçam'));
