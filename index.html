@@ -19,6 +19,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-u
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#list.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}#list.gal .f{display:block;padding:0;border:0;background:none}#list.gal .f::before,#list.gal .sc,#list.gal .meta,#list.gal .tags,#list.gal .o{display:none}#list.gal .stub{width:100%;height:auto;aspect-ratio:2/3;border-radius:10px;font-size:28px}#list.gal h3{font-size:13px;margin:6px 2px 0;line-height:1.25}#list.gal .mk{display:block}#list.gal .f:hover .stub{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:600px){#list.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#list.gal .stub{width:100%;height:auto}}
 </style>
 </head>
 <body>
@@ -38,7 +40,7 @@ button,input,select{font:inherit;color:inherit}
     <input id="q" type="search" placeholder="Film, yönetmen veya oyuncu ara" autocomplete="off" aria-label="Ara">
     <button id="tg" type="button" aria-expanded="false" aria-controls="flt">Filtreler</button>
   </div>
-  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><span id="lstnote"></span><span id="auth" class="auth"></span></div>
+  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><button id="gview" type="button" aria-pressed="false">Galeri</button><span id="lstnote"></span><span id="auth" class="auth"></span></div>
 </header>
 
 <style>
@@ -470,6 +472,8 @@ updNote();
   const rows=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));prep(rows);load();apply()})()
  .catch(()=>{$('sub').textContent='Liste yüklenemedi. Sayfayı yenilemeyi dene.'});
 }
+
+(()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
 </script>
 </body>
 </html>
