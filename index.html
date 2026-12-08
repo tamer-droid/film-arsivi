@@ -471,9 +471,9 @@ updNote();
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;$('sub').textContent='Liste yükleniyor… '+(n/1048576).toFixed(1)+' MB'}
   const rows=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));prep(rows);load();apply()})()
  .catch(()=>{$('sub').textContent='Liste yüklenemedi. Sayfayı yenilemeyi dene.'});
+(()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
 }
 
-(()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
 </script>
 </body>
 </html>
