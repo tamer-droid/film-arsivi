@@ -21,6 +21,11 @@ button,input,select{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #list.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}#list.gal .f{display:block;padding:0;border:0;background:none}#list.gal .f::before,#list.gal .sc,#list.gal .meta,#list.gal .tags,#list.gal .o{display:none}#list.gal .stub{width:100%;height:auto;aspect-ratio:2/3;border-radius:10px;font-size:28px}#list.gal h3{font-size:13px;margin:6px 2px 0;line-height:1.25}#list.gal .mk{display:block}#list.gal .f:hover .stub{outline:2px solid var(--red);outline-offset:2px}
 @media(max-width:600px){#list.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#list.gal .stub{width:100%;height:auto}}
+.dprog{display:flex;gap:16px;align-items:center;margin-top:14px;flex-wrap:wrap}.dprog .pt b{font:600 22px Oswald,sans-serif}.dprog .pt div{font-size:13px;color:var(--mut)}
+.strip{display:flex;gap:8px;overflow-x:auto;padding:6px 0 4px;scroll-snap-type:x proximity}.strip .stub{flex:0 0 auto;width:72px;height:108px;font-size:13px;cursor:pointer;scroll-snap-align:start;position:relative}.strip .stub.seen::after{content:"✓";position:absolute;right:4px;top:4px;width:20px;height:20px;border-radius:50%;background:#2e9d5b;color:#fff;font:700 12px/20px Inter,sans-serif;text-align:center}.strip .stub.todo{opacity:.55;filter:grayscale(.6)}.strip .stub.todo:hover{opacity:1;filter:none}
+.sh3{font:600 15px Oswald,sans-serif;margin:14px 0 2px;letter-spacing:.02em}
+.bdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px 10px;margin-top:8px}.bdg button{background:none;border:0;color:inherit;text-align:center;cursor:pointer;padding:0;font:inherit}.bdg button span{display:block;font-size:12.5px;line-height:1.25;margin-top:4px}.bdg button small{display:block;font-size:11.5px;color:var(--mut)}
+.info dl{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:6px 12px;font-size:14px;margin:8px 0}.info dt{color:var(--mut)}.info .wp{font-size:14px;line-height:1.55;white-space:pre-line}.info .src{font-size:12px;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -40,7 +45,7 @@ button,input,select{font:inherit;color:inherit}
     <input id="q" type="search" placeholder="Film, yönetmen veya oyuncu ara" autocomplete="off" aria-label="Ara">
     <button id="tg" type="button" aria-expanded="false" aria-controls="flt">Filtreler</button>
   </div>
-  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><button id="gview" type="button" aria-pressed="false">Galeri</button><span id="lstnote"></span><span id="auth" class="auth"></span></div>
+  <div class="tools"><button id="rnd" type="button">Ne izlesem?</button><button id="sts" type="button">İstatistik</button><button id="prf" type="button">Profilim</button><button id="myl" type="button">Listem</button><button id="bdgb" type="button">Rozetler</button><button id="gview" type="button" aria-pressed="false">Galeri</button><span id="lstnote"></span><span id="auth" class="auth"></span></div>
 </header>
 
 <style>
@@ -78,7 +83,7 @@ button,input,select{font:inherit;color:inherit}
 .f{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:16px;gap:12px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);position:relative}
 .f::before{content:"";position:absolute;left:150px;top:10px;bottom:10px;border-left:2px dashed var(--line)}
 .stub{width:130px;height:195px;background-size:contain;background-repeat:no-repeat;box-shadow:0 2px 8px rgba(0,0,0,.35);background-size:cover;background-position:center;border-radius:8px;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:600 18px/1 Oswald,sans-serif}
-.stub.pst{background-size:cover;background-repeat:no-repeat;background-position:center;color:transparent;background-color:var(--soft)}.stub.pst small{opacity:0}.pbig{display:block;width:min(100%,340px);height:auto;margin:0 auto 14px;border-radius:12px;cursor:zoom-in;box-shadow:0 6px 24px rgba(0,0,0,.45)}.plb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.92);display:grid;place-items:center;cursor:zoom-out}.plb img{max-width:96vw;max-height:94vh;border-radius:8px}
+.stub.hasp{background-size:cover;background-repeat:no-repeat;background-position:center;color:transparent;background-color:var(--soft)}.stub.hasp small{opacity:0}.pbig{display:block;width:min(100%,340px);height:auto;margin:0 auto 14px;border-radius:12px;cursor:zoom-in;box-shadow:0 6px 24px rgba(0,0,0,.45)}.plb{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.92);display:grid;place-items:center;cursor:zoom-out}.plb img{max-width:96vw;max-height:94vh;border-radius:8px}
 .stub small{display:block;font:500 10px Inter,sans-serif;opacity:.85;margin-top:3px}
 .f h3{margin:0;font-size:16px;line-height:1.3;padding-left:6px}
 .f .o{color:var(--mut);font-size:13px;padding-left:6px}.f .en{color:var(--ink);font-style:italic}.crit{display:block;font:500 11px Inter,sans-serif;color:var(--mut);margin-top:4px;white-space:nowrap}.crit b{color:var(--ink);font-weight:600}
@@ -213,7 +218,7 @@ function card(f){
 const TK='8b8d2f587f2d0c6c8f1be74cde2aaaca',IMG='https://image.tmdb.org/t/p/';let PCX={};try{PCX=JSON.parse(localStorage.getItem('filmPst')||'{}')}catch(e){}
 let pq=[],pa=0,psv;const pSave=()=>{clearTimeout(psv);psv=setTimeout(()=>{try{localStorage.setItem('filmPst',JSON.stringify(PCX))}catch(e){}},800)};
 async function pLook(im){if(im in PCX)return PCX[im];try{const r=await fetch(`https://api.themoviedb.org/3/find/${im}?api_key=${TK}&external_source=imdb_id`);if(!r.ok)return null;const j=await r.json();const m=(j.movie_results||[])[0]||(j.tv_results||[])[0];PCX[im]=m&&m.poster_path||'';pSave();return PCX[im]}catch(e){return null}}
-function pSet(el,p){if(p){el.style.backgroundImage=`url("${IMG}w342${p}")`;el.classList.add('pst')}}
+function pSet(el,p){if(p){el.style.backgroundImage=`url("${IMG}w342${p}")`;el.classList.add('hasp')}}
 function pPump(){while(pa<6&&pq.length){const el=pq.shift();pa++;pLook(el.dataset.im).then(p=>{pSet(el,p);pa--;pPump()})}}
 const pIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;pIO.unobserve(e.target);const im=e.target.dataset.im;if(im in PCX)pSet(e.target,PCX[im]);else{pq.push(e.target);pPump()}}),{rootMargin:'300px'}):null;
 function pObs(){if(pIO)document.querySelectorAll('.stub[data-im]:not([data-o])').forEach(el=>{el.dataset.o=1;pIO.observe(el)})}
@@ -321,7 +326,7 @@ function openFilm(f,keepScroll,isRnd){cur=f;if(f.im)pLook(f.im).then(p=>{const i
   ${f.as.length?`<h4>Oyuncular</h4><div class="nb">${nb(f.as,'data-p')}</div>`:''}
   ${(f.fm.length||f.on)?`<h4>Ödüller</h4><div class="tags" style="padding-left:0">${f.fm.map(([n,c])=>`<span class="${n==='Altın Ahududu'?'':'os'}">${c>1?c+' ':''}${esc(n)}</span>`).join('')}${f.on&&!f.osc?`<span>${f.on} Oscar adaylığı</span>`:''}</div>${f.al.length?`<ul class="awl">${f.al.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}`:''}
   ${sim.length?`<h4>Benzer filmler</h4><ul class="sim">${sim.map(g=>`<li><button type="button" data-open="${g.i}"><span>${esc(g.t)}${g.y?' ('+g.y+')':''}</span><small>${g.ir!=null?'IMDb '+g.ir.toFixed(1):''}</small></button></li>`).join('')}</ul>`:''}`;
-  $('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=keepScroll?top:0;sh._rnd=isRnd;sh._re=()=>openFilm(f,true,isRnd)}
+  if(f.im){sh.insertAdjacentHTML('beforeend','<div class="sh3">Künye ve yapım</div><div class="info" id="finfo"><p class="src">Yükleniyor…</p></div>');setTimeout(()=>fillInfo(f))}$('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=keepScroll?top:0;sh._rnd=isRnd;sh._re=()=>openFilm(f,true,isRnd)}
 function closeSheet(){$('ov').hidden=true;document.body.style.overflow='';cur=null;$('sh')._re=null}
 function fmtD(d){if(!d)return '';const [y,m,g]=d.split('-');return `${+g} ${['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'][+m-1]||''} ${y}`}
 function newList(name){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);LISTS.set(id,{name,items:[],c:Date.now()});return id}
@@ -413,7 +418,7 @@ function person(){const dn=$('dir').value.trim(),an=$('act').value.trim();const 
   const best=rated.slice().sort((a,b)=>b.ir-a.ir)[0];const w=films.filter(f=>lstOk(f,'w')).length;
   el.innerHTML=`<div class="pr">${role}</div><h2>${esc(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm)}</h2>
   <div class="pst"><div><b>${films.length}</b>film</div>${yrs.length?`<div><b>${Math.min(...yrs)}–${Math.max(...yrs)}</b>yıllar</div>`:''}${avg?`<div><b>${avg.toFixed(1)}</b>ort. IMDb</div>`:''}<div><b>${aw}</b>ödül${osc?` (${osc} Oscar)`:''}</div><div><b>${w}</b>izlediğin</div></div>
-  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>`;el.hidden=false}
+  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>${dn?dirBlock(films[0].ds.find(x=>fold(x)===k)||nm):''}`;el.hidden=false;pObs()}
 
 /* ---- İstatistik ---- */
 function bars(m,n,lab){const a=[...m].sort((x,y)=>lab?0:y[1]-x[1]);const list=lab?a:a.slice(0,n);const mx=Math.max(1,...list.map(x=>x[1]));return `<div class="bars">${list.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${(v/mx*100).toFixed(1)}%"></i><span>${v.toLocaleString('tr')}</span></div>`).join('')}</div>`}
@@ -472,6 +477,54 @@ updNote();
   const rows=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));prep(rows);load();const U=new URLSearchParams(location.search);if(U.get('q')){$('q').value=U.get('q')}apply();const ft=U.get('film');if(ft){const f=byKey(ft);if(f)openFilm(f)}})()
  .catch(()=>{$('sub').textContent='Liste yüklenemedi. Sayfayı yenilemeyi dene.'});
 (()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
+/* ---- Yönetmen ilerlemesi ve rozetler ---- */
+const MINV=5000;
+function dirFilms(nm){const k=fold(nm);const all=F.filter(f=>f.ds.some(x=>fold(x)===k));const big=all.filter(f=>f.iv>=MINV);return (big.length?big:all).sort((a,b)=>(a.y||0)-(b.y||0))}
+function noted(f){const v=ST.get(f.key);return !!(v&&(v.log||[]).some(e=>e.n&&e.n.trim()))}
+function dprog(nm){const fs=dirFilms(nm);const seen=fs.filter(f=>lstOk(f,'w'));return {fs,seen,n:fs.length,w:seen.length,nt:seen.filter(noted).length}}
+function badgeSvg(nm,p,sz){const n=Math.max(p.n,1),R=42,c=50,gap=n>1?Math.min(4,120/n):0,seg=360/n;const pt=a=>{const r=(a-90)*Math.PI/180;return [c+R*Math.cos(r),c+R*Math.sin(r)]};
+  let arcs='';p.fs.forEach((f,i)=>{const a0=i*seg+gap/2,a1=(i+1)*seg-gap/2;const [x0,y0]=pt(a0),[x1,y1]=pt(a1);const w=lstOk(f,'w'),g=w&&noted(f);
+    arcs+=n===1?`<circle cx="50" cy="50" r="${R}" fill="none" stroke="${g?'#e6b94a':w?'var(--red)':'var(--line)'}" stroke-width="9"/>`:`<path d="M${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 ${a1-a0>180?1:0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}" fill="none" stroke="${g?'#e6b94a':w?'var(--red)':'var(--line)'}" stroke-width="9"/>`});
+  const done=p.n&&p.w===p.n,gold=done&&p.nt===p.n;const ini=nm.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+  return `<svg viewBox="0 0 100 100" width="${sz}" height="${sz}" role="img" aria-label="${esc(nm)} ${p.w}/${p.n}">${done?`<circle cx="50" cy="50" r="49" fill="none" stroke="${gold?'#e6b94a':'#2e9d5b'}" stroke-width="2"/>`:''}${arcs}<circle cx="50" cy="50" r="33" fill="${gold?'#3a2e10':done?'#123222':'var(--soft)'}"/><text x="50" y="${done?47:55}" text-anchor="middle" font-family="Oswald,sans-serif" font-size="${done?17:20}" font-weight="600" fill="${done?'#fff':'currentColor'}">${esc(ini)}</text>${done?`<text x="50" y="64" text-anchor="middle" font-size="13" fill="${gold?'#e6b94a':'#5fd08f'}">${gold?'★':'✓'}</text>`:''}</svg>`}
+function mini(f,cls){return `<div class="stub ${cls}" data-fi="${f.i}" ${f.im?`data-im="${esc(f.im)}"`:''} title="${esc(f.t)}${f.y?' ('+f.y+')':''}">${esc((f.o||f.t).split(' ').slice(0,2).map(w=>w[0]).join('').toUpperCase())}<small>${f.y||''}</small></div>`}
+function dirBlock(nm){const p=dprog(nm);if(!p.n)return '';const rest=p.fs.filter(f=>!lstOk(f,'w'));const done=p.w===p.n;
+  return `<div class="dprog">${badgeSvg(nm,p,92)}<div class="pt"><b>${p.w}/${p.n}</b> izledin<div>${done?(p.nt===p.n?'Altın rozet kazandın ★':'Tamamlandı ✓ · Altın rozet için '+(p.n-p.nt)+' filme not yaz'):rest.length+' film kaldı'}${MINV&&p.fs.every(f=>f.iv>=MINV)?' · IMDb’de 5 bin+ oylu filmler':''}</div></div></div>
+  ${p.seen.length?`<div class="sh3">İzlediklerin</div><div class="strip">${p.seen.map(f=>mini(f,'seen')).join('')}</div>`:''}${rest.length?`<div class="sh3">Kalanlar</div><div class="strip">${rest.map(f=>mini(f,'todo')).join('')}</div>`:''}`}
+$('person').addEventListener('click',e=>{const t=e.target.closest('[data-fi]');if(t)openFilm(F[+t.dataset.fi])});
+function badges(){const seenDirs=new Map();ST.forEach((v,k)=>{if(v.s!=='w')return;const f=byKey(k);if(f)f.ds.forEach(d=>seenDirs.set(d,1))});
+  const rows=[...seenDirs.keys()].map(d=>[d,dprog(d)]).filter(([,p])=>p.n>1&&p.w>0);
+  const done=rows.filter(([,p])=>p.w===p.n).sort((a,b)=>b[1].n-a[1].n),go=rows.filter(([,p])=>p.w<p.n).sort((a,b)=>(a[1].n-a[1].w)-(b[1].n-b[1].w)||b[1].w-a[1].w);
+  const pop=new Map();F.forEach(f=>{if(f.iv>=MINV)f.ds.forEach(d=>pop.set(d,(pop.get(d)||0)+f.iv))});const sugg=[...pop].sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(d=>!seenDirs.has(d)).slice(0,12).map(d=>[d,dprog(d)]);
+  const grid=a=>`<div class="bdg">${a.map(([d,p])=>`<button type="button" data-bd="${esc(d)}">${badgeSvg(d,p,96)}<span>${esc(d)}</span><small>${p.w}/${p.n}${p.w<p.n?' · '+(p.n-p.w)+' kaldı':''}</small></button>`).join('')}</div>`;
+  const sh=$('sh');sh.innerHTML=`<button class="x" type="button" data-close aria-label="Kapat">×</button><h2>Rozetlerim</h2>
+  <p class="src">Her halka bir film. İzledikçe kırmızı dolar, filme günlüğünden not yazınca altına döner. Hepsini izleyince rozet tamamlanır ✓, hepsine not yazınca altın olur ★. Sayılan filmler: IMDb’de 5 bin+ oy alanlar.</p>
+  ${done.length?`<div class="sh3">Tamamlananlar (${done.length})</div>${grid(done)}`:''}
+  ${go.length?`<div class="sh3">Devam edenler · bitirmeye en yakın önce</div>${grid(go)}`:'<p>Henüz izlediğin bir film yok. Bir filmi “İzledim” olarak işaretleyince yönetmeninin rozeti burada belirir.</p>'}
+  <div class="sh3">Başlamak için</div>${grid(sugg)}`;
+  $('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;cur=null;sh._re=()=>badges()}
+$('bdgb').addEventListener('click',()=>badges());
+$('sh').addEventListener('click',e=>{const b=e.target.closest('[data-bd]');if(!b)return;$('act').value='';$('dir').value=b.dataset.bd;closeSheet();apply();scrollTo({top:$('person').offsetTop-10,behavior:'smooth'})});
+
+/* ---- Film künyesi: Wikidata + Vikipedi ---- */
+const INF=new Map();
+async function filmInfo(im){if(INF.has(im))return INF.get(im);const p=(async()=>{
+  const q=`SELECT ?p ?vLabel ?tr ?en WHERE { ?f wdt:P345 "${im}" . OPTIONAL{ VALUES ?p {wdt:P915 wdt:P840 wdt:P344 wdt:P86 wdt:P1040 wdt:P462 wdt:P2061 wdt:P272} ?f ?p ?v . } OPTIONAL{?tr schema:about ?f; schema:isPartOf <https://tr.wikipedia.org/>} OPTIONAL{?en schema:about ?f; schema:isPartOf <https://en.wikipedia.org/>} SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en". } }`;
+  const r=await fetch('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q));const j=await r.json();const o={props:{},tr:null,en:null};
+  j.results.bindings.forEach(b=>{if(b.p&&b.vLabel){const k=b.p.value.split('/').pop();(o.props[k]=o.props[k]||new Set()).add(b.vLabel.value)}if(b.tr)o.tr=b.tr.value;if(b.en)o.en=b.en.value});
+  const ttl=u=>decodeURIComponent(u.split('/wiki/')[1]);
+  if(o.tr){try{const s=await (await fetch('https://tr.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(ttl(o.tr)))).json();o.trs=s.extract}catch(e){}}
+  if(o.en){try{const x=await (await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&origin=*&titles='+encodeURIComponent(ttl(o.en)))).json();const pg=Object.values(x.query.pages)[0];const txt=(pg&&pg.extract)||'';
+    const secs=txt.split(/\n(?===+ )/);const want=/^==+ *(Production|Filming|Cinematography|Development|Visual style|Style|Design|Music|Themes|Pre-production|Casting)/i;
+    o.prod=secs.filter(s=>want.test(s)).map(s=>s.replace(/^==+ *(.*?) *==+/,(m,h)=>'【'+h+'】')).join('\n').replace(/\n{2,}/g,'\n').trim()}catch(e){}}
+  return o})();INF.set(im,p);return p}
+async function fillInfo(f){const el=document.getElementById('finfo');if(!el||!f.im)return;let o;try{o=await filmInfo(f.im)}catch(e){el.innerHTML='<p class="src">Künye bilgisi şu an alınamadı.</p>';return}if(cur!==f)return;
+  const L={P915:'Çekim yerleri',P840:'Hikâyenin geçtiği yer',P344:'Görüntü yönetmeni',P86:'Müzik',P1040:'Kurgu',P462:'Renk',P2061:'En-boy oranı',P272:'Yapım şirketi'};
+  const dl=Object.keys(L).filter(k=>o.props[k]).map(k=>`<dt>${L[k]}</dt><dd>${[...o.props[k]].slice(0,8).map(esc).join(', ')}</dd>`).join('');
+  const prod=o.prod?(o.prod.length>2600?o.prod.slice(0,2600).replace(/\s\S*$/,'')+' …':o.prod):'';
+  el.innerHTML=`${dl?`<dl>${dl}</dl>`:''}${o.trs?`<div class="wp">${esc(o.trs)}</div>`:''}${prod?`<div class="sh3">Yapım, çekim ve üslup (İngilizce Vikipedi)</div><div class="wp">${esc(prod)}</div>`:''}
+  <p class="src">${[o.tr?`<a href="${esc(o.tr)}" target="_blank" rel="noopener">Türkçe Vikipedi</a>`:'',o.en?`<a href="${esc(o.en)}" target="_blank" rel="noopener">İngilizce Vikipedi</a>`:'',`<a href="https://www.imdb.com/title/${esc(f.im)}/technical/" target="_blank" rel="noopener">Kamera ve teknik özellikler (IMDb) ↗</a>`].filter(Boolean).join(' · ')} · Metinler Vikipedi’den, CC BY-SA. Künye Wikidata’dan.</p>`}
+
 }
 
 </script>
