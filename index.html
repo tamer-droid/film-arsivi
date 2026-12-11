@@ -526,7 +526,7 @@ async function trSum(title){try{const s=await (await fetch('https://tr.wikipedia
 async function filmInfo(im){if(INF.has(im))return INF.get(im);const p=(async()=>{
   const q=`SELECT ?p ?v ?vLabel ?tr ?en WHERE { ?f wdt:P345 "${im}" . OPTIONAL{ VALUES ?p {wdt:P915 wdt:P840 wdt:P344 wdt:P2061} ?f ?p ?v . } OPTIONAL{?tr schema:about ?f; schema:isPartOf <https://tr.wikipedia.org/>} OPTIONAL{?en schema:about ?f; schema:isPartOf <https://en.wikipedia.org/>} SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en". } }`;
   const j=await (await fetch('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q))).json();const o={props:{},loc:null};
-  j.results.bindings.forEach(b=>{if(b.p&&b.vLabel){const k=b.p.value.split('/').pop();(o.props[k]=o.props[k]||new Set()).add(b.vLabel.value);if(k==='P915'&&!o.loc)o.loc=b.v.value.split('/').pop()}if(b.tr)o.tr=b.tr.value;if(b.en)o.en=b.en.value});
+  j.results.bindings.forEach(b=>{if(b.p&&b.vLabel&&!/^https?:/.test(b.vLabel.value)){const k=b.p.value.split('/').pop();(o.props[k]=o.props[k]||new Set()).add(b.vLabel.value);if(k==='P915'&&!o.loc)o.loc=b.v.value.split('/').pop()}if(b.tr)o.tr=b.tr.value;if(b.en)o.en=b.en.value});
   const ttl=u=>decodeURIComponent(u.split('/wiki/')[1]);
   if(o.tr)o.trs=sents(await trSum(ttl(o.tr)),2);
   if(o.en){try{const e=await enText(ttl(o.en));if(e){const th=secs(e.txt,/Themes|Style|Analysis|Interpretation|Symbolism|Directing|Direction/i).flatMap(paras);const pr=secs(e.txt,/Production|Filming|Cinematography|Development/i).flatMap(paras);o.app=th.length?th:pr;o.appIsTheme=!!th.length}}catch(e){}}
