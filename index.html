@@ -535,10 +535,10 @@ async function filmInfo(im){if(INF.has(im))return INF.get(im);const p=(async()=>
 async function fillInfo(f){const el=document.getElementById('finfo');if(!el||!f.im)return;let o;try{o=await filmInfo(f.im)}catch(e){el.innerHTML='<p class="src">Bilgi şu an alınamadı.</p>';return}if(cur!==f)return;
   const L={P915:'Çekildiği yer',P840:'Geçtiği yer',P344:'Görüntü yönetmeni',P2061:'En-boy oranı'};
   const dl=Object.keys(L).filter(k=>o.props[k]).map(k=>`<dt>${L[k]}</dt><dd>${[...o.props[k]].slice(0,4).map(esc).join(', ')}</dd>`).join('');
-  const app=o.app||[];const first=app[0]?sents(app[0],3):'';
+  const app=o.app||[];const T=(await trf())[f.im];if(cur!==f)return;const first=T?T.x:(app[0]?sents(app[0],3):'');const isT=T?!!T.t:o.appIsTheme;
   el.innerHTML=`${o.trs?`<div class="wp">${esc(o.trs)}</div>`:''}${dl?`<dl>${dl}</dl>`:''}
   ${o.locSum?`<div class="sh3">${esc(o.locName)}</div><div class="wp">${esc(o.locSum)}</div>`:''}
-  ${first?`<div class="sh3">${o.appIsTheme?'Yönetmenin yaklaşımı':'Yapım ve çekim'}</div><div class="wp">${esc(first)}</div>${app.length>1||app[0].length>first.length?`<details class="more"><summary>Devamı</summary><div class="wp">${esc(app.join('\n\n').slice(first.length).trim().slice(0,3000))}</div></details>`:''}`:''}
+  ${first?`<div class="sh3">${isT?'Yönetmenin yaklaşımı':'Yapım ve çekim'}</div><div class="wp">${esc(first)}</div>${T?(app.length?`<details class="more"><summary>Devamı (İngilizce)</summary><div class="wp">${esc(app.join('\n\n').slice(0,3000))}</div></details>`:'')+`<p class="src"><button type="button" class="hata" data-hata="f:${esc(f.im)}">${HATA.includes('f:'+f.im)?'Bildirildi ✓':'Hatalı'}</button></p>`:(app.length>1||app[0].length>first.length?`<details class="more"><summary>Devamı</summary><div class="wp">${esc(app.join('\n\n').slice(first.length).trim().slice(0,3000))}</div></details>`:'')}`:''}
   <p class="src">${[o.tr?`<a href="${esc(o.tr)}" target="_blank" rel="noopener">Vikipedi</a>`:'',o.en?`<a href="${esc(o.en)}" target="_blank" rel="noopener">Wikipedia</a>`:'',`<a href="https://www.imdb.com/title/${esc(f.im)}/technical/" target="_blank" rel="noopener">Kamera ↗</a>`].filter(Boolean).join(' · ')}</p>`}
 async function dirInfo(nm){if(DINF.has(nm))return DINF.get(nm);const p=(async()=>{const o={};
   let e=await enText(nm);if(!e||!/film|director|filmmaker/i.test(e.txt.slice(0,600)))e=await enText(nm+' (director)');if(!e)return o;
@@ -546,6 +546,7 @@ async function dirInfo(nm){if(DINF.has(nm))return DINF.get(nm);const p=(async()=
   const st=[/style|filmmaking|technique|aesthetic|directorial|approach/i,/themes/i,/legacy|influence/i].flatMap(r=>secs(e.txt,r).flatMap(paras));o.style=[...new Set(st)];
   try{const l=await (await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=tr&format=json&origin=*&titles='+encodeURIComponent(e.title))).json();const pg=Object.values(l.query.pages)[0];const t=pg.langlinks&&pg.langlinks[0]&&pg.langlinks[0]['*'];if(t){o.tr='https://tr.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'));o.trs=sents(await trSum(t),2)}}catch(x){}
   return o})();DINF.set(nm,p);return p}
+let TRF=null;const trf=()=>TRF||(TRF=fetch('tr_f.json').then(r=>r.ok?r.json():{}).catch(()=>({})));
 let TRD=null;const trd=()=>TRD||(TRD=fetch('tr_d.json').then(r=>r.ok?r.json():{}).catch(()=>({})));
 let HATA=[];try{HATA=JSON.parse(localStorage.getItem('filmHata')||'[]')}catch(e){}
 function hataEkle(k){if(!HATA.includes(k))HATA.push(k);try{localStorage.setItem('filmHata',JSON.stringify(HATA))}catch(e){}write('H-hatali',{items:HATA})}
