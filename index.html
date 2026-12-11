@@ -38,7 +38,7 @@ nav.tools button:hover,nav.tools button[aria-pressed=true]{background:rgba(255,2
 nav.tools small{font-size:11.5px;opacity:.9;white-space:nowrap}
 #mylc{position:absolute;top:1px;left:calc(50% + 6px);font-style:normal;background:#fff;color:var(--band);border-radius:9px;font:700 10.5px/17px Inter,sans-serif;min-width:17px;padding:0 4px;text-align:center}#mylc:empty{display:none}
 #lstnote:empty{display:none}
-details.more{margin:6px 0}details.more summary{cursor:pointer;color:var(--red);font-size:13.5px;font-weight:600}#dinfo .wp{margin-top:10px}#dinfo{max-width:900px}</style>
+details.more{margin:6px 0}details.more summary{cursor:pointer;color:var(--red);font-size:13.5px;font-weight:600}#dinfo .wp{margin-top:10px}#dinfo{max-width:900px}.hata{border:1px solid var(--line);background:none;color:var(--mut);border-radius:99px;font-size:12px;padding:2px 10px;cursor:pointer}</style>
 </head>
 <body>
 <style>
@@ -546,7 +546,12 @@ async function dirInfo(nm){if(DINF.has(nm))return DINF.get(nm);const p=(async()=
   const st=[/style|filmmaking|technique|aesthetic|directorial|approach/i,/themes/i,/legacy|influence/i].flatMap(r=>secs(e.txt,r).flatMap(paras));o.style=[...new Set(st)];
   try{const l=await (await fetch('https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=tr&format=json&origin=*&titles='+encodeURIComponent(e.title))).json();const pg=Object.values(l.query.pages)[0];const t=pg.langlinks&&pg.langlinks[0]&&pg.langlinks[0]['*'];if(t){o.tr='https://tr.wikipedia.org/wiki/'+encodeURIComponent(t.replace(/ /g,'_'));o.trs=sents(await trSum(t),2)}}catch(x){}
   return o})();DINF.set(nm,p);return p}
+let TRD=null;const trd=()=>TRD||(TRD=fetch('tr_d.json').then(r=>r.ok?r.json():{}).catch(()=>({})));
+let HATA=[];try{HATA=JSON.parse(localStorage.getItem('filmHata')||'[]')}catch(e){}
+function hataEkle(k){if(!HATA.includes(k))HATA.push(k);try{localStorage.setItem('filmHata',JSON.stringify(HATA))}catch(e){}write('H-hatali',{items:HATA})}
 async function fillDir(nm){const el=document.getElementById('dinfo');if(!el)return;let o;try{o=await dirInfo(nm)}catch(e){el.innerHTML='';return}if(!document.getElementById('dinfo'))return;
+  const tr=(await trd())[nm];if(tr&&document.getElementById('dinfo')){const st=o.style||[];const rk='d:'+nm;
+    el.innerHTML=`${o.trs?`<div class="wp">${esc(o.trs)}</div>`:''}<div class="sh3">Onu ayıran özellikler</div><div class="wp">${esc(tr)}</div>${st.length?`<details class="more"><summary>Devamı (İngilizce)</summary><div class="wp">${esc(st.join('\n\n').slice(0,3000))}</div></details>`:''}<p class="src">${o.en?`Kaynak: <a href="${esc(o.en)}" target="_blank" rel="noopener">Wikipedia</a> · `:''}<button type="button" class="hata" data-hata="${esc(rk)}">${HATA.includes(rk)?'Bildirildi ✓':'Hatalı'}</button></p>`;return}
   const st=o.style||[];const first=st[0]?sents(st[0],3):'';
   el.innerHTML=`${o.trs?`<div class="wp">${esc(o.trs)}</div>`:''}${first?`<div class="sh3">Onu ayıran özellikler</div><div class="wp">${esc(first)}</div>${st.length>1?`<details class="more"><summary>Devamı</summary><div class="wp">${esc(st.slice(1).join('\n\n').slice(0,3000))}</div></details>`:''}`:''}${o.tr||o.en?`<p class="src">${[o.tr?`<a href="${esc(o.tr)}" target="_blank" rel="noopener">Vikipedi</a>`:'',o.en?`<a href="${esc(o.en)}" target="_blank" rel="noopener">Wikipedia</a>`:''].filter(Boolean).join(' · ')}</p>`:''}`}
 
@@ -587,6 +592,8 @@ function showTip(el){let t=document.getElementById('awtip');if(!t){t=document.cr
 document.addEventListener('click',e=>{const a=e.target.closest('.aw');if(a){e.stopPropagation();e.preventDefault();showTip(a)}},true);
 
 $('acct').addEventListener('click',()=>{const b=$('authbox');b.hidden=!b.hidden;$('acct').setAttribute('aria-expanded',String(!b.hidden));if(!b.hidden){const i=document.getElementById('aem');if(i)i.focus()}});
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-hata]');if(!b)return;hataEkle(b.dataset.hata);b.textContent='Bildirildi ✓'});
 
 }
 
