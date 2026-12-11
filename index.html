@@ -26,7 +26,7 @@ button,input,select{font:inherit;color:inherit}
 .sh3{font:600 15px Oswald,sans-serif;margin:14px 0 2px;letter-spacing:.02em}
 .bdg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px 10px;margin-top:8px}.bdg button{background:none;border:0;color:inherit;text-align:center;cursor:pointer;padding:0;font:inherit}.bdg button span{display:block;font-size:12.5px;line-height:1.25;margin-top:4px}.bdg button small{display:block;font-size:11.5px;color:var(--mut)}
 .info dl{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:6px 12px;font-size:14px;margin:8px 0}.info dt{color:var(--mut)}.info .wp{font-size:14px;line-height:1.55;white-space:pre-line}.info .src{font-size:12px;color:var(--mut)}
-</style>
+.bw{position:relative;display:inline-block;flex:0 0 auto}.bw svg{position:absolute;inset:0}.bimg{position:absolute;inset:11%;border-radius:50%;background:var(--soft) center/cover no-repeat;display:grid;place-items:center;font:600 18px Oswald,sans-serif;color:var(--mut);overflow:hidden}.bimg.hasp{color:transparent}.bw i{position:absolute;right:2%;bottom:2%;width:26%;height:26%;border-radius:50%;background:#2e9d5b;color:#fff;font:700 13px/1 Inter,sans-serif;display:grid;place-items:center;font-style:normal;box-shadow:0 0 0 2px var(--bg)}.bw.gold i{background:#e6b94a;color:#3a2e10}.bw.gold svg,.bw.done svg{filter:drop-shadow(0 0 4px rgba(230,185,74,.35))}</style>
 </head>
 <body>
 <style>
@@ -149,12 +149,7 @@ button,input,select{font:inherit;color:inherit}
 .note p{margin:0 0 8px}
 </style>
 <div class="ov" id="ov" hidden><div class="sh" id="sh" role="dialog" aria-modal="true"></div></div>
-<footer class="note">
-  <p><b>Kaynaklar:</b> Film listesi, IMDb puanı, oy sayısı, yönetmen ve oyuncular IMDb veri setlerinden. Türkçe ve İngilizce adlar IMDb'nin bölgesel adlarından. Ülke Wikidata'dan. Ödüller IMDb'nin ödül ve festival sayfalarından (30'dan fazla ödül, tüm yıllar), eksik kalanlar Wikidata'dan. Rotten Tomatoes ve Metacritic puanları Wikidata'dan. Oscar adaylıkları Akademi Ödülleri veri setinden. Afişler <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>'den canlı olarak gösteriliyor. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
-  <p><b>Kişisel veriler:</b> İzledim, izleyeceğim, puanların, günlüğün, listelerin ve favori 4'ün hesabına kayıtlıdır; telefonda ve bilgisayarda aynı görünür ve yalnızca sen görürsün.</p>
-  <p><b>Kapsam:</b> IMDb'de 5 binden fazla oy alan filmler, Rotten Tomatoes ya da Metacritic puanı olanlar, bilinen yönetmen ve oyuncuların filmleri ve başlangıçtaki Opus listesi.</p>
-  <p><b>Ödül filtresi:</b> Birden fazla ödül seçersen hepsini almış filmler gelir. Ödüller kazanılanları gösterir; festivallerde ana ödülün yanında yan ödüller (jüri özel ödülü, FIPRESCI vb.) de sayılır. Adaylıklar sayılmaz (Oscar adaylığı ayrı seçenek). Altın Ahududu "en kötü film" ödülüdür.</p>
-</footer>
+<footer class="note"><p>Veriler: IMDb, Wikidata, Vikipedi. Afişler: <a href="https://www.themoviedb.org" target="_blank" rel="noopener">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB.</p></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -221,7 +216,7 @@ async function pLook(im){if(im in PCX)return PCX[im];try{const r=await fetch(`ht
 function pSet(el,p){if(p){el.style.backgroundImage=`url("${IMG}w342${p}")`;el.classList.add('hasp')}}
 function pPump(){while(pa<6&&pq.length){const el=pq.shift();pa++;pLook(el.dataset.im).then(p=>{pSet(el,p);pa--;pPump()})}}
 const pIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;pIO.unobserve(e.target);const im=e.target.dataset.im;if(im in PCX)pSet(e.target,PCX[im]);else{pq.push(e.target);pPump()}}),{rootMargin:'300px'}):null;
-function pObs(){if(pIO)document.querySelectorAll('.stub[data-im]:not([data-o])').forEach(el=>{el.dataset.o=1;pIO.observe(el)})}
+function pObs(){if(pIO)document.querySelectorAll('.stub[data-im]:not([data-o]),.bimg[data-im]:not([data-o])').forEach(el=>{el.dataset.o=1;pIO.observe(el)})}
 function more(){ensureModel();const n=out.slice(shown,shown+PAGE);$('list').insertAdjacentHTML('beforeend',n.map(card).join(''));shown+=n.length;$('more').hidden=shown>=out.length;pObs();
   if(!out.length)$('list').innerHTML='<li class="empty">Bu filtrelerle film bulunamadı. Bir filtreyi kaldırmayı dene.</li>';}
 
@@ -292,9 +287,9 @@ function authUI(u){const el=$('auth');if(!SB){el.textContent='';return}
       el.textContent=r.error?'Gönderilemedi: '+r.error.message:'Giriş bağlantısı '+em+' adresine gönderildi. Maildeki bağlantıya tıkla.'}}}
 if(SB){SB.auth.onAuthStateChange((ev,ses)=>{const u=ses&&ses.user;authUI(u);
   if(u&&(!DBC||ev==='SIGNED_IN')){DBC={doc:id=>({set:o=>SB.from('user_docs').upsert({id,data:o,updated_at:new Date().toISOString()}).then(chk),delete:()=>SB.from('user_docs').delete().eq('id',id).then(chk)})};first=true;$('lstnote').textContent='';sync()}
-  if(!u){DBC=null;$('lstnote').textContent='Giriş yaparsan verilerin tüm cihazlarında eşitlenir.'}});
+  if(!u){DBC=null;$('lstnote').textContent=''}});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()})}
-else $('lstnote').textContent='Kişisel verilerin yalnızca bu cihazda tutuluyor.';
+else $('lstnote').textContent='';
 
 /* ---- Benzer filmler ---- */
 function similar(f){const sc=new Map();const ds=new Set(f.ds),as=new Set(f.as.slice(0,6)),gs=new Set(f.gs.filter(g=>g!=='Yeşilçam'));
@@ -418,7 +413,7 @@ function person(){const dn=$('dir').value.trim(),an=$('act').value.trim();const 
   const best=rated.slice().sort((a,b)=>b.ir-a.ir)[0];const w=films.filter(f=>lstOk(f,'w')).length;
   el.innerHTML=`<div class="pr">${role}</div><h2>${esc(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm)}</h2>
   <div class="pst"><div><b>${films.length}</b>film</div>${yrs.length?`<div><b>${Math.min(...yrs)}–${Math.max(...yrs)}</b>yıllar</div>`:''}${avg?`<div><b>${avg.toFixed(1)}</b>ort. IMDb</div>`:''}<div><b>${aw}</b>ödül${osc?` (${osc} Oscar)`:''}</div><div><b>${w}</b>izlediğin</div></div>
-  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>${dn?dirBlock(films[0].ds.find(x=>fold(x)===k)||nm):''}`;el.hidden=false;pObs()}
+  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>${dirBlock(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm,dn?'d':'a')}`;el.hidden=false;pObs()}
 
 /* ---- İstatistik ---- */
 function bars(m,n,lab){const a=[...m].sort((x,y)=>lab?0:y[1]-x[1]);const list=lab?a:a.slice(0,n);const mx=Math.max(1,...list.map(x=>x[1]));return `<div class="bars">${list.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${(v/mx*100).toFixed(1)}%"></i><span>${v.toLocaleString('tr')}</span></div>`).join('')}</div>`}
@@ -444,7 +439,7 @@ function profile(keep){const sh=$('sh');const top=sh.scrollTop;const fav=(PROF.f
   <h4>Favori 4</h4><div class="fav4">${[0,1,2,3].map(i=>{const f=fav[i];return f?`<div><button type="button" class="u" data-unfav="${esc(f.key)}" aria-label="Favorilerden çıkar">×</button><button type="button" class="t" data-key="${esc(f.key)}">${esc(f.t)}<br><small>${f.y||''}</small></button></div>`:`<div class="e">Boş<br>Bir filmin sayfasından ☆ ile ekle</div>`}).join('')}</div>
   <div class="kp"><div><b>${w}</b>izlendi</div><div><b>${D.filter(x=>x.e.d.startsWith(ty)).length}</b>bu yıl izlenen</div><div><b>${q}</b>izlenecek</div><div><b>${rn?(rs/rn).toFixed(1):'–'}</b>ort. puanım</div><div><b>${LISTS.size}</b>liste</div></div>
   ${yrs.length?`<h4>Yıl özeti</h4><div class="yrs">${yrs.map(y=>`<button type="button" data-year="${y}">${y}</button>`).join('')}</div>`:''}
-  <h4>Son günlük kayıtları</h4>${D.length?`<ul class="rows">${D.slice(0,12).map(x=>`<li><button type="button" class="t" data-key="${esc(x.f.key)}">${esc(x.f.t)} <small>${x.f.y||''}</small></button><small>${esc(fmtD(x.e.d))}${x.e.re?' · tekrar':''}${x.r?' · '+x.r+'/10':''}</small></li>`).join('')}</ul>`:'<p class="ln">Henüz günlük kaydı yok. Bir filmin sayfasında "Günlüğe ekle" ile başlayabilirsin.</p>'}
+  <h4>Son günlük kayıtları</h4>${D.length?`<ul class="rows">${D.slice(0,12).map(x=>`<li><button type="button" class="t" data-key="${esc(x.f.key)}">${esc(x.f.t)} <small>${x.f.y||''}</small></button><small>${esc(fmtD(x.e.d))}${x.e.re?' · tekrar':''}${x.r?' · '+x.r+'/10':''}</small></li>`).join('')}</ul>`:'<p class="ln">Henüz günlük kaydı yok.</p>'}
   <h4>Listelerim</h4>${LISTS.size?`<ul class="rows">${[...LISTS].sort((a,b)=>(a[1].c||0)-(b[1].c||0)).map(([id,L])=>{const n=L.items.length,wn=L.items.filter(k=>(ST.get(k)||{}).s==='w').length;return `<li><button type="button" class="t" data-lview="${esc(id)}">${esc(L.name)} <small>${n} film · %${n?Math.round(wn/n*100):0} izlendi</small></button></li>`}).join('')}</ul>`:'<p class="ln">Henüz liste yok.</p>'}
   <div class="ladd" style="margin-top:8px"><input id="lnn2" maxlength="60" placeholder="Yeni liste adı"><button type="button" class="pb" data-lcreate>Liste oluştur</button></div>
   <h4>Puanlarını aktar</h4><p class="ln">IMDb'den (Puanlarım → Dışa aktar, ratings.csv) ya da Letterboxd'dan (Ayarlar → Data → Export; ZIP içindeki ratings.csv, diary.csv, watched.csv veya watchlist.csv) indirdiğin dosyayı seç.</p>
@@ -454,7 +449,7 @@ function listView(id,keep){const L=LISTS.get(id);if(!L){profile();return}const s
   sh.innerHTML=`<button class="x" type="button" data-close aria-label="Kapat">×</button><button type="button" class="pb" data-prof style="margin-bottom:10px">‹ Profilim</button><h2>${esc(L.name)}</h2>
   <div class="ln">${n} film · ${wn} izlendi</div><div class="prog"><i style="width:${n?wn/n*100:0}%"></i></div>
   <div class="acts2"><button type="button" data-lshow="${esc(id)}">Ana listede göster</button></div>
-  <h4>Filmler (sırayı oklarla değiştir)</h4>${n?`<ul class="rows">${L.items.map((k,i)=>{const f=byKey(k);if(!f)return '';const w=(ST.get(k)||{}).s==='w';return `<li><button type="button" class="mvb" data-mv="${esc(id)}|${i}|-1" aria-label="Yukarı" ${i?'':'disabled'}>▲</button><button type="button" class="mvb" data-mv="${esc(id)}|${i}|1" aria-label="Aşağı" ${i<n-1?'':'disabled'}>▼</button><button type="button" class="t" data-key="${esc(k)}">${i+1}. ${esc(f.t)} <small>${f.y||''}${w?' · izlendi':''}</small></button><button type="button" class="mvb" data-lout="${esc(id)}|${esc(k)}" aria-label="Listeden çıkar">×</button></li>`}).join('')}</ul>`:'<p class="ln">Liste boş. Bir filmin sayfasından "Listelerim" bölümüyle ekleyebilirsin.</p>'}
+  <h4>Filmler (sırayı oklarla değiştir)</h4>${n?`<ul class="rows">${L.items.map((k,i)=>{const f=byKey(k);if(!f)return '';const w=(ST.get(k)||{}).s==='w';return `<li><button type="button" class="mvb" data-mv="${esc(id)}|${i}|-1" aria-label="Yukarı" ${i?'':'disabled'}>▲</button><button type="button" class="mvb" data-mv="${esc(id)}|${i}|1" aria-label="Aşağı" ${i<n-1?'':'disabled'}>▼</button><button type="button" class="t" data-key="${esc(k)}">${i+1}. ${esc(f.t)} <small>${f.y||''}${w?' · izlendi':''}</small></button><button type="button" class="mvb" data-lout="${esc(id)}|${esc(k)}" aria-label="Listeden çıkar">×</button></li>`}).join('')}</ul>`:'<p class="ln">Liste boş.</p>'}
   <h4>Listeyi düzenle</h4><div class="ladd lrn"><input id="lrn" maxlength="60" value="${esc(L.name)}" aria-label="Liste adı"><button type="button" class="pb" data-lren="${esc(id)}">Adı değiştir</button><button type="button" class="pb" style="background:var(--mut)" data-ldel="${esc(id)}">Listeyi sil</button></div>`;
   $('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=keep?top:0;cur=null;sh._re=()=>listView(id,true)}
 function yearView(y){const sh=$('sh');const D=diary().filter(x=>x.e.d.startsWith(String(y)));const films=[...new Map(D.map(x=>[x.f.key,x])).values()];
@@ -478,33 +473,37 @@ updNote();
  .catch(()=>{$('sub').textContent='Liste yüklenemedi. Sayfayı yenilemeyi dene.'});
 (()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
 /* ---- Yönetmen ilerlemesi ve rozetler ---- */
-const MINV=5000;
-function dirFilms(nm){const k=fold(nm);const all=F.filter(f=>f.ds.some(x=>fold(x)===k));const big=all.filter(f=>f.iv>=MINV);return (big.length?big:all).sort((a,b)=>(a.y||0)-(b.y||0))}
+const IDX={d:null,a:null};
+function idx(k){if(!IDX[k]){const m=new Map();F.forEach(f=>(k==='d'?f.ds:f.as).forEach(x=>{const z=fold(x);let e=m.get(z);if(!e){e={nm:x,fs:[],pop:0};m.set(z,e)}e.fs.push(f);e.pop+=f.iv||0}));m.forEach(e=>e.fs.sort((a,b)=>(a.y||0)-(b.y||0)));IDX[k]=m}return IDX[k]}
+function pFilms(nm,k){const e=idx(k||'d').get(fold(nm));return e?e.fs:[]}
+function dirFilms(nm){return pFilms(nm,'d')}
 function noted(f){const v=ST.get(f.key);return !!(v&&(v.log||[]).some(e=>e.n&&e.n.trim()))}
-function dprog(nm){const fs=dirFilms(nm);const seen=fs.filter(f=>lstOk(f,'w'));return {fs,seen,n:fs.length,w:seen.length,nt:seen.filter(noted).length}}
-function badgeSvg(nm,p,sz){const n=Math.max(p.n,1),R=42,c=50,gap=n>1?Math.min(4,120/n):0,seg=360/n;const pt=a=>{const r=(a-90)*Math.PI/180;return [c+R*Math.cos(r),c+R*Math.sin(r)]};
-  let arcs='';p.fs.forEach((f,i)=>{const a0=i*seg+gap/2,a1=(i+1)*seg-gap/2;const [x0,y0]=pt(a0),[x1,y1]=pt(a1);const w=lstOk(f,'w'),g=w&&noted(f);
-    arcs+=n===1?`<circle cx="50" cy="50" r="${R}" fill="none" stroke="${g?'#e6b94a':w?'var(--red)':'var(--line)'}" stroke-width="9"/>`:`<path d="M${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 ${a1-a0>180?1:0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}" fill="none" stroke="${g?'#e6b94a':w?'var(--red)':'var(--line)'}" stroke-width="9"/>`});
-  const done=p.n&&p.w===p.n,gold=done&&p.nt===p.n;const ini=nm.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
-  return `<svg viewBox="0 0 100 100" width="${sz}" height="${sz}" role="img" aria-label="${esc(nm)} ${p.w}/${p.n}">${done?`<circle cx="50" cy="50" r="49" fill="none" stroke="${gold?'#e6b94a':'#2e9d5b'}" stroke-width="2"/>`:''}${arcs}<circle cx="50" cy="50" r="33" fill="${gold?'#3a2e10':done?'#123222':'var(--soft)'}"/><text x="50" y="${done?47:55}" text-anchor="middle" font-family="Oswald,sans-serif" font-size="${done?17:20}" font-weight="600" fill="${done?'#fff':'currentColor'}">${esc(ini)}</text>${done?`<text x="50" y="64" text-anchor="middle" font-size="13" fill="${gold?'#e6b94a':'#5fd08f'}">${gold?'★':'✓'}</text>`:''}</svg>`}
+function dprog(nm,k){const fs=pFilms(nm,k);const seen=fs.filter(f=>lstOk(f,'w'));return {fs,seen,n:fs.length,w:seen.length,nt:seen.filter(noted).length}}
+function badgeSvg(nm,p,sz){const n=Math.max(p.n,1),R=44,c=50,gap=n>1?Math.min(4,120/n):0,seg=360/n;const pt=a=>{const r=(a-90)*Math.PI/180;return [c+R*Math.cos(r),c+R*Math.sin(r)]};
+  let arcs='';p.fs.forEach((f,i)=>{const a0=i*seg+gap/2,a1=(i+1)*seg-gap/2;const [x0,y0]=pt(a0),[x1,y1]=pt(a1);const w=lstOk(f,'w'),g=w&&noted(f);const col=g?'#e6b94a':w?'var(--red)':'var(--line)';
+    arcs+=n===1?`<circle cx="50" cy="50" r="${R}" fill="none" stroke="${col}" stroke-width="7"/>`:`<path d="M${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 ${a1-a0>180?1:0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)}" fill="none" stroke="${col}" stroke-width="7"/>`});
+  const done=p.n&&p.w===p.n,gold=done&&p.nt===p.n,q=p.n?p.w/p.n:0;const ini=nm.split(/\s+/).filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+  const top=p.fs.slice().sort((a,b)=>b.iv-a.iv)[0];const flt=done?'none':`grayscale(${(1-q).toFixed(2)}) blur(${((1-q)*2.5).toFixed(1)}px) brightness(${(.55+.45*q).toFixed(2)})`;
+  return `<span class="bw${gold?' gold':done?' done':''}" style="width:${sz}px;height:${sz}px"><span class="bimg" ${top&&top.im?`data-im="${esc(top.im)}"`:''} style="filter:${flt};opacity:${(.45+.55*q).toFixed(2)}">${esc(ini)}</span><svg viewBox="0 0 100 100" width="${sz}" height="${sz}" role="img" aria-label="${esc(nm)} ${p.w}/${p.n}">${arcs}</svg>${done?`<i>${gold?'★':'✓'}</i>`:''}</span>`}
 function mini(f,cls){return `<div class="stub ${cls}" data-fi="${f.i}" ${f.im?`data-im="${esc(f.im)}"`:''} title="${esc(f.t)}${f.y?' ('+f.y+')':''}">${esc((f.o||f.t).split(' ').slice(0,2).map(w=>w[0]).join('').toUpperCase())}<small>${f.y||''}</small></div>`}
-function dirBlock(nm){const p=dprog(nm);if(!p.n)return '';const rest=p.fs.filter(f=>!lstOk(f,'w'));const done=p.w===p.n;
-  return `<div class="dprog">${badgeSvg(nm,p,92)}<div class="pt"><b>${p.w}/${p.n}</b> izledin<div>${done?(p.nt===p.n?'Altın rozet kazandın ★':'Tamamlandı ✓ · Altın rozet için '+(p.n-p.nt)+' filme not yaz'):rest.length+' film kaldı'}${MINV&&p.fs.every(f=>f.iv>=MINV)?' · IMDb’de 5 bin+ oylu filmler':''}</div></div></div>
+function dirBlock(nm,k){const p=dprog(nm,k);if(!p.n)return '';const rest=p.fs.filter(f=>!lstOk(f,'w'));const done=p.w===p.n;
+  return `<div class="dprog">${badgeSvg(nm,p,92)}<div class="pt"><b>${p.w}/${p.n}</b> izledin<div>${done?(p.nt===p.n?'Altın ★':'Tamamlandı ✓'):rest.length+' film kaldı'}</div></div></div>
   ${p.seen.length?`<div class="sh3">İzlediklerin</div><div class="strip">${p.seen.map(f=>mini(f,'seen')).join('')}</div>`:''}${rest.length?`<div class="sh3">Kalanlar</div><div class="strip">${rest.map(f=>mini(f,'todo')).join('')}</div>`:''}`}
 $('person').addEventListener('click',e=>{const t=e.target.closest('[data-fi]');if(t)openFilm(F[+t.dataset.fi])});
-function badges(){const seenDirs=new Map();ST.forEach((v,k)=>{if(v.s!=='w')return;const f=byKey(k);if(f)f.ds.forEach(d=>seenDirs.set(d,1))});
-  const rows=[...seenDirs.keys()].map(d=>[d,dprog(d)]).filter(([,p])=>p.n>1&&p.w>0);
+let BK='d';
+function badges(){const k=BK,sh=$('sh');const seen=new Set();ST.forEach((v,key)=>{if(v.s!=='w')return;const f=byKey(key);if(f)(k==='d'?f.ds:f.as).forEach(x=>seen.add(fold(x)))});
+  const M=idx(k);const rows=[...seen].map(z=>M.get(z)).filter(Boolean).filter(e=>e.fs.length>1).map(e=>[e.nm,dprog(e.nm,k)]);
   const done=rows.filter(([,p])=>p.w===p.n).sort((a,b)=>b[1].n-a[1].n),go=rows.filter(([,p])=>p.w<p.n).sort((a,b)=>(a[1].n-a[1].w)-(b[1].n-b[1].w)||b[1].w-a[1].w);
-  const pop=new Map();F.forEach(f=>{if(f.iv>=MINV)f.ds.forEach(d=>pop.set(d,(pop.get(d)||0)+f.iv))});const sugg=[...pop].sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(d=>!seenDirs.has(d)).slice(0,12).map(d=>[d,dprog(d)]);
-  const grid=a=>`<div class="bdg">${a.map(([d,p])=>`<button type="button" data-bd="${esc(d)}">${badgeSvg(d,p,96)}<span>${esc(d)}</span><small>${p.w}/${p.n}${p.w<p.n?' · '+(p.n-p.w)+' kaldı':''}</small></button>`).join('')}</div>`;
-  const sh=$('sh');sh.innerHTML=`<button class="x" type="button" data-close aria-label="Kapat">×</button><h2>Rozetlerim</h2>
-  <p class="src">Her halka bir film. İzledikçe kırmızı dolar, filme günlüğünden not yazınca altına döner. Hepsini izleyince rozet tamamlanır ✓, hepsine not yazınca altın olur ★. Sayılan filmler: IMDb’de 5 bin+ oy alanlar.</p>
+  const big=[...M.entries()].filter(([z,e])=>!seen.has(z)&&e.fs.length>=(k==='d'?4:6)).sort((a,b)=>b[1].pop-a[1].pop).slice(0,k==='d'?150:200).map(([,e])=>[e.nm,dprog(e.nm,k)]);
+  const grid=a=>`<div class="bdg">${a.map(([d,p])=>`<button type="button" data-bd="${esc(d)}" data-bk="${k}">${badgeSvg(d,p,96)}<span>${esc(d)}</span><small>${p.w}/${p.n}${p.w<p.n?' · '+(p.n-p.w)+' kaldı':''}</small></button>`).join('')}</div>`;
+  sh.innerHTML=`<button class="x" type="button" data-close aria-label="Kapat">×</button><h2>Rozetlerim</h2>
+  <div class="acts2"><button type="button" data-bkt="d" aria-pressed="${k==='d'}">Yönetmenler</button><button type="button" data-bkt="a" aria-pressed="${k==='a'}">Oyuncular</button></div>
   ${done.length?`<div class="sh3">Tamamlananlar (${done.length})</div>${grid(done)}`:''}
-  ${go.length?`<div class="sh3">Devam edenler · bitirmeye en yakın önce</div>${grid(go)}`:'<p>Henüz izlediğin bir film yok. Bir filmi “İzledim” olarak işaretleyince yönetmeninin rozeti burada belirir.</p>'}
-  <div class="sh3">Başlamak için</div>${grid(sugg)}`;
-  $('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;cur=null;sh._re=()=>badges()}
+  ${go.length?`<div class="sh3">Devam edenler (${go.length})</div>${grid(go)}`:''}
+  <div class="sh3">${k==='d'?'Büyük yönetmenler':'Büyük oyuncular'}</div>${grid(big)}`;
+  $('ov').hidden=false;document.body.style.overflow='hidden';sh.scrollTop=0;cur=null;sh._re=()=>badges();pObs()}
 $('bdgb').addEventListener('click',()=>badges());
-$('sh').addEventListener('click',e=>{const b=e.target.closest('[data-bd]');if(!b)return;$('act').value='';$('dir').value=b.dataset.bd;closeSheet();apply();scrollTo({top:$('person').offsetTop-10,behavior:'smooth'})});
+$('sh').addEventListener('click',e=>{const t=e.target.closest('[data-bkt]');if(t){BK=t.dataset.bkt;badges();return}const b=e.target.closest('[data-bd]');if(!b)return;if(b.dataset.bk==='a'){$('dir').value='';$('act').value=b.dataset.bd}else{$('act').value='';$('dir').value=b.dataset.bd}closeSheet();apply();scrollTo({top:$('person').offsetTop-10,behavior:'smooth'})});
 
 /* ---- Film künyesi: Wikidata + Vikipedi ---- */
 const INF=new Map();
@@ -523,7 +522,7 @@ async function fillInfo(f){const el=document.getElementById('finfo');if(!el||!f.
   const dl=Object.keys(L).filter(k=>o.props[k]).map(k=>`<dt>${L[k]}</dt><dd>${[...o.props[k]].slice(0,8).map(esc).join(', ')}</dd>`).join('');
   const prod=o.prod?(o.prod.length>2600?o.prod.slice(0,2600).replace(/\s\S*$/,'')+' …':o.prod):'';
   el.innerHTML=`${dl?`<dl>${dl}</dl>`:''}${o.trs?`<div class="wp">${esc(o.trs)}</div>`:''}${prod?`<div class="sh3">Yapım, çekim ve üslup (İngilizce Vikipedi)</div><div class="wp">${esc(prod)}</div>`:''}
-  <p class="src">${[o.tr?`<a href="${esc(o.tr)}" target="_blank" rel="noopener">Türkçe Vikipedi</a>`:'',o.en?`<a href="${esc(o.en)}" target="_blank" rel="noopener">İngilizce Vikipedi</a>`:'',`<a href="https://www.imdb.com/title/${esc(f.im)}/technical/" target="_blank" rel="noopener">Kamera ve teknik özellikler (IMDb) ↗</a>`].filter(Boolean).join(' · ')} · Metinler Vikipedi’den, CC BY-SA. Künye Wikidata’dan.</p>`}
+  <p class="src">${[o.tr?`<a href="${esc(o.tr)}" target="_blank" rel="noopener">Türkçe Vikipedi</a>`:'',o.en?`<a href="${esc(o.en)}" target="_blank" rel="noopener">İngilizce Vikipedi</a>`:'',`<a href="https://www.imdb.com/title/${esc(f.im)}/technical/" target="_blank" rel="noopener">Kamera ve teknik özellikler (IMDb) ↗</a>`].filter(Boolean).join(' · ')} · CC BY-SA</p>`}
 
 }
 
