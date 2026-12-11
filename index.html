@@ -469,7 +469,7 @@ updNote();
 
 (async()=>{const r=await fetch('films.json');const tot=+r.headers.get('content-length')||0;const rd=r.body.getReader();const parts=[];let n=0;
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);n+=value.length;$('sub').textContent='Liste yükleniyor… '+(n/1048576).toFixed(1)+' MB'}
-  const rows=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));prep(rows);load();apply()})()
+  const rows=JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));prep(rows);load();const U=new URLSearchParams(location.search);if(U.get('q')){$('q').value=U.get('q')}apply();const ft=U.get('film');if(ft){const f=byKey(ft);if(f)openFilm(f)}})()
  .catch(()=>{$('sub').textContent='Liste yüklenemedi. Sayfayı yenilemeyi dene.'});
 (()=>{const b=$('gview'),L=$('list');const set=v=>{L.classList.toggle('gal',v);b.setAttribute('aria-pressed',v);b.textContent=v?'Liste':'Galeri';try{localStorage.setItem('filmGal',v?'1':'')}catch(e){}};let g=false;try{g=!!localStorage.getItem('filmGal')}catch(e){}set(g);b.onclick=()=>set(!L.classList.contains('gal'))})();
 }
