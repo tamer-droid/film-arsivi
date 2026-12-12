@@ -34,17 +34,26 @@
     {
       "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
       "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "TheWrap, Wally Pfister söyleşisi",
       "url": "https://www.thewrap.com/movies/article/inception-cinematographer-3-d-may-be-flash-pan-22480",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
     },
     {
       "ad": "Yale Film Analysis",
       "url": "https://filmanalysis.yale.edu/",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot",

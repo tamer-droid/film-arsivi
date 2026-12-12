@@ -10,3 +10,9 @@
 3. Yeni terim varsa `terimler.json`a ekle (ad, konu, tanim).
 4. `index.json`da `filmler`e `"<imdb>": ["<okuma-kimliği>"]`, `okumalar`a `{ad, dk, konu, dosya}` ekle.
 5. Kurallar: uydurma alıntı ve zaman kodu yok; yönetmenin niyeti kaynaksız kesinleştirilmez; sahneyi yayımlamadan önce kontrol et.
+
+## Kaynak politikası
+- Birincil kaynaklar önce gelir: yapım ekibinin söyleşileri, meslek yayınları (American Cinematographer vb.), akademik ve uzman eleştirmen yazıları (Bordwell & Thompson, Sight and Sound, RogerEbert.com), saygın basın (Variety, NPR).
+- Wikipedia ikinci ya da üçüncü bir teyit kanalıdır (`"rol": "teyit"`). Yalnızca Wikipedia'da geçen bir bilgi, en az bir birincil kaynakla doğrulanmadan metne girmez.
+- Wikipedia'da değerli bir bilgi varsa, dayandığı kaynağa (dipnot) gidilir; o kaynak doğrularsa bilgi o kaynağa atfedilerek kullanılır.
+- Her kaynakta `rol`: "birincil" ya da "teyit".

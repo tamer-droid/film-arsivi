@@ -39,17 +39,26 @@
     {
       "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
       "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "BFI Sight and Sound, “Christopher Nolan: escape artist”",
       "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-escape-artist",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
     },
     {
       "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
       "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot",

@@ -34,17 +34,26 @@
     {
       "ad": "NPR, “The Music Of Inception Exposed” (2010)",
       "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "No Film School, Hans Zimmer söyleşisi",
       "url": "https://nofilmschool.com/2018/07/watch-hans-zimmer-scoring-gladiator-interstellar",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
     },
     {
       "ad": "Post Magazine, Christopher Nolan söyleşisi (2010)",
       "url": "https://www.postmagazine.com/Publications/Post-Magazine/2010/August-1-2010/DIRECTORS-CHAIR-CHRISTOPHER-NOLAN-INCEPTION.aspx",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot",
