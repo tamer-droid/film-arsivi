@@ -57,5 +57,11 @@
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler."
+  "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
+  "kameraArkasi": [
+    "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
+    "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
+    "İkincisi dikey olarak kuruldu: kamera aşağıdan yukarı bakarken oyuncular tellerle indirilip kaldırıldı.",
+    "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu."
+  ]
 }

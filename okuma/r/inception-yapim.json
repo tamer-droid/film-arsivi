@@ -1,0 +1,55 @@
+{
+  "readingId": "inception-yapim",
+  "filmId": "tt1375666",
+  "eksen": "yapim",
+  "conceptIds": [
+    "kamera-ici-efekt"
+  ],
+  "konu": "teknoloji",
+  "beforeQuestion": {
+    "baslik": "",
+    "metin": ""
+  },
+  "sceneObservation": {
+    "etiket": "kamera arkası",
+    "baslik": "Altı ülke, 92 gün",
+    "metin": "Film 92 günde ve altı ülkede çekildi. Çekimler Japonya’da hava çekimleri ve hızlı tren dış çekimleriyle başladı; ana setler İngiltere’de, Cardington’daki eski bir zeplin hangarında kuruldu."
+  },
+  "viewerQuestion": "Hangi sahnede gerçek bir set gördüğünü, hangisinde bilgisayar efekti gördüğünü düşündün? Bu tahmin sahneyi nasıl izlediğini değiştirdi mi?",
+  "interpretations": [
+    {
+      "yorum": "Gerçek setler ve mekânlar, rüyaların gerçek gibi hissettirmesi hedefine hizmet ediyor.",
+      "destek": "American Cinematographer’a göre Nolan amacının rüyaları gereksiz gerçeküstücülükten kaçınarak gerçek gibi hissettirmek olduğunu, mümkün olduğunca çok şeyi kamerada çekmek istediğini söyledi; Pfister de doğal kaynaklara dayalı, gerçekçi bir ışık yaklaşımı tarif etti.",
+      "baska": "Aynı tercih bir mühendislik gösterisine de dönüşebilir: dev setler ve teknik başarılar, hikâyenin önüne geçme riski taşır."
+    }
+  ],
+  "kameraArkasi": [
+    "Çekim yerleri: Japonya (iki gün), Paris (bir hafta), Fas (iki hafta), Los Angeles şehir merkezi (yağmur altında üç hafta aksiyon), kale dış çekimleri için Kanada’da Calgary’nin batısındaki Kananaskis bölgesi; ayrıca University College London.",
+    "Ana format anamorfik 35 mm’ydi. Büyük sahnelerde 65 mm, hava çekimlerinde VistaVision kullanıldı. Elde kamera yaklaşımı nedeniyle IMAX tercih edilmedi.",
+    "Yalnızca iki Kodak film stoku kullanıldı; Pfister stok değiştirmek yerine ışığı ya da pozlamayı değiştirdi.",
+    "Karlı kalenin bir maketi de yapılıp patlatıldı; kayak sahneleri kayaklı bir kameraman tarafından elde çekildi."
+  ],
+  "rewatchExercise": "Kar kalesi ve şehir sahnelerinde renklere dikkat et. Hangi katmanda olduğunu yalnızca renkten anlayabiliyor musun?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt0062622",
+      "soru": "Dönen set fikrinin esinlendiği bu filmde teknik çözümler sahneyi nasıl hissettiriyor?"
+    }
+  ],
+  "yonetmen": "Nolan ve Pfister rüyaların gerçek gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
+  "sources": [
+    {
+      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
+    }
+  ],
+  "reviewStatus": "pilot"
+}

@@ -21,6 +21,11 @@
       "yorum": "Topaç, gerçeklik ile rüya arasındaki sınırın göstergesi: film onu son planda yarım bırakarak bu sınırı seyirciye devrediyor.",
       "destek": "Variety’ye göre film, sallanmaya başlayan topaçta biraz bekleyip karartmayla bitiyor. Nolan 2023’te, tartışmanın asıl noktayı kaçırdığını söyledi: o anda Cobb’un umursamaması.",
       "baska": "Bazı yorumcular daha ileri giderek filmin tamamının bir rüya olduğunu savundu. Bu okuma, topacı tek başına bir kanıt değil, belirsizliği sürdüren bir işaret olarak görür."
+    },
+    {
+      "yorum": "Topacın cevapsız bırakılması, Nolan’ın çözülmesi mümkün olmayan bulmacalar kurma eğiliminin bir parçası olarak görülebilir.",
+      "destek": "Mark Fisher, Film Quarterly’deki yazısında Nolan’ın çözülemeyen bulmacalarda uzmanlaştığını öne sürer; bu tespit sonraki akademik çalışmalarda da aktarılır.",
+      "baska": "Nolan’ın kendi açıklaması ise ağırlığı bulmacadan duyguya kaydırır: önemli olan topaç değil, Cobb’un artık ona bakmaması."
     }
   ],
   "rewatchExercise": "Topacın filmde ilk göründüğü ve son göründüğü planları karşılaştır. Kamera ona ne kadar yaklaşıyor? Arka planda kim var?",
@@ -44,8 +49,20 @@
       "rol": "birincil"
     },
     {
+      "ad": "Mark Fisher, “The Lost Unconscious”, Film Quarterly 64(3), 2011",
+      "url": "https://doi.org/10.1525/FQ.2011.64.3.37",
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
       "ad": "Wikipedia: Inception",
       "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
+    },
+    {
+      "ad": "Christian Knöppler, Inception üzerine makale (2015)",
+      "url": "https://publikationen.ub.uni-frankfurt.de/opus4/files/42843/KO_2015_1_04_Knoeppler_Inception.pdf",
       "spoiler": true,
       "rol": "teyit"
     }
