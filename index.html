@@ -109,8 +109,8 @@ details.more{margin:6px 0}details.more summary{cursor:pointer;color:var(--red);f
 .empty{padding:40px max(4vw,16px);color:var(--mut)}
 @media(max-width:600px){.f{grid-template-columns:96px minmax(0,1fr) auto;gap:10px}.stub{width:96px;height:144px;font-size:15px}.f::before{left:113px}}
 </style>
-<section id="person" class="person" hidden></section>
 <div class="bar" id="bar"><strong id="cnt">…</strong><span id="chips"></span></div>
+<section id="person" class="person" hidden></section>
 <ul class="list" id="list"></ul>
 <button class="more" id="more" type="button" hidden>Daha fazla göster</button>
 
@@ -424,7 +424,7 @@ function person(){const dn=$('dir').value.trim(),an=$('act').value.trim();const 
   const best=rated.slice().sort((a,b)=>b.ir-a.ir)[0];const w=films.filter(f=>lstOk(f,'w')).length;
   el.innerHTML=`<div class="pr">${role}</div><h2>${esc(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm)}</h2>
   <div class="pst"><div><b>${films.length}</b>film</div>${yrs.length?`<div><b>${Math.min(...yrs)}–${Math.max(...yrs)}</b>yıllar</div>`:''}${avg?`<div><b>${avg.toFixed(1)}</b>ort. IMDb</div>`:''}<div><b>${aw}</b>ödül${osc?` (${osc} Oscar)`:''}</div><div><b>${w}</b>izlediğin</div></div>
-  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>${dn?'<div class="info" id="dinfo"></div>':''}${dirBlock(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm,dn?'d':'a')}`;el.hidden=false;pObs();if(el._nm!==nm){el._nm=nm;if(!/^(dir|act|q)$/.test((document.activeElement||{}).id||''))requestAnimationFrame(()=>window.scrollTo({top:el.getBoundingClientRect().top+scrollY-8,behavior:'smooth'}))}if(dn)fillDir(films[0].ds.find(x=>fold(x)===k)||nm)}
+  <div class="pr" style="margin-top:8px">${[...gc].sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>esc(x[0])).join(' · ')}${best?` · En yüksek puanlı: ${esc(best.t)} (${best.ir.toFixed(1)})`:''}</div>${dn?'<div class="info" id="dinfo"></div>':''}${dirBlock(films[0][dn?'ds':'as'].find(x=>fold(x)===k)||nm,dn?'d':'a')}`;el.hidden=false;pObs();if(el._nm!==nm){el._nm=nm;if(!/^(dir|act|q)$/.test((document.activeElement||{}).id||''))requestAnimationFrame(()=>{const b=$('bar');window.scrollTo({top:b.getBoundingClientRect().top+scrollY-4,behavior:'smooth'})})}if(dn)fillDir(films[0].ds.find(x=>fold(x)===k)||nm)}
 
 /* ---- İstatistik ---- */
 function bars(m,n,lab){const a=[...m].sort((x,y)=>lab?0:y[1]-x[1]);const list=lab?a:a.slice(0,n);const mx=Math.max(1,...list.map(x=>x[1]));return `<div class="bars">${list.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${(v/mx*100).toFixed(1)}%"></i><span>${v.toLocaleString('tr')}</span></div>`).join('')}</div>`}
