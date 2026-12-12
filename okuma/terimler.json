@@ -239,15 +239,15 @@
    "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır.",
    "turTanim": {
     "Devamlılık kurgusu": {
-     "tanim": "Kesmeleri seyircinin fark etmeyeceği biçimde yaparak mekânı ve zamanı kesintisiz gibi gösteren kurgu anlayışı; klasik Hollywood'un temel kuralı.",
+     "tanim": "Kesmeleri seyircinin fark etmeyeceği biçimde yaparak mekânı ve zamanı kesintisiz gibi gösteren kurgu anlayışı; klasik Hollywood sinemasının temel kurgu sistemi.",
      "ornek": "Bir karakter kapıdan çıkar, bir sonraki planda koridorda aynı hızla yürümeye devam eder."
     },
     "Çekim / karşı çekim": {
-     "tanim": "Karşılıklı konuşan iki kişinin sırayla, birinin bakış yönünden ötekine kesilerek gösterilmesi.",
+     "tanim": "Karşılıklı konuşan ya da birbirine bakan iki kişinin dönüşümlü planlarla, her birinin karşısındakinin bakış yönünden gösterilmesi; çoğu zaman omuz üstü çekimle yapılır.",
      "ornek": "Masada konuşan iki kişinin yüzleri dönüşümlü olarak ekrana gelir."
     },
     "Paralel kurgu": {
-     "tanim": "Farklı yerlerde aynı anda geçen iki ya da daha fazla olayın dönüşümlü kesmelerle gösterilmesi; gerilim ve karşılaştırma yaratır.",
+     "tanim": "Farklı yerlerde, genellikle aynı anda geçen iki ya da daha fazla olayın dönüşümlü kesmelerle gösterilmesi; gerilim ve karşılaştırma yaratır.",
      "ornek": "Kurtarıcı yolda, kurban tehlikede: film ikisi arasında gidip gelir."
     },
     "Montaj sekansı": {
@@ -256,10 +256,10 @@
     },
     "Eşleşme kesmesi": {
      "tanim": "İki plan arasında biçim, hareket ya da ses benzerliği kurarak geçiş yapan kesme.",
-     "ornek": "Havaya atılan bir nesne, bir sonraki planda ona benzeyen başka bir nesneye dönüşür."
+     "ornek": "Havaya atılan bir nesne, bir sonraki planda benzer biçimdeki başka bir nesneyle eşleşir."
     },
     "Atlama kesmesi": {
-     "tanim": "Aynı çekimin içinden bir parçayı atarak yapılan, zamanda göze batan bir sıçrama yaratan kesme.",
+     "tanim": "Aynı konunun hemen hemen aynı açıdan çekilmiş iki planı arasında, aradaki bir parça atılarak yapılan ve zamanda göze batan bir sıçrama yaratan kesme.",
      "ornek": "Konuşan kişi aynı kadrajda kalır ama birden konumu ya da hareketi değişmiş olur."
     },
     "Ara plan (cutaway)": {
@@ -267,15 +267,15 @@
      "ornek": "Konuşma sırasında masadaki saate ya da dinleyenin yüzüne kısa bir kesme."
     },
     "Sovyet montajı": {
-     "tanim": "1920'lerde Eisenstein ve Kuleşov gibi Sovyet yönetmenlerin geliştirdiği, anlamın planların çarpışmasından doğduğunu savunan kurgu kuramı.",
-     "ornek": "Bir yüz planı ile bir çorba tabağı yan yana gelince seyirci yüzde açlık görür."
+     "tanim": "1920'lerde Kuleşov, Eisenstein, Pudovkin ve Vertov gibi Sovyet sinemacıların geliştirdiği, anlamın planların yan yana gelmesinden (Eisenstein'a göre çarpışmasından) doğduğunu savunan kurgu kuramı.",
+     "ornek": "Aynı ifadesiz yüz bir çorba tabağının ardından gösterilince seyirci o yüzde açlık okur (Kuleşov etkisi)."
     },
     "Uzun plan (long take)": {
      "tanim": "Kamera durmadan ve araya hiç kesme girmeden uzun süre devam eden tek bir çekim; kameranın uzaktan çektiği “genel plan” (long shot) ile karıştırılmamalıdır.",
      "ornek": "Bir sahne baştan sona tek çekimde, kesmeden oynanır."
     },
     "Geçişler (zincirleme, kararma, silme)": {
-     "tanim": "Kesme dışındaki plan geçişleri: zincirlemede iki görüntü bir an üst üste biner, kararmada görüntü siyaha gider ya da siyahtan gelir, silmede yeni görüntü eskisini bir çizgiyle iter.",
+     "tanim": "Kesme dışındaki plan geçişleri: zincirlemede iki görüntü bir an üst üste biner, kararmada görüntü siyaha gider ya da siyahtan açılır, silmede ekranı geçen bir çizgi eski görüntüyü silip yerine yenisini getirir.",
      "ornek": "Bir bölüm kararma ile biter; zaman atlaması zincirleme ile verilir."
     },
     "180 derece kuralı": {
@@ -312,19 +312,19 @@
      "ornek": "Duygusal bir anda kamera yakın plana geçer."
     },
     "Kamera açısı": {
-     "tanim": "Kameranın konuya bakış yüksekliği: alttan, üstten, göz hizasından ya da eğik (yatık) açı.",
+     "tanim": "Kameranın konuya göre konumlandığı açı: göz hizası, alttan, üstten ya da kuşbakışı; kameranın yana yatırıldığı eğik (Dutch) açı da bu başlıkta sayılır.",
      "ornek": "Alttan çekim bir karakteri güçlü, üstten çekim küçük gösterebilir."
     },
     "Kamera hareketi": {
-     "tanim": "Kameranın çekim sırasında yer ya da yön değiştirmesi: pan, tilt, kaydırma (travelling), vinç, elde kamera, zoom gibi.",
+     "tanim": "Kameranın çekim sırasında yön ya da yer değiştirmesi: pan, tilt, kaydırma (travelling), vinç, elde kamera gibi; zoom ise kamera yerinden oynamadan objektifle yapılan ve hareket izlenimi veren bir çerçeve değişimidir.",
      "ornek": "Kamera karakteri arkadan izleyerek koridorda ilerler."
     },
     "Işık": {
      "tanim": "Sahnenin nasıl aydınlatıldığı: ışığın yönü, sertliği, karanlık ile aydınlık arasındaki karşıtlık; atmosferi ve neyin görüneceğini belirler.",
-     "ornek": "Kara filmlerde yüzün yarısı gölgede kalır."
+     "ornek": "Kara filmlerde yüzler çoğu zaman sert gölgelerle yarı karanlıkta bırakılır."
     },
     "Lens ve alan derinliği": {
-     "tanim": "Kullanılan objektifin görüntüyü nasıl biçimlendirdiği; alan derinliği, kadrajda önden arkaya ne kadarının net göründüğüdür.",
+     "tanim": "Kullanılan objektifin (geniş açı, normal, tele) görüntüyü, mesafeleri ve perspektifi nasıl biçimlendirdiği; alan derinliği, kadrajda önden arkaya ne kadarının net göründüğüdür.",
      "ornek": "Arka plan bulanıklaşır, yalnızca öndeki yüz nettir."
     },
     "Renk": {
@@ -332,16 +332,16 @@
      "ornek": "Geçmiş sahneler soluk, bugün canlı renklerle verilir."
     },
     "Kamera içi efekt": {
-     "tanim": "Görsel etkinin bilgisayarda sonradan değil, çekim sırasında gerçek düzenekler, setler ya da kamera hileleriyle yaratılması.",
-     "ornek": "Dönen bir set, oyuncuyu yerçekimsiz gibi gösterir."
+     "tanim": "Görsel etkinin sonradan bilgisayarda değil, çekim sırasında doğrudan kamerada elde edilmesi: çift pozlama, zorunlu perspektif, çekim hızıyla oynama gibi; geniş anlamda gerçek düzeneklerle yapılan pratik efektleri de kapsar.",
+     "ornek": "Zorunlu perspektifle aynı boydaki iki oyuncudan biri dev, öteki küçücük görünür."
     },
     "Ağır ve hızlı çekim": {
-     "tanim": "Saniyede normalden fazla kare çekip normal hızda göstermek hareketi yavaşlatır (ağır çekim); az kare çekmek hızlandırır.",
-     "ornek": "Düşen bir arabanın havada asılı kalıyormuş gibi yavaşlaması."
+     "tanim": "Standart hız saniyede 24 karedir; daha fazla kare çekip normal hızda göstermek hareketi yavaşlatır (ağır çekim), daha az kare çekmek hızlandırır (hızlı çekim).",
+     "ornek": "Havaya fırlayan bir araba, ağır çekimde neredeyse asılı kalmış gibi görünür."
     },
     "En-boy oranı ve format": {
      "tanim": "Görüntünün eninin boyuna oranı (ör. 1.85:1, 2.39:1) ve kullanılan film ya da kamera formatı (35 mm, 65 mm, IMAX, dijital); kadrajın biçimini ve dokusunu belirler.",
-     "ornek": "Geniş ekran oranı manzarayı, dar oran kapalılığı öne çıkarır."
+     "ornek": "Geniş ekran oranı manzarayı, kareye yakın dar oran ise sıkışmışlığı öne çıkarır."
     }
    }
   },
@@ -395,7 +395,7 @@
      "ornek": "Patlamadan hemen sonra her şey sessizleşir."
     },
     "Post-senkron ses (dublaj)": {
-     "tanim": "Konuşmaların ve seslerin çekim sırasında değil, çekimden sonra stüdyoda görüntüye uyularak kaydedilmesi. Yeşilçam'da, özellikle 1960'ların ortasından 1970'lerin ortasına kadar, pek çok film bu yolla seslendirildi.",
+     "tanim": "Konuşmaların ve seslerin çekim sırasında değil, çekimden sonra stüdyoda görüntüye uydurularak kaydedilmesi. Yeşilçam döneminde (kabaca 1950'lerden 1980'lere) filmlerin büyük çoğunluğu bu yolla seslendirildi.",
      "ornek": "Oyuncunun ağzı ile ses arasında hafif bir kayma fark edilir."
     },
     "Dış ses (anlatıcı)": {
@@ -439,7 +439,7 @@
     },
     "Işık": {
      "tanim": "Sahnenin nasıl aydınlatıldığı: ışığın yönü, sertliği, karanlık ile aydınlık arasındaki karşıtlık; atmosferi ve neyin görüneceğini belirler.",
-     "ornek": "Kara filmlerde yüzün yarısı gölgede kalır."
+     "ornek": "Kara filmlerde yüzler çoğu zaman sert gölgelerle yarı karanlıkta bırakılır."
     },
     "Oyuncu konumu ve hareketi": {
      "tanim": "Oyuncuların kadraj içinde nereye yerleştiği ve nasıl hareket ettiği; ilişkileri ve güç dengesini gösterir.",
@@ -501,11 +501,11 @@
      "ornek": "Bir karakter ötekine planı adım adım anlatır."
     },
     "Güvenilmez anlatıcı": {
-     "tanim": "Seyirciye aktarılan anlatımın yanlış, eksik ya da çarpıtılmış olduğunun sonradan anlaşılması.",
+     "tanim": "Seyirciye aktardıkları yanlış, eksik ya da çarpıtılmış olan anlatıcı; bu çoğu zaman filmin ilerleyen bölümünde anlaşılır.",
      "ornek": "Anlatıcının hatırladıklarının gerçek olmadığı ortaya çıkar."
     },
     "Çerçeve hikâye": {
-     "tanim": "Bir hikâyenin başka bir hikâyenin içinde anlatılması; dıştaki hikâye içtekini kucaklar.",
+     "tanim": "Bir hikâyenin başka bir hikâyenin içinde anlatılması; dıştaki hikâye içtekini çerçeveler.",
      "ornek": "Yaşlı bir karakter torunlarına gençliğini anlatır."
     },
     "Uyarlama": {
@@ -550,7 +550,7 @@
      "ornek": "Ekranda bir gül (gösteren), aşk fikrini (gösterilen) çağırır."
     },
     "İkon, indeks, simge": {
-     "tanim": "Peirce'in üçlüsü: ikon benzerlikle (fotoğraf), indeks neden-sonuç bağıyla (duman-ateş), simge uzlaşımla (bayrak) anlam taşır.",
+     "tanim": "Peirce'ün üçlüsü: ikon benzerlikle (fotoğraf), indeks fiziksel ya da nedensel bağla (duman-ateş), simge uzlaşımla (bayrak) anlam taşır.",
      "ornek": "Ayak izi bir indekstir: biri buradan geçmiştir."
     },
     "Düz anlam ve yan anlam": {
@@ -567,14 +567,14 @@
     },
     "Kod": {
      "tanim": "Bir kültürde ya da türde anlamın okunmasını sağlayan ortak kurallar ve alışkanlıklar.",
-     "ornek": "Western'de beyaz şapka iyiyi, siyah şapka kötüyü işaret eder."
+     "ornek": "Klasik western'lerde beyaz şapka çoğu zaman iyiyi, siyah şapka kötüyü işaret eder."
     },
     "Tiplendirme": {
      "tanim": "Karakterlerin bireysel derinlikten çok, seyircinin hemen tanıdığı toplumsal tipler (inek öğrenci, sert öğretmen, şımarık zengin) üzerinden kurulması.",
      "ornek": "Karakterin ilk görünüşünden hangi tipi temsil ettiği anlaşılır."
     },
     "Mit (Barthes)": {
-     "tanim": "Roland Barthes'a göre, bir göstergenin ikinci bir anlam katmanıyla tarihsel ve kültürel olanı “doğal” gibi sunması.",
+     "tanim": "Roland Barthes'a göre, ilk düzeydeki bir göstergenin ikinci bir anlam düzeyinde yeni bir gösterene dönüşerek tarihsel ve kültürel olanı “doğal” gibi sunması.",
      "ornek": "Bir reklamda aile sofrası, belirli bir yaşam biçimini olağan ve evrensel gibi gösterir."
     },
     "İdeoloji": {
@@ -620,7 +620,7 @@
      "ornek": "Aynı oyuncu kadrosunun film film birlikte çalışması."
     },
     "Auteur (yazar-yönetmen) kuramı": {
-     "tanim": "1950'lerde Fransız eleştirmenlerin geliştirdiği, yönetmeni filmin asıl “yazarı” sayan ve filmlerinde kişisel bir imza arayan yaklaşım.",
+     "tanim": "1950'lerde Cahiers du cinéma dergisi çevresindeki Fransız eleştirmenlerin (özellikle Truffaut) ortaya attığı, yönetmeni filmin asıl “yazarı” sayan ve filmlerinde kişisel bir imza arayan yaklaşım; “auteur kuramı” adını 1962'de Amerikalı eleştirmen Andrew Sarris verdi.",
      "ornek": "Farklı türlerde çekilmiş filmlerde aynı yönetmenin bakışını tanımak."
     }
    }
