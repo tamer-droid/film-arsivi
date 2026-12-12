@@ -67,6 +67,18 @@
       "rol": "birincil"
     },
     {
+      "ad": "BFI Sight and Sound, “Non-linear Nolan”",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
+      "spoiler": false,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Jacqueline Furby & Stuart Joy (ed.), The Cinema of Christopher Nolan, Columbia University Press (2015)",
+      "url": "https://doi.org/10.7312/furb17396",
+      "spoiler": false,
+      "rol": "birincil"
+    },
+    {
       "ad": "Wikipedia: Inception",
       "url": "https://en.wikipedia.org/wiki/Inception",
       "spoiler": true,
@@ -110,7 +122,7 @@
     ],
     "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
   },
-  "yonetmen": "Nolan’ın filmleri sıklıkla zaman, hafıza ve kimlik etrafında döner. Bordwell ve Thompson, onun farklı zaman dilimleri arasında paralel kurguya olan ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
+  "yonetmen": "Nolan’ın filmlerinde zaman baştan beri merkezde durur; BFI Sight and Sound onun kronoloji beklentimizi bozan “zaman oyunu” filmlerini ayrı bir yazıda inceler. Nolan sinemasını ele alan akademik derleme The Cinema of Christopher Nolan, yönetmenin başlıca temaları arasında hafıza, zaman ve kimliği sayar. Bordwell ve Thompson da onun farklı zaman dilimleri arasında paralel kurguya ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
   "kameraArkasi": [
     "Minibüsün düşüşü için araç yüksek hızlı kameralarla, saniyede 1.000 kareyi hedefleyerek çekildi; filmdeki ağır çekim buradan geliyor.",
     "Nolan, farklı çekim yerlerinin doğal renk tonlarını kurguya yardımcı olsun diye kullandığını söyledi."
