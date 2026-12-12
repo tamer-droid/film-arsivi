@@ -61,6 +61,12 @@
       "rol": "birincil"
     },
     {
+      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
       "ad": "Wikipedia: Inception",
       "url": "https://en.wikipedia.org/wiki/Inception",
       "spoiler": true,
@@ -104,5 +110,9 @@
     ],
     "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
   },
-  "yonetmen": "Nolan’ın filmleri sıklıkla zaman, hafıza ve kimlik etrafında döner. Bordwell ve Thompson, onun farklı zaman dilimleri arasında paralel kurguya olan ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir."
+  "yonetmen": "Nolan’ın filmleri sıklıkla zaman, hafıza ve kimlik etrafında döner. Bordwell ve Thompson, onun farklı zaman dilimleri arasında paralel kurguya olan ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
+  "kameraArkasi": [
+    "Minibüsün düşüşü için araç yüksek hızlı kameralarla, saniyede 1.000 kareyi hedefleyerek çekildi; filmdeki ağır çekim buradan geliyor.",
+    "Nolan, farklı çekim yerlerinin doğal renk tonlarını kurguya yardımcı olsun diye kullandığını söyledi."
+  ]
 }

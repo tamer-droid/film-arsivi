@@ -21,6 +21,11 @@
       "yorum": "Aynalarla yaratılan sonsuzluk, sinemanın yanılsama gücüne dair bir metafor olarak okunabilir.",
       "destek": "Yanılsamayı Ariadne’nin kendisi kurarken görüyoruz: aynaları yerleştiriyor ve mekân gözümüzün önünde çoğalıyor. Roger Ebert de rüyaların değişen bir mimarisi olduğunu ve Ariadne’nin hedef için yanıltıcı bir labirent-mekân kurduğunu yazar.",
       "baska": "Sahne daha işlevsel bir amaca da hizmet ediyor olabilir: rüya mimarisinin kurallarını seyirciye gösteriyor; Ariadne bunları öğrenirken biz de öğreniyoruz."
+    },
+    {
+      "yorum": "Film bir bütün olarak sinemanın kendisine dair bir alegori gibi de okunabilir.",
+      "destek": "Thomas Elsaesser, Başlangıç’ı bir “meta-sinema” örneği olarak okur: ona göre Cobb bir yönetmen gibi çalışır, hedefi Fischer ise seyirciye karşılık gelir.",
+      "baska": "Bu okuma filmi çok fazla soyutlayabilir; mekânlar aynı zamanda hikâyenin pratik ihtiyaçlarına, yani hedefi yanıltmaya hizmet ediyor."
     }
   ],
   "rewatchExercise": "Ariadne sahnelerinde kadrajın merkezinde kim duruyor? Mekân değişirken kamera onun bakışını mı, Cobb’unkini mi izliyor?",
@@ -44,6 +49,12 @@
       "rol": "birincil"
     },
     {
+      "ad": "Thomas Elsaesser, “Mind-Games, Meta Cinema and Self-Allegory: The Case of Inception”",
+      "url": "https://czasopisma.bg.ug.edu.pl/index.php/panoptikum/article/download/4334/3627",
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
       "ad": "Wikipedia: Inception",
       "url": "https://en.wikipedia.org/wiki/Inception",
       "spoiler": true,
@@ -51,5 +62,8 @@
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır."
+  "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır.",
+  "kameraArkasi": [
+    "Paris’te yaklaşık bir hafta çekim yapıldı. Nolan, rüyaların gereksiz gerçeküstücülükten uzak, gerçek gibi hissettirmesini istediğini söyledi."
+  ]
 }

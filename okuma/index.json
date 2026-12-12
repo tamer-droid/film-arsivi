@@ -8,7 +8,8 @@
       "inception-ariadne-mekan",
       "inception-surekli-aciklama",
       "inception-totem",
-      "inception-yonetmen-dili"
+      "inception-yonetmen-dili",
+      "inception-yapim"
     ]
   },
   "okumalar": {
@@ -80,6 +81,16 @@
       "dosya": "r/inception-yonetmen-dili.json",
       "kavramlar": [
         "tur-karisimi",
+        "kamera-ici-efekt"
+      ]
+    },
+    "inception-yapim": {
+      "ad": "Kamera arkası",
+      "dk": 3,
+      "eksen": "yapim",
+      "konu": "teknoloji",
+      "dosya": "r/inception-yapim.json",
+      "kavramlar": [
         "kamera-ici-efekt"
       ]
     }
