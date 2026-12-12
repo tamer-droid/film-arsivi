@@ -39,7 +39,48 @@
       "ad": "Sahne üzerine inceleme (Zaragoza Üniversitesi, s. 17)",
       "url": "https://zaguan.unizar.es/record/94739/files/TAZ-TFG-2020-1774.pdf?version=1#page=17",
       "spoiler": true
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
     }
   ],
-  "reviewStatus": "pilot"
+  "reviewStatus": "pilot",
+  "eksen": "kurgu",
+  "sema": {
+    "tip": "zaman-katmanlari",
+    "baslik": "Üç rüya katmanı, üç ayrı zaman hızı",
+    "kural": "Her alt katmanda zaman daha yavaş akar. Üstteki kısa bir an, altta çok daha uzun yaşanır. Uyandırma (kick) müzikle zamanlanır ve üç katmanı aynı anda uyandırmalıdır.",
+    "katmanlar": [
+      {
+        "ad": "Katman 1 · Yağmurlu şehir",
+        "kisa": "Minibüs",
+        "metin": "Yusuf’un rüyası. Minibüs köprüden düşüyor; bu düşüş bütün alt katmanların saati oluyor.",
+        "oran": 1
+      },
+      {
+        "ad": "Katman 2 · Otel",
+        "kisa": "Otel",
+        "metin": "Arthur’un rüyası. Yukarıdaki düşüş burada yerçekimini bozuyor; ekip zamana karşı çalışıyor.",
+        "oran": 2.4
+      },
+      {
+        "ad": "Katman 3 · Karlı kale",
+        "kisa": "Kar kalesi",
+        "metin": "Eames’in rüyası. En uzun zaman burada yaşanıyor; ekip hedefe ulaşmaya çalışıyor.",
+        "oran": 5
+      }
+    ],
+    "kesmeler": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0
+    ],
+    "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
+  }
 }

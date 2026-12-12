@@ -1,19 +1,100 @@
 {
-  "surum": 1,
+  "surum": 2,
   "konular": {
-    "sanatlar": {"ad": "Sanatlarla ilişki", "sira": 1},
-    "teknoloji": {"ad": "Görüntü ve ses teknolojisi", "sira": 2},
-    "sinema-dili": {"ad": "Sinema dili", "sira": 3},
-    "tarih": {"ad": "Sinema tarihi", "sira": 4},
-    "kuram": {"ad": "Kuram ve yorum", "sira": 5},
-    "medya": {"ad": "Medya", "sira": 6},
-    "dijital": {"ad": "Dijital dönüşüm", "sira": 7}
+    "sanatlar": {
+      "ad": "Sanatlarla ilişki",
+      "sira": 1
+    },
+    "teknoloji": {
+      "ad": "Görüntü ve ses teknolojisi",
+      "sira": 2
+    },
+    "sinema-dili": {
+      "ad": "Sinema dili",
+      "sira": 3
+    },
+    "tarih": {
+      "ad": "Sinema tarihi",
+      "sira": 4
+    },
+    "kuram": {
+      "ad": "Kuram ve yorum",
+      "sira": 5
+    },
+    "medya": {
+      "ad": "Medya",
+      "sira": 6
+    },
+    "dijital": {
+      "ad": "Dijital dönüşüm",
+      "sira": 7
+    }
   },
   "terimler": {
     "paralel-kurgu": {
       "ad": "Paralel kurgu",
       "konu": "sinema-dili",
       "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez."
+    },
+    "kamera-ici-efekt": {
+      "ad": "Kamera içi efekt",
+      "konu": "teknoloji",
+      "tanim": "Bir etkinin sonradan bilgisayarda eklenmek yerine çekim sırasında, kameranın önünde gerçek bir düzenekle yaratılması: dönen setler, maketler, mekanik düzenekler gibi."
+    },
+    "diegetik-ses": {
+      "ad": "Diegetik ses",
+      "konu": "teknoloji",
+      "tanim": "Kaynağı filmin dünyasında olan ve karakterlerin de duyabildiği ses: bir radyodan çalan şarkı gibi. Yalnızca seyircinin duyduğu film müziği ise diegetik olmayan sestir."
+    },
+    "mizansen": {
+      "ad": "Mizansen",
+      "konu": "sinema-dili",
+      "tanim": "Kadrajın içine yerleştirilen her şey: mekân, dekor, ışık, kostüm ve oyuncuların konumu. Plan içinde neyin nerede durduğu anlam üretir."
+    },
+    "aciklama-exposition": {
+      "ad": "Açıklama (exposition)",
+      "konu": "kuram",
+      "tanim": "Seyirciye hikâyeyi anlaması için gereken bilgilerin verilmesi: kurallar, geçmiş olaylar, plan. Genellikle diyalogla, bazen görüntüyle yapılır."
+    },
+    "gosterge": {
+      "ad": "Gösterge",
+      "konu": "kuram",
+      "tanim": "Kendisinden başka bir şeyi temsil eden işaret. Filmde bir nesne, renk ya da ses tekrarlandıkça bir anlam taşımaya başlayabilir."
+    },
+    "tur-karisimi": {
+      "ad": "Tür karışımı",
+      "konu": "tarih",
+      "tanim": "Bir filmin birden fazla türün kalıplarını bir arada kullanması: bir soygun filminin yapısıyla bilimkurgunun fikrini birleştirmek gibi."
+    }
+  },
+  "eksenler": {
+    "kurgu": {
+      "ad": "Kurgu",
+      "sira": 1
+    },
+    "goruntu": {
+      "ad": "Görüntü",
+      "sira": 2
+    },
+    "ses": {
+      "ad": "Ses",
+      "sira": 3
+    },
+    "mizansen": {
+      "ad": "Mizansen",
+      "sira": 4
+    },
+    "anlati": {
+      "ad": "Anlatı",
+      "sira": 5
+    },
+    "gostergebilim": {
+      "ad": "Göstergebilim",
+      "sira": 6
+    },
+    "yonetmen-dili": {
+      "ad": "Yönetmen dili",
+      "sira": 7
     }
   }
 }

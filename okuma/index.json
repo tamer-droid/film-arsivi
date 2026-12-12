@@ -1,9 +1,65 @@
 {
-  "surum": 1,
+  "surum": 2,
   "filmler": {
-    "tt1375666": ["inception-paralel-kurgu"]
+    "tt1375666": [
+      "inception-paralel-kurgu",
+      "inception-donen-koridor",
+      "inception-piaf-zamanlama",
+      "inception-ariadne-mekan",
+      "inception-surekli-aciklama",
+      "inception-totem",
+      "inception-yonetmen-dili"
+    ]
   },
   "okumalar": {
-    "inception-paralel-kurgu": {"ad": "Paralel kurgu", "dk": 4, "konu": "sinema-dili", "dosya": "r/inception-paralel-kurgu.json"}
+    "inception-paralel-kurgu": {
+      "ad": "Paralel kurgu",
+      "dk": 5,
+      "eksen": "kurgu",
+      "konu": "sinema-dili",
+      "dosya": "r/inception-paralel-kurgu.json"
+    },
+    "inception-donen-koridor": {
+      "ad": "Kamera içi efekt",
+      "dk": 4,
+      "eksen": "goruntu",
+      "konu": "teknoloji",
+      "dosya": "r/inception-donen-koridor.json"
+    },
+    "inception-piaf-zamanlama": {
+      "ad": "Diegetik müzik",
+      "dk": 4,
+      "eksen": "ses",
+      "konu": "teknoloji",
+      "dosya": "r/inception-piaf-zamanlama.json"
+    },
+    "inception-ariadne-mekan": {
+      "ad": "Mekân ve mizansen",
+      "dk": 4,
+      "eksen": "mizansen",
+      "konu": "sinema-dili",
+      "dosya": "r/inception-ariadne-mekan.json"
+    },
+    "inception-surekli-aciklama": {
+      "ad": "Sürekli açıklama",
+      "dk": 4,
+      "eksen": "anlati",
+      "konu": "kuram",
+      "dosya": "r/inception-surekli-aciklama.json"
+    },
+    "inception-totem": {
+      "ad": "Gösterge: totem",
+      "dk": 4,
+      "eksen": "gostergebilim",
+      "konu": "kuram",
+      "dosya": "r/inception-totem.json"
+    },
+    "inception-yonetmen-dili": {
+      "ad": "Tür karışımı",
+      "dk": 4,
+      "eksen": "yonetmen-dili",
+      "konu": "tarih",
+      "dosya": "r/inception-yonetmen-dili.json"
+    }
   }
 }

@@ -1,0 +1,46 @@
+{
+  "readingId": "inception-yonetmen-dili",
+  "filmId": "tt1375666",
+  "eksen": "yonetmen-dili",
+  "conceptIds": [
+    "tur-karisimi",
+    "kamera-ici-efekt"
+  ],
+  "konu": "tarih",
+  "beforeQuestion": {
+    "baslik": "Bu film hangi türden?",
+    "metin": "Filmi üç türle tarif etmeyi dene. Hangi sahneler sana bir soygun filmini, hangileri bilimkurguyu, hangileri eski bir kara filmi hatırlatıyor?"
+  },
+  "sceneObservation": {
+    "etiket": "yönetmen dili",
+    "baslik": "Soygun, bilimkurgu ve kara film",
+    "metin": "Film soygun filminin yapısını bilimkurgu fikriyle birleştiriyor. Cobb’un rüyalarında sürekli beliren Mal, onun kontrol edemediği tehditkâr bir varlık olarak kara filmlerin tehlikeli kadın figürünü çağrıştırıyor."
+  },
+  "viewerQuestion": "Mal’i bir kötü karakter olarak mı, yoksa Cobb’un kendi içindeki bir şey olarak mı izledin?",
+  "interpretations": [
+    {
+      "yorum": "Yönetmen dili burada türleri üst üste bindirmekten doğuyor: soygunun mantığı, bilimkurgunun fikri ve kara filmin karanlık duygusu aynı yapıda birleşiyor.",
+      "destek": "Wikipedia’ya göre Nolan filmde bilimkurgu, soygun ve kara film türlerini birleştirdi ve Mal’i femme fatale’in özü olarak tanımladı. Nolan ayrıca mümkün olduğunca çok şeyi kamerada, gerçek düzeneklerle çekmeyi tercih ettiğini söyledi.",
+      "baska": "Bu dil bir mekanizma sevgisi olarak da okunabilir: bazı eleştirmenler filmin temalarını sıradan buldu, ilgiyi daha çok yapısına ve anlatım yöntemine yöneltti."
+    }
+  ],
+  "rewatchExercise": "Filmi yalnızca Mal’in göründüğü sahneler üzerinden düşün. Işık, renk ya da müzik o sahnelerde değişiyor mu?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt0209144",
+      "soru": "Aynı yönetmenin bu filminde zaman ve bellek nasıl bir yapı kuruyor?"
+    },
+    {
+      "filmId": "tt5013056",
+      "soru": "Bu filmde zamanın farklı hızlarda aktığı olaylar nasıl birbirine bağlanıyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}

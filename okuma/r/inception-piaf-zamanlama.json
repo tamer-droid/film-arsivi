@@ -1,0 +1,41 @@
+{
+  "readingId": "inception-piaf-zamanlama",
+  "filmId": "tt1375666",
+  "eksen": "ses",
+  "conceptIds": [
+    "diegetik-ses"
+  ],
+  "konu": "teknoloji",
+  "beforeQuestion": {
+    "baslik": "Bu müziği karakterler de duyuyor mu?",
+    "metin": "Film boyunca bazı müzikleri yalnızca sen duyarsın, bazılarını karakterler de duyar. İkisini ayırt etmeye çalış: karakterler müziğe tepki veriyor mu?"
+  },
+  "sceneObservation": {
+    "etiket": "ses",
+    "baslik": "Bir şarkı, bir saat",
+    "metin": "Édith Piaf’ın “Non, je ne regrette rien” şarkısı filmde rüyaların zamanlamasında kullanılıyor: ekip bu şarkıyı duyduğunda uyanma zamanının yaklaştığını anlıyor."
+  },
+  "viewerQuestion": "Şarkıyı ilk duyduğunda bunun bir uyarı olduğunu anladın mı, yoksa sonradan mı fark ettin?",
+  "interpretations": [
+    {
+      "yorum": "Şarkı, katmanlar arasında taşınan ortak bir saat gibi çalışıyor; her katmanda aynı sesin duyulması seyirciye katmanların birbirine bağlı olduğunu hatırlatıyor.",
+      "destek": "Wikipedia’ya göre şarkı rüyaları zamanlamak için film boyunca kullanılıyor ve Hans Zimmer şarkının parçalarını film müziğinin içine işledi.",
+      "baska": "Ses bir duygu katmanı olarak da okunabilir: Zimmer müziği Cobb’un hislerine uygun olarak nostalji ve hüzünle dolu diye tanımlamış."
+    }
+  ],
+  "rewatchExercise": "Şarkının duyulduğu anları not et. Aynı anda film müziği değişiyor mu? Şarkı ile müzik arasında ortak bir şey duyabiliyor musun?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt5013056",
+      "soru": "Bu filmde zamanın aktığını sana müzik ya da ses nasıl hissettiriyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}
