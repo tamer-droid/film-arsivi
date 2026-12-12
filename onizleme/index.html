@@ -321,9 +321,9 @@ function openFilm(f,keepScroll,isRnd){if(!keepScroll||FO.film!==f.key)foReset(f)
   ${f.en?`<div class="ln en2"><i>${esc(f.en)}</i></div>`:''}<div class="ln mt2">${[f.y||'',f.ct.join(', '),f.mn?f.mn+' dk':'',f.gs.join(', ')].filter(Boolean).map(x=>esc(String(x))).join(' · ')}</div>
   ${(f.ds.length||f.as.length)?`<div class="crew" id="crew" data-kunye role="button" tabindex="0" aria-expanded="false" data-tt="Tamamını göster">${f.ds.length?`<span class="crl">Yönetmen</span> ${nb(f.ds.slice(0,3),'data-d')}`:''}${f.as.length?`<span class="crs"></span><span class="crl">Oyuncular</span> ${nb(f.as.slice(0,12),'data-p')}`:''}<span class="kmore" aria-hidden="true">…</span></div><div class="kunye" id="kunye" hidden></div>`:''}
   
-  ${f.im?'<div class="fsw" id="fsw" hidden><small class="fhd">Film konusu</small><p class="fsum" id="fsum" role="button" tabindex="0" aria-expanded="false" data-tt="Tamamını göster"></p></div>':''}${f.o?`<div class="ln">${esc(f.o)}</div>`:''}
+  ${f.fm.length?`<div class="awrow"><small class="fhd">Kazandığı ödüller</small><span class="awr awsm">${awHtml(f,22)}</span><div class="awbox" id="awbox" hidden></div></div>`:''}${f.im?'<div class="fsw" id="fsw" hidden><small class="fhd">Film konusu</small><p class="fsum" id="fsum" role="button" tabindex="0" aria-expanded="false" data-tt="Tamamını göster"></p></div>':''}${f.o?`<div class="ln">${esc(f.o)}</div>`:''}
   
-  ${f.fm.length?`<div class="awrow"><small class="fhd">Kazandığı ödüller</small><span class="awr awsm">${awHtml(f,22)}</span><div class="awbox" id="awbox" hidden></div></div>`:''}
+  
   
   ${predBlock(f,v)}
   
