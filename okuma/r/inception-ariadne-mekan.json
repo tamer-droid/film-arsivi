@@ -18,8 +18,8 @@
   "viewerQuestion": "Ariadne mekânı değiştirdikçe ona bakışın değişti mi? Mekânı kuran kişiye daha çok mu güvendin?",
   "interpretations": [
     {
-      "yorum": "Aynalarla yaratılan sonsuzluk, sinemanın yanılsama gücüne dair bir metafor olarak görülebilir.",
-      "destek": "Wikipedia’ya göre La Croix’dan Stephanie Dreyfus, köprü altındaki aynaları sinemanın yanılsama gücü için güçlü bir metafor olarak yorumladı.",
+      "yorum": "Aynalarla yaratılan sonsuzluk, sinemanın yanılsama gücüne dair bir metafor olarak okunabilir.",
+      "destek": "Yanılsamayı Ariadne’nin kendisi kurarken görüyoruz: aynaları yerleştiriyor ve mekân gözümüzün önünde çoğalıyor. Roger Ebert de rüyaların değişen bir mimarisi olduğunu ve Ariadne’nin hedef için yanıltıcı bir labirent-mekân kurduğunu yazar.",
       "baska": "Sahne daha işlevsel bir amaca da hizmet ediyor olabilir: rüya mimarisinin kurallarını seyirciye gösteriyor; Ariadne bunları öğrenirken biz de öğreniyoruz."
     }
   ],
@@ -32,11 +32,16 @@
   ],
   "sources": [
     {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "Roger Ebert, Inception eleştirisi (2010)",
+      "url": "https://www.rogerebert.com/reviews/inception-2010",
+      "spoiler": true
+    },
+    {
+      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
       "spoiler": true
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Rüya mekânları için Nolan gerçek mekânları ve inşa edilmiş setleri kullandı; film altı ülkede çekildi."
+  "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır."
 }

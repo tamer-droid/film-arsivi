@@ -19,8 +19,8 @@
   "interpretations": [
     {
       "yorum": "Şarkı, katmanlar arasında taşınan ortak bir saat gibi çalışıyor; her katmanda aynı sesin duyulması seyirciye katmanların birbirine bağlı olduğunu hatırlatıyor.",
-      "destek": "Wikipedia’ya göre şarkı rüyaları zamanlamak için film boyunca kullanılıyor ve Hans Zimmer şarkının parçalarını film müziğinin içine işledi.",
-      "baska": "Ses bir duygu katmanı olarak da okunabilir: Zimmer müziği Cobb’un hislerine uygun olarak nostalji ve hüzünle dolu diye tanımlamış."
+      "destek": "NPR’a göre karakterler bu şarkıyı birbirlerini uyanma zamanının geldiği konusunda uyarmak için çalıyor; Hans Zimmer de film müziğinin iki notalık ana motifini şarkının yavaşlatılmış bir hâlinden türettiğini söyledi.",
+      "baska": "Bu tercih bir oyun olarak da okunabilir: Zimmer, müziğin tamamının şarkının temposunun bölünmesi ve katlanmasıyla kurulduğunu anlatmış. Rüyada zamanın yavaşlaması fikri müziğin yapısına da taşınmış olabilir."
     }
   ],
   "rewatchExercise": "Şarkının duyulduğu anları not et. Aynı anda film müziği değişiyor mu? Şarkı ile müzik arasında ortak bir şey duyabiliyor musun?",
@@ -32,11 +32,21 @@
   ],
   "sources": [
     {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "NPR, “The Music Of Inception Exposed” (2010)",
+      "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
       "spoiler": true
+    },
+    {
+      "ad": "No Film School, Hans Zimmer söyleşisi",
+      "url": "https://nofilmschool.com/2018/07/watch-hans-zimmer-scoring-gladiator-interstellar",
+      "spoiler": false
+    },
+    {
+      "ad": "Post Magazine, Christopher Nolan söyleşisi (2010)",
+      "url": "https://www.postmagazine.com/Publications/Post-Magazine/2010/August-1-2010/DIRECTORS-CHAIR-CHRISTOPHER-NOLAN-INCEPTION.aspx",
+      "spoiler": false
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan’ın filmlerinde müziğin ve sesin etkileyici kullanımı bir imza olarak görülür. Başlangıç’ın müziği çekimlerle eş zamanlı olarak yazıldı."
+  "yonetmen": "Nolan bu filmde sesin seyirciye bilgi veren temel bir oyuncu olduğunu söyler. Zimmer de müziği çekimlerle paralel olarak yazdığını anlatır."
 }

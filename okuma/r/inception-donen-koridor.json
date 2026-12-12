@@ -19,7 +19,7 @@
   "interpretations": [
     {
       "yorum": "Gerçek bir dönen set, bedenlerin yerçekimine gerçekten tepki vermesini sağladığı için sahneye inandırıcılık katıyor olabilir.",
-      "destek": "Wikipedia’ya göre otel koridoru 360 derece dönebilen gerçek bir set olarak inşa edildi ve fikir Kubrick’in 2001: Bir Uzay Destanı’ndaki bir teknikten esinlendi.",
+      "destek": "American Cinematographer’a göre sıfır yerçekimi sahnesi için 360 derece dönebilen bir koridor seti kullanıldı. Görüntü yönetmeni Wally Pfister, dönen koridorun 2001: Bir Uzay Destanı’ndaki dönen bölmeyi andırdığını söyledi.",
       "baska": "Aynı tercih bir gösteri ve saygı duruşu olarak da okunabilir: seyirci sahnenin nasıl çekildiğini merak ettikçe filmle ilgili konuşma büyüyor."
     }
   ],
@@ -32,9 +32,14 @@
   ],
   "sources": [
     {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
       "spoiler": true
+    },
+    {
+      "ad": "TheWrap, Wally Pfister söyleşisi",
+      "url": "https://www.thewrap.com/movies/article/inception-cinematographer-3-d-may-be-flash-pan-22480",
+      "spoiler": false
     },
     {
       "ad": "Yale Film Analysis",
@@ -43,5 +48,5 @@
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan rüya sahnelerinde bilgisayar efektini az kullanmayı, mümkün olan her şeyi kamerada, gerçek düzeneklerle çekmeyi tercih etti."
+  "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler."
 }

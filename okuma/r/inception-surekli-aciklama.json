@@ -19,8 +19,8 @@
   "interpretations": [
     {
       "yorum": "Açıklama burada filmin ana biçimsel aracı: plan anlatımı neredeyse kesintisiz sürüyor ve karakterler daha çok becerileri ve rolleriyle tanımlanıyor.",
-      "destek": "Wikipedia’ya göre Kristin Thompson, filmin minibüs köprüden düşmeye başlayana kadarki dörtte üçünün olay örgüsünü açıklamaya ayrıldığını öne sürdü; Ariadne’yi canlandıran oyuncu da karakterin seyirciye vekâlet ettiğini söyledi.",
-      "baska": "Eleştirmen David Denby ise bu yoğun açıklamayı bir zaaf olarak gördü: ona göre film neler olduğunu anlatabilmek için sayfalarca diyaloğa ihtiyaç duyuyor."
+      "destek": "Kristin Thompson’a göre film, yeni kuralların açıklanmasını karakterler arasındaki ana iletişim biçimine çeviriyor; kişisel ilişkiler, umutlar ve şüpheler büyük ölçüde geri planda kalıyor. Ariadne’nin işlevi ise diğerlerinden farklı.",
+      "baska": "Eleştirmen Jim Emerson buna karşı çıkar: ona göre filmdeki rüyalar rüya gibi işlemez; neden-sonuç ilişkisi düz bir zaman çizgisinde ilerler."
     }
   ],
   "rewatchExercise": "İkinci izleyişte kuralların anlatıldığı sahneleri say. Hangisi gerçekten gerekliydi, hangisini atlasan da anlardın?",
@@ -32,11 +32,26 @@
   ],
   "sources": [
     {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "Kristin Thompson, Observations on Film Art (2010)",
+      "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
+      "spoiler": true
+    },
+    {
+      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+      "spoiler": true
+    },
+    {
+      "ad": "Jim Emerson, RogerEbert.com Scanners (2010)",
+      "url": "https://www.rogerebert.com/scanners/inception-has-christopher-nolan-forgotten-how-to-dream",
+      "spoiler": true
+    },
+    {
+      "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
+      "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
       "spoiler": true
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan hikâyeye bir soygun filmi yapısıyla başladı, çünkü açıklama bu türün temel bir öğesidir; ardından yapıyı rüyalar ve bilinçaltı dünyasına uyan duygusal bir anlatıyla genişletti."
+  "yonetmen": "Nolan soygun filmini model aldığını söyler, çünkü ona göre başka filmlerde sıkıcı olan açıklama, soygun filminde hikâyenin özü olur. Maclean’s’e verdiği söyleşide soygun filminin açıklamanın yalnızca serbest değil, gerekli olduğu tek tür olduğunu belirtir."
 }
