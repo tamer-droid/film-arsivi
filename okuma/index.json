@@ -28,6 +28,9 @@
    "dosya": "r/inception-paralel-kurgu.json",
    "kavramlar": [
     "paralel-kurgu"
+   ],
+   "ogeler": [
+    "Paralel kurgu"
    ]
   },
   "inception-donen-koridor": {
@@ -38,6 +41,10 @@
    "dosya": "r/inception-donen-koridor.json",
    "kavramlar": [
     "kamera-ici-efekt"
+   ],
+   "ogeler": [
+    "Kamera içi efekt",
+    "Kamera hareketi"
    ]
   },
   "inception-piaf-zamanlama": {
@@ -48,6 +55,10 @@
    "dosya": "r/inception-piaf-zamanlama.json",
    "kavramlar": [
     "diegetik-ses"
+   ],
+   "ogeler": [
+    "Diegetik ses",
+    "Film müziği"
    ]
   },
   "inception-ariadne-mekan": {
@@ -58,6 +69,9 @@
    "dosya": "r/inception-ariadne-mekan.json",
    "kavramlar": [
     "mizansen"
+   ],
+   "ogeler": [
+    "Mekân ve dekor"
    ]
   },
   "inception-surekli-aciklama": {
@@ -68,6 +82,9 @@
    "dosya": "r/inception-surekli-aciklama.json",
    "kavramlar": [
     "aciklama-exposition"
+   ],
+   "ogeler": [
+    "Açıklama (exposition)"
    ]
   },
   "inception-totem": {
@@ -78,6 +95,10 @@
    "dosya": "r/inception-totem.json",
    "kavramlar": [
     "gosterge"
+   ],
+   "ogeler": [
+    "Motif",
+    "İkon, indeks, simge"
    ]
   },
   "inception-yonetmen-dili": {
@@ -89,6 +110,10 @@
    "kavramlar": [
     "tur-karisimi",
     "kamera-ici-efekt"
+   ],
+   "ogeler": [
+    "Tür kullanımı",
+    "Görsel üslup"
    ]
   },
   "hababam-kurgu": {
@@ -100,7 +125,10 @@
    "kavramlar": [
     "uzun-plan"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Uzun plan (long take)"
+   ]
   },
   "hababam-dublaj": {
    "ad": "Dublaj ve müzik",
@@ -111,7 +139,11 @@
    "kavramlar": [
     "post-senkron-ses"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Post-senkron ses (dublaj)",
+    "Film müziği"
+   ]
   },
   "hababam-sinif": {
    "ad": "Sınıf ve topluluk",
@@ -123,7 +155,11 @@
     "mizansen",
     "toplu-oyuncu-kadrosu"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Mekân ve dekor",
+    "Oyuncu konumu ve hareketi"
+   ]
   },
   "hababam-uyarlama": {
    "ad": "Romandan filme",
@@ -134,7 +170,10 @@
    "kavramlar": [
     "uyarlama"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Uyarlama"
+   ]
   },
   "hababam-tipler": {
    "ad": "Tipler ve gülmenin yönü",
@@ -146,7 +185,10 @@
     "tiplendirme",
     "gosterge"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Tiplendirme"
+   ]
   },
   "hababam-arzu-ekolu": {
    "ad": "Arzu Film ekolü",
@@ -158,7 +200,11 @@
     "toplu-oyuncu-kadrosu",
     "tur-karisimi"
    ],
-   "onizleme": true
+   "onizleme": true,
+   "ogeler": [
+    "Tür kullanımı",
+    "İş birlikleri"
+   ]
   }
  }
 }
