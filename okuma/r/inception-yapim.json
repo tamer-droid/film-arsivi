@@ -1,55 +1,86 @@
 {
-  "readingId": "inception-yapim",
-  "filmId": "tt1375666",
-  "eksen": "yapim",
-  "conceptIds": [
-    "kamera-ici-efekt"
-  ],
-  "konu": "teknoloji",
-  "beforeQuestion": {
-    "baslik": "",
-    "metin": ""
+ "readingId": "inception-yapim",
+ "filmId": "tt1375666",
+ "eksen": "yapim",
+ "conceptIds": [
+  "kamera-ici-efekt"
+ ],
+ "konu": "teknoloji",
+ "beforeQuestion": {
+  "baslik": "",
+  "metin": ""
+ },
+ "sceneObservation": {
+  "etiket": "kamera arkası",
+  "baslik": "Altı ülke, 92 gün",
+  "metin": "Film 92 günde ve altı ülkede çekildi. Çekimler Japonya’da hava çekimleri ve hızlı tren dış çekimleriyle başladı; ana setler İngiltere’de, Cardington’daki eski bir zeplin hangarında kuruldu."
+ },
+ "viewerQuestion": "Hangi sahnede gerçek bir set gördüğünü, hangisinde bilgisayar efekti gördüğünü düşündün? Bu tahmin sahneyi nasıl izlediğini değiştirdi mi?",
+ "interpretations": [
+  {
+   "yorum": "Gerçek setler ve mekânlar, rüyaların gerçek gibi hissettirmesi hedefine hizmet ediyor.",
+   "destek": "American Cinematographer’a göre Nolan amacının rüyaları gereksiz gerçeküstücülükten kaçınarak gerçek gibi hissettirmek olduğunu söyledi; Pfister de mümkün olduğunca çok şeyi kamerada çekme ilkesini ve doğal kaynaklara dayalı, gerçekçi bir ışık yaklaşımını anlattı.",
+   "baska": "Aynı tercih bir mühendislik gösterisine de dönüşebilir: dev setler ve teknik başarılar, hikâyenin önüne geçme riski taşır."
+  }
+ ],
+ "kameraArkasi": [
+  "Çekim yerleri: Japonya (iki gün), Paris (bir hafta), Fas (iki hafta), Los Angeles şehir merkezi (yağmur altında üç hafta aksiyon), kale dış çekimleri için Kanada’da Calgary’nin batısındaki Kananaskis bölgesi; ayrıca University College London.",
+  "Ana format anamorfik 35 mm’ydi. Büyük sahnelerde 65 mm, hava çekimlerinde VistaVision kullanıldı. Elde kamera yaklaşımı nedeniyle IMAX tercih edilmedi.",
+  "Yalnızca iki Kodak film stoku kullanıldı; Pfister stok değiştirmek yerine ışığı ya da pozlamayı değiştirdi.",
+  "Karlı kalenin bir maketi de yapılıp patlatıldı; kayak sahneleri kayaklı bir kameraman tarafından elde çekildi."
+ ],
+ "rewatchExercise": "Kar kalesi ve şehir sahnelerinde renklere dikkat et. Hangi katmanda olduğunu yalnızca renkten anlayabiliyor musun?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt0062622",
+   "soru": "Dönen set fikrinin esinlendiği bu filmde teknik çözümler sahneyi nasıl hissettiriyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+   "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "sceneObservation": {
-    "etiket": "kamera arkası",
-    "baslik": "Altı ülke, 92 gün",
-    "metin": "Film 92 günde ve altı ülkede çekildi. Çekimler Japonya’da hava çekimleri ve hızlı tren dış çekimleriyle başladı; ana setler İngiltere’de, Cardington’daki eski bir zeplin hangarında kuruldu."
+  {
+   "ad": "Jeffrey Ressner, 'The Traditionalist', DGA Quarterly, İlkbahar 2012",
+   "url": "https://dga.org/craft/dgaq/issues/1202-spring-2012/dga-interview-christopher-nolan",
+   "spoiler": false,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Hangi sahnede gerçek bir set gördüğünü, hangisinde bilgisayar efekti gördüğünü düşündün? Bu tahmin sahneyi nasıl izlediğini değiştirdi mi?",
-  "interpretations": [
-    {
-      "yorum": "Gerçek setler ve mekânlar, rüyaların gerçek gibi hissettirmesi hedefine hizmet ediyor.",
-      "destek": "American Cinematographer’a göre Nolan amacının rüyaları gereksiz gerçeküstücülükten kaçınarak gerçek gibi hissettirmek olduğunu söyledi; Pfister de mümkün olduğunca çok şeyi kamerada çekme ilkesini ve doğal kaynaklara dayalı, gerçekçi bir ışık yaklaşımını anlattı.",
-      "baska": "Aynı tercih bir mühendislik gösterisine de dönüşebilir: dev setler ve teknik başarılar, hikâyenin önüne geçme riski taşır."
-    }
-  ],
-  "kameraArkasi": [
-    "Çekim yerleri: Japonya (iki gün), Paris (bir hafta), Fas (iki hafta), Los Angeles şehir merkezi (yağmur altında üç hafta aksiyon), kale dış çekimleri için Kanada’da Calgary’nin batısındaki Kananaskis bölgesi; ayrıca University College London.",
-    "Ana format anamorfik 35 mm’ydi. Büyük sahnelerde 65 mm, hava çekimlerinde VistaVision kullanıldı. Elde kamera yaklaşımı nedeniyle IMAX tercih edilmedi.",
-    "Yalnızca iki Kodak film stoku kullanıldı; Pfister stok değiştirmek yerine ışığı ya da pozlamayı değiştirdi.",
-    "Karlı kalenin bir maketi de yapılıp patlatıldı; kayak sahneleri kayaklı bir kameraman tarafından elde çekildi."
-  ],
-  "rewatchExercise": "Kar kalesi ve şehir sahnelerinde renklere dikkat et. Hangi katmanda olduğunu yalnızca renkten anlayabiliyor musun?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt0062622",
-      "soru": "Dönen set fikrinin esinlendiği bu filmde teknik çözümler sahneyi nasıl hissettiriyor?"
-    }
-  ],
-  "yonetmen": "Nolan ve Pfister rüyaların gerçek gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
-  "sources": [
-    {
-      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
-      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot"
+  {
+   "ad": "Bob Fisher, 'Encore Performance: Wally Pfister ASC / Inception', British Cinematographer, 2015",
+   "url": "https://britishcinematographer.co.uk/wally-pfister-asc-inception/",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "The Scotsman, 4 Temmuz 2010 + Post Magazine, 'Director's Chair: Christopher Nolan – Inception', 1 Ağustos 2010",
+   "url": "https://www.scotsman.com/news/interview-christopher-nolan-director-and-leonardo-dicaprio-actor-2460247",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Rüyaların olağanüstülüğünü değil gerçekliğini göstermek istediklerini, bu yüzden elde kamerayla, daha kendiliğinden çektiklerini ve IMAX'i kullanmadıklarını söyler."
+  },
+  {
+   "kim": "Emma Thomas (yapımcı)",
+   "metin": "Gerçek mekânda çekmenin farkını anlatır: Fas'mış gibi yapılan bir sette de harika şeyler yapılabilir, ama gerçek mekânlarda enerji farklı hissedilir. (Film Japonya, Fas, Fransa, Kanada, ABD ve İngiltere'de çekildi.)"
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Efekt ekibine üzerine çalışabileceği gerçek görüntü vermek için mümkün olan her şeyi kamerada çektiğini söyler. Ona göre bu tür filmlerde genellikle 1.500–2.000 efekt planı olurken Başlangıç'ta yaklaşık 450 plan var (başka bir röportajda '500 civarı' der). Filmi dijital değil fotokimyasal yöntemle tamamladılar, çünkü bu yol en kısa sürede ve en iyi fiyata açık ara en iyi sonucu veriyordu."
+  }
+ ]
 }

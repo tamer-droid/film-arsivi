@@ -62,6 +62,24 @@
    "rol": "teyit"
   },
   {
+   "ad": "Jeffrey Ressner, 'The Traditionalist', DGA Quarterly, İlkbahar 2012",
+   "url": "https://dga.org/craft/dgaq/issues/1202-spring-2012/dga-interview-christopher-nolan",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Steve Pond, 'The Art of Inception: Dreaming Big', TheWrap, 2010-11 ödül sezonu",
+   "url": "https://www.thewrap.com/art-inception-dreaming-big-24712",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Trevor Hogg, Lee Smith röportajı, Flickering Myth, Ocak 2011",
+   "url": "https://www.flickeringmyth.com/?p=10654",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -69,7 +87,6 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
  "kameraArkasi": [
   "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
   "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
@@ -80,6 +97,24 @@
   {
    "kim": "David Bordwell",
    "metin": "Nolan'ın asıl başarısının çekim düzeyindeki görsel üslubu olmadığını, bu alandaki zaaflarını anlatıyı kuruşundaki yenilikçiliğin telafi ettiğini yazar."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Nolan ve Wally Pfister (görüntü yönetmeni)",
+   "metin": "Rüyaların gerçekmiş gibi hissettirmesini istediler; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Dönen koridor fikrinin, Kubrick'in 2001: Bir Uzay Destanı'nda astronotların etrafında koşabildiği dönen merkezkaç setinden geldiğini söyler. Başlangıç ona bunu bir aksiyon sahnesinin içinde yapma fırsatını ve imkânını verdi; büyük ölçekli gerçek bir efekt, sahneyi çekmenin hâlâ en iyi yoluydu."
+  },
+  {
+   "kim": "Guy Hendrix Dyas (yapım tasarımcısı)",
+   "metin": "Nolan'ın kararını aktarır: bunun çoğu gerçekten, kamerada yapılmalıydı ki seyirci neye baktığını kestiremesin. Dönen ve eğilen setlerin yastıklarla kaplandığını, metal gibi görünen parçaların aslında kauçuktan döküldüğünü anlatır."
+  },
+  {
+   "kim": "Lee Smith (kurgucu)",
+   "metin": "Başlangıç'ta yapay sanılan pek çok görüntünün aslında gerçek efekt olduğunu söyler ve kendi görüşü olarak ekler: gerçeği yakalayıp sonra zenginleştirmek, tamamen sıfırdan üretmekten her zaman daha iyi görünür."
   }
  ]
 }

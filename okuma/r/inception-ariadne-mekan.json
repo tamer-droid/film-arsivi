@@ -79,6 +79,24 @@
    "rol": "birincil"
   },
   {
+   "ad": "Sci-Fi-London, 'Chris Nolan' röportajı, Temmuz 2010",
+   "url": "https://news.sci-fi-london.com/news/interview/2010/07/chris-nolan",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Steve Pond, 'The Art of Inception: Dreaming Big', TheWrap",
+   "url": "https://www.thewrap.com/art-inception-dreaming-big-24712",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "AWN/VFXWorld, 'The Oscars: Franklin Talks Inception', 2011 (Penrose: SYFY WIRE, featurette aktarımı)",
+   "url": "https://www.awn.com/print/vfxworld/oscars-franklin-talks-inception",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -86,7 +104,6 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır.",
  "kameraArkasi": [
   "Paris’te yaklaşık bir hafta çekim yapıldı. Nolan, rüyaların gereksiz gerçeküstücülükten uzak, gerçek gibi hissettirmesini istediğini söyledi."
  ],
@@ -102,6 +119,20 @@
   {
    "kim": "Thomas Moser",
    "metin": "Mitte labirenti Ariadne'nin değil Daidalos'un kurduğunu hatırlatır ve filmin Ariadne'ye biçtiği rolü feminist bir bakışla sorgular."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Labirentlere ve onlarla ilgili mitolojiye hep ilgi duyduğunu, Ariadne'nin labirentte yol gösteren figür olmasının kendisini çektiğini söyler; buna pek kafa yormadığını da ekler."
+  },
+  {
+   "kim": "Guy Hendrix Dyas (yapım tasarımcısı)",
+   "metin": "Seyirci katmanları çabucak ayırt edebilsin diye her rüya katmanına ayrı bir renk düzeni verdi. Rüyada dikkatin yalnızca öndeki şeyde kalıp gerisinin silikleşmesini gerçek dünyada göstermenin tek yolunu, arka plandaki ayrıntıyı düpedüz azaltmakta buldu."
+  },
+  {
+   "kim": "Paul Franklin (görsel efekt sorumlusu)",
+   "metin": "Hayali değil gerçek bir yeri, Paris'i bu şekilde bükmenin daha önce hiç görmediği bir şey olduğunu ve sahnenin filmin görsel dayanak noktası olacağını anlatır. Penrose merdiveni içinse ekibinin bilgisayar modelleriyle basamak ölçülerini ve kameranın duracağı yeri hesapladığını söyler."
   }
  ]
 }
