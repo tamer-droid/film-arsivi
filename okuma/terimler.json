@@ -38,11 +38,11 @@
       "ornekler": [
         {
           "filmId": "tt0006864",
-          "not": "Dört ayrı çağda geçen hikâyeyi dönüşümlü kurguyla birbirine bağlar; paralel kurgunun erken ve ünlü örneklerinden."
+          "not": "Dört ayrı çağda geçen dört hikâyeyi dönüşümlü kurguyla birbirine bağlar; paralel kurgunun erken ve ünlü örneklerinden."
         },
         {
           "filmId": "tt0068646",
-          "not": "Vaftiz sahnesi, kilisedeki törenle şehirdeki suikastları dönüşümlü gösterir."
+          "not": "Vaftiz sahnesi, kilisedeki törenle şehrin başka yerlerinde aynı anda olup bitenleri dönüşümlü gösterir."
         },
         {
           "filmId": "tt5013056",
@@ -50,7 +50,7 @@
         },
         {
           "filmId": "tt0102926",
-          "not": "Kapı zili sahnesinde iki ayrı mekânı dönüşümlü göstererek seyirciyi yanıltır."
+          "not": "Gerilimin doruğundaki bir sahnede iki ayrı mekânı dönüşümlü göstererek seyircinin beklentisini kurgu yoluyla yönlendirir."
         },
         {
           "filmId": "tt1371111",
@@ -96,7 +96,7 @@
         },
         {
           "filmId": "tt0105236",
-          "not": "Film boyunca bir radyo istasyonunun yayını karakterlerin dünyasında çalıyor."
+          "not": "Karakterlerin dünyasında çalan bir radyo programının (K-Billy) yayını filmde tekrar tekrar duyulur."
         },
         {
           "filmId": "tt0097216",
@@ -153,7 +153,7 @@
       "ornekler": [
         {
           "filmId": "tt0033467",
-          "not": "Bir kelime ve bir nesne, filmin sonuna kadar çözülmesi beklenen bir işaret olarak taşınır."
+          "not": "Bir kelime, filmin sonuna kadar anlamı aranan bir işaret olarak taşınır."
         },
         {
           "filmId": "tt0108052",
@@ -180,7 +180,7 @@
         },
         {
           "filmId": "tt0116367",
-          "not": "Film ortasında suç filminden korkuya geçer."
+          "not": "Suç filmi olarak başlar, ama yolun yarısında türünü beklenmedik biçimde değiştirir."
         }
       ]
     }
