@@ -19,15 +19,15 @@
   "interpretations": [
     {
       "yorum": "Açıklama burada filmin ana biçimsel aracı: plan anlatımı neredeyse kesintisiz sürüyor ve karakterler daha çok becerileri ve rolleriyle tanımlanıyor.",
-      "destek": "Kristin Thompson’a göre film, yeni kuralların açıklanmasını karakterler arasındaki ana iletişim biçimine çeviriyor; kişisel ilişkiler, umutlar ve şüpheler büyük ölçüde geri planda kalıyor. Ariadne’nin işlevi ise diğerlerinden farklı.",
-      "baska": "Eleştirmen Jim Emerson buna karşı çıkar: ona göre filmdeki rüyalar rüya gibi işlemez; neden-sonuç ilişkisi düz bir zaman çizgisinde ilerler."
+      "destek": "Kristin Thompson’a göre Nolan, yeni kuralların açıklanmasını karakterler arasındaki ana iletişim biçimine yükseltiyor; kişisel ilişkiler, umutlar ve şüpheler büyük ölçüde geri planda kalıyor ve karakterleri çoğunlukla sağladıkları bilgiyle tanıyoruz. Thompson, Ariadne’yi bu açıdan ayrı tutar: Cobb’un geçmişine dair hikâyede açıklamayı taşıyan figür odur.",
+      "baska": "Eleştirmen Jim Emerson filme başka bir yerden itiraz eder: ona göre filmdeki rüyalar rüya gibi işlemez; mekânlar ve karakterler kimliklerini korur, neden-sonuç ilişkisi sürer ve zaman doğrusal, hesapla çevrilebilir bir şey olarak ele alınır."
     }
   ],
   "rewatchExercise": "İkinci izleyişte kuralların anlatıldığı sahneleri say. Hangisi gerçekten gerekliydi, hangisini atlasan da anlardın?",
   "relatedFilmIds": [
     {
       "filmId": "tt0209144",
-      "soru": "Bu filmde bilgiyi sana hangi sırayla veriyor ve bu sıra seni nasıl yönlendiriyor?"
+      "soru": "Bu film bilgiyi sana hangi sırayla veriyor ve bu sıra seni nasıl yönlendiriyor?"
     }
   ],
   "sources": [
@@ -63,5 +63,5 @@
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan soygun filmini model aldığını söyler, çünkü ona göre başka filmlerde sıkıcı olan açıklama, soygun filminde hikâyenin özü olur. Maclean’s’e verdiği söyleşide soygun filminin açıklamanın yalnızca serbest değil, gerekli olduğu tek tür olduğunu belirtir."
+  "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir."
 }
