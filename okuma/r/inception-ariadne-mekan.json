@@ -97,6 +97,12 @@
    "rol": "birincil"
   },
   {
+   "ad": "Bob Fisher, 'Encore Performance: Wally Pfister ASC / Inception', British Cinematographer, 2015",
+   "url": "https://britishcinematographer.co.uk/wally-pfister-asc-inception/",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -105,7 +111,9 @@
  ],
  "reviewStatus": "pilot",
  "kameraArkasi": [
-  "Paris’te yaklaşık bir hafta çekim yapıldı. Nolan, rüyaların gereksiz gerçeküstücülükten uzak, gerçek gibi hissettirmesini istediğini söyledi."
+  "Paris’te yaklaşık bir hafta çekim yapıldı. Nolan, rüyaların gereksiz gerçeküstücülükten uzak, gerçek gibi hissettirmesini istediğini söyledi.",
+  "Film 92 günde ve altı ülkede çekildi; ana setler İngiltere’de, Cardington’daki eski bir zeplin hangarında kuruldu.",
+  "Çekim yerleri: Japonya (iki gün), Paris (bir hafta), Fas (iki hafta), Los Angeles şehir merkezi (yağmur altında üç hafta aksiyon), kale dış çekimleri için Kanada’da Calgary’nin batısındaki Kananaskis bölgesi; ayrıca University College London."
  ],
  "akademik": [
   {
@@ -133,6 +141,10 @@
   {
    "kim": "Paul Franklin (görsel efekt sorumlusu)",
    "metin": "Hayali değil gerçek bir yeri, Paris'i bu şekilde bükmenin daha önce hiç görmediği bir şey olduğunu ve sahnenin filmin görsel dayanak noktası olacağını anlatır. Penrose merdiveni içinse ekibinin bilgisayar modelleriyle basamak ölçülerini ve kameranın duracağı yeri hesapladığını söyler."
+  },
+  {
+   "kim": "Emma Thomas (yapımcı)",
+   "metin": "Gerçek mekânda çekmenin farkını anlatır: Fas'mış gibi yapılan bir sette de harika şeyler yapılabilir, ama gerçek mekânlarda enerji farklı hissedilir. (Film Japonya, Fas, Fransa, Kanada, ABD ve İngiltere'de çekildi.)"
   }
  ]
 }

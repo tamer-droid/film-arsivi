@@ -21,6 +21,11 @@
    "yorum": "Gerçek bir dönen set, bedenlerin yerçekimine gerçekten tepki vermesini sağladığı için sahneye inandırıcılık katıyor olabilir.",
    "destek": "American Cinematographer’a göre yerçekiminin yön değiştirdiği dövüş için 360 derece dönebilen bir koridor seti kuruldu; Nolan, kamerada efekt yaratmak için kullandıkları birkaç önemli düzeneğin doğrudan 2001: Bir Uzay Destanı’ndan esinlendiğini söyledi. Görüntü yönetmeni Wally Pfister de TheWrap’e verdiği söyleşide dönen koridoru 2001’deki dönen santrifüje bağladı.",
    "baska": "Aynı tercih bir gösteri ve saygı duruşu olarak da okunabilir: seyirci sahnenin nasıl çekildiğini merak ettikçe filmle ilgili konuşma büyüyor."
+  },
+  {
+   "yorum": "Gerçek setler ve mekânlar, rüyaların gerçek gibi hissettirmesi hedefine hizmet ediyor.",
+   "destek": "American Cinematographer’a göre Nolan amacının rüyaları gereksiz gerçeküstücülükten kaçınarak gerçek gibi hissettirmek olduğunu söyledi; Pfister de mümkün olduğunca çok şeyi kamerada çekme ilkesini ve doğal kaynaklara dayalı, gerçekçi bir ışık yaklaşımını anlattı.",
+   "baska": "Aynı tercih bir mühendislik gösterisine de dönüşebilir: dev setler ve teknik başarılar, hikâyenin önüne geçme riski taşır."
   }
  ],
  "rewatchExercise": "Sahneyi sesi kapalı izle. Kameranın döndüğü anlarla bedenlerin savrulduğu anları ayırmaya çalış. Hangisi sende daha çok baş dönmesi yaratıyor?",
@@ -80,6 +85,12 @@
    "rol": "birincil"
   },
   {
+   "ad": "The Scotsman, 4 Temmuz 2010 + Post Magazine, 'Director's Chair: Christopher Nolan – Inception', 1 Ağustos 2010",
+   "url": "https://www.scotsman.com/news/interview-christopher-nolan-director-and-leonardo-dicaprio-actor-2460247",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -91,7 +102,10 @@
   "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
   "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
   "İkincisi dikey olarak kuruldu: kamera aşağıdan yukarı bakarken oyuncular tellerle indirilip kaldırıldı.",
-  "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu."
+  "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu.",
+  "Ana format anamorfik 35 mm’ydi. Büyük sahnelerde 65 mm, hava çekimlerinde VistaVision kullanıldı. Elde kamera yaklaşımı nedeniyle IMAX tercih edilmedi.",
+  "Yalnızca iki Kodak film stoku kullanıldı; Pfister stok değiştirmek yerine ışığı ya da pozlamayı değiştirdi.",
+  "Karlı kalenin bir maketi de yapılıp patlatıldı; kayak sahneleri kayaklı bir kameraman tarafından elde çekildi."
  ],
  "akademik": [
   {
@@ -115,6 +129,14 @@
   {
    "kim": "Lee Smith (kurgucu)",
    "metin": "Başlangıç'ta yapay sanılan pek çok görüntünün aslında gerçek efekt olduğunu söyler ve kendi görüşü olarak ekler: gerçeği yakalayıp sonra zenginleştirmek, tamamen sıfırdan üretmekten her zaman daha iyi görünür."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Rüyaların olağanüstülüğünü değil gerçekliğini göstermek istediklerini, bu yüzden elde kamerayla, daha kendiliğinden çektiklerini ve IMAX'i kullanmadıklarını söyler."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Efekt ekibine üzerine çalışabileceği gerçek görüntü vermek için mümkün olan her şeyi kamerada çektiğini söyler. Ona göre bu tür filmlerde genellikle 1.500–2.000 efekt planı olurken Başlangıç'ta yaklaşık 450 plan var (başka bir röportajda '500 civarı' der). Filmi dijital değil fotokimyasal yöntemle tamamladılar, çünkü bu yol en kısa sürede ve en iyi fiyata açık ara en iyi sonucu veriyordu."
   }
  ]
 }
