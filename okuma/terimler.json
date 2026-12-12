@@ -1,0 +1,19 @@
+{
+  "surum": 1,
+  "konular": {
+    "sanatlar": {"ad": "Sanatlarla ilişki", "sira": 1},
+    "teknoloji": {"ad": "Görüntü ve ses teknolojisi", "sira": 2},
+    "sinema-dili": {"ad": "Sinema dili", "sira": 3},
+    "tarih": {"ad": "Sinema tarihi", "sira": 4},
+    "kuram": {"ad": "Kuram ve yorum", "sira": 5},
+    "medya": {"ad": "Medya", "sira": 6},
+    "dijital": {"ad": "Dijital dönüşüm", "sira": 7}
+  },
+  "terimler": {
+    "paralel-kurgu": {
+      "ad": "Paralel kurgu",
+      "konu": "sinema-dili",
+      "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez."
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "readingId": "inception-paralel-kurgu",
+  "filmId": "tt1375666",
+  "conceptIds": [
+    "paralel-kurgu"
+  ],
+  "konu": "sinema-dili",
+  "beforeQuestion": {
+    "baslik": "Bir saniye ne kadar sürer?",
+    "metin": "Film bir mekândan diğerine geçip geri döndüğünde, ilk mekânda ne kadar zaman geçmiş gibi geliyor? Bunu hangi hareketten anladığını aklında tut."
+  },
+  "sceneObservation": {
+    "baslik": "Minibüs hâlâ havada",
+    "metin": "Minibüs köprüden ayrılıyor. Film oteldeki Arthur’a ve karlı tesisteki ekibe geçiyor. Minibüse döndüğümüzde araç henüz suya değmemiş.",
+    "etiket": "kurgu"
+  },
+  "viewerQuestion": "Minibüsü bir daha görmeseydin oteldeki sahneyi nasıl izlerdin?",
+  "interpretations": [
+    {
+      "yorum": "Minibüs bir saate dönüşüyor. Kadranda rakam yok ama araçla su arasındaki mesafe ölçülebiliyor; oteldeki her gecikmenin bedeli o mesafeden okunuyor.",
+      "destek": "Film otele ve karlı tesise geçip minibüse döndüğünde araç hâlâ suya değmemiş oluyor; bu dönüşler mesafeyi her seferinde yeniden gösteriyor.",
+      "baska": "Minibüse her dönüş, gerilimi artırmak kadar hangi rüya katmanında olduğumuzu hatırlatmaya da yarıyor olabilir. Sende hangi etki baskındı?"
+    }
+  ],
+  "rewatchExercise": "İlk geçişte yalnızca görüntüye, ikincisinde sese odaklan. Mekân değiştiğinde hangi ses kesiliyor, hangisi devam ediyor? Gözünü kapatsan geçişi aynı anda fark eder miydin?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt5013056",
+      "soru": "Bu kez ayrı olayların zamanlarını ortak bir nesne mi, ses mi, yoksa bir buluşma anı mı birbirine bağlıyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Yale Film Analysis",
+      "url": "https://filmanalysis.yale.edu/",
+      "spoiler": false
+    },
+    {
+      "ad": "Sahne üzerine inceleme (Zaragoza Üniversitesi, s. 17)",
+      "url": "https://zaguan.unizar.es/record/94739/files/TAZ-TFG-2020-1774.pdf?version=1#page=17",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}
