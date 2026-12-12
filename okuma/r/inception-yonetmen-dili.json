@@ -20,8 +20,8 @@
   "interpretations": [
     {
       "yorum": "Yönetmen dili burada türleri üst üste bindirmekten doğuyor: soygunun mantığı, bilimkurgunun fikri ve kara filmin karanlık duygusu aynı yapıda birleşiyor.",
-      "destek": "Wikipedia’ya göre Nolan filmde bilimkurgu, soygun ve kara film türlerini birleştirdi ve Mal’i femme fatale’in özü olarak tanımladı. Nolan ayrıca mümkün olduğunca çok şeyi kamerada, gerçek düzeneklerle çekmeyi tercih ettiğini söyledi.",
-      "baska": "Bu dil bir mekanizma sevgisi olarak da okunabilir: bazı eleştirmenler filmin temalarını sıradan buldu, ilgiyi daha çok yapısına ve anlatım yöntemine yöneltti."
+      "destek": "Maclean’s söyleşisine göre Cobb’un ölmüş eşi rüyalarda görevi raydan çıkarmakla tehdit eden bir femme fatale olarak beliriyor; Nolan da soygun filminde pek duygu olmadığını, bu ilişkiyle filme duygusal bir damar kattığını anlatıyor. BFI Sight and Sound, Nolan’ın büyük filmlerinin ilk filmlerindeki kara film parıltısını, tematik takıntıları ve teknik cüreti koruduğunu yazar.",
+      "baska": "Aynı dil bir mekanizma sevgisi olarak da okunabilir: Bordwell ve Thompson’a göre filmin asıl ilgi çekici yanı yapısı ve açıklamayı işleyiş biçimi."
     }
   ],
   "rewatchExercise": "Filmi yalnızca Mal’in göründüğü sahneler üzerinden düşün. Işık, renk ya da müzik o sahnelerde değişiyor mu?",
@@ -37,11 +37,21 @@
   ],
   "sources": [
     {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
+      "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
+      "spoiler": true
+    },
+    {
+      "ad": "BFI Sight and Sound, “Christopher Nolan: escape artist”",
+      "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-escape-artist",
+      "spoiler": false
+    },
+    {
+      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
       "spoiler": true
     }
   ],
   "reviewStatus": "pilot",
-  "yonetmen": "Nolan filmde bilimkurgu, soygun filmi ve kara film türlerinin öğelerini bir araya getirdi."
+  "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi."
 }

@@ -31,18 +31,28 @@
   ],
   "sources": [
     {
+      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+      "spoiler": true
+    },
+    {
+      "ad": "NPR, David Edelstein eleştirisi (2010)",
+      "url": "https://www.npr.org/2010/07/15/128493953/inception-a-masterpiece-only-in-someones-dream",
+      "spoiler": false
+    },
+    {
+      "ad": "NPR, “The Music Of Inception Exposed” (2010)",
+      "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
+      "spoiler": true
+    },
+    {
       "ad": "Yale Film Analysis",
       "url": "https://filmanalysis.yale.edu/",
       "spoiler": false
     },
     {
-      "ad": "Sahne üzerine inceleme (Zaragoza Üniversitesi, s. 17)",
-      "url": "https://zaguan.unizar.es/record/94739/files/TAZ-TFG-2020-1774.pdf?version=1#page=17",
-      "spoiler": true
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
+      "ad": "Kristin Thompson, Observations on Film Art (2010)",
+      "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
       "spoiler": true
     }
   ],
@@ -51,7 +61,7 @@
   "sema": {
     "tip": "zaman-katmanlari",
     "baslik": "Üç rüya katmanı, üç ayrı zaman hızı",
-    "kural": "Her alt katmanda zaman daha yavaş akar. Üstteki kısa bir an, altta çok daha uzun yaşanır. Uyandırma (kick) müzikle zamanlanır ve üç katmanı aynı anda uyandırmalıdır.",
+    "kural": "Her alt katmanda zaman daha yavaş akar: uyanık dünyadaki bir dakika rüyada çok daha uzun sürer. Ekip, uyanma zamanını bir şarkıyla birbirine haber verir.",
     "katmanlar": [
       {
         "ad": "Katman 1 · Yağmurlu şehir",
@@ -83,5 +93,5 @@
     ],
     "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
   },
-  "yonetmen": "Nolan’ın filmleri sıklıkla zaman, hafıza ve kimlik etrafında döner ve alışılmadık anlatı yapıları kurar. Başlangıç’ta bu yapı, aynı anda süren birden fazla olay örgüsü olarak karşımıza çıkar."
+  "yonetmen": "Nolan’ın filmleri sıklıkla zaman, hafıza ve kimlik etrafında döner. Bordwell ve Thompson, onun farklı zaman dilimleri arasında paralel kurguya olan ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir."
 }
