@@ -1,0 +1,41 @@
+{
+  "readingId": "inception-totem",
+  "filmId": "tt1375666",
+  "eksen": "gostergebilim",
+  "conceptIds": [
+    "gosterge"
+  ],
+  "konu": "kuram",
+  "beforeQuestion": {
+    "baslik": "Küçük bir nesne ne taşır?",
+    "metin": "Karakterlerin yanlarında taşıdığı küçük nesnelere dikkat et. Bir nesnenin anlamı hangi tekrarlarla kuruluyor: kim ona dokunuyor, kamera ona ne zaman yaklaşıyor?"
+  },
+  "sceneObservation": {
+    "etiket": "göstergebilim",
+    "baslik": "Dönen topaç",
+    "metin": "Cobb’un totemi bir topaç: dönmeye devam ederse rüyada, devrilirse gerçekte olduğunu gösteriyor. Film, topacın hafifçe sallanmaya başladığı bir plandan jeneriğe kesiyor."
+  },
+  "viewerQuestion": "Son planda gözün topaçta mıydı, yoksa Cobb’un baktığı yerde mi?",
+  "interpretations": [
+    {
+      "yorum": "Topaç, gerçeklik ile rüya arasındaki sınırın göstergesi: film onu son planda yarım bırakarak bu sınırı seyirciye devrediyor.",
+      "destek": "Wikipedia’ya göre Nolan belirsizliğin bilinçli olduğunu doğruladı ve o kesmeyi filmin dışından belirsizlik dayatmak için koyduğunu söyledi.",
+      "baska": "Nolan’ın kendi açıklamasına göre asıl mesele Cobb’un topaca değil çocuklarına bakması. Öte yandan Mark Fisher, yazarın yorumunun yalnızca ek bir metin olarak görülmesi gerektiğini savundu."
+    }
+  ],
+  "rewatchExercise": "Topacın filmde ilk göründüğü ve son göründüğü planları karşılaştır. Kamera ona ne kadar yaklaşıyor? Arka planda kim var?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt0482571",
+      "soru": "Bu filmde bir nesne ya da numara gerçek ile yanılsama arasındaki sınırı nasıl işaretliyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}

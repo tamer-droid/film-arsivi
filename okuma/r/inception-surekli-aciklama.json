@@ -1,0 +1,41 @@
+{
+  "readingId": "inception-surekli-aciklama",
+  "filmId": "tt1375666",
+  "eksen": "anlati",
+  "conceptIds": [
+    "aciklama-exposition"
+  ],
+  "konu": "kuram",
+  "beforeQuestion": {
+    "baslik": "Kim senin yerine soru soruyor?",
+    "metin": "Bir ekip kurulup plan anlatılırken, kuralları öğrenmeye çalışan bir karakter olup olmadığına bak. Onun sorduğu sorular senin aklındaki sorulara benziyor mu?"
+  },
+  "sceneObservation": {
+    "etiket": "anlatı",
+    "baslik": "Hiç bitmeyen plan anlatımı",
+    "metin": "Film bir soygun filmi gibi kuruluyor: ekip toplanıyor, plan anlatılıyor. Ama açıklamalar başta bitmiyor; ekip her yeni katmana indikçe kurallar yeniden anlatılıyor."
+  },
+  "viewerQuestion": "Açıklamalar seni filmin içine mi çekti, yoksa karakterleri tanımana engel mi oldu?",
+  "interpretations": [
+    {
+      "yorum": "Açıklama burada filmin ana biçimsel aracı: plan anlatımı neredeyse kesintisiz sürüyor ve karakterler daha çok becerileri ve rolleriyle tanımlanıyor.",
+      "destek": "Wikipedia’ya göre Kristin Thompson, filmin minibüs köprüden düşmeye başlayana kadarki dörtte üçünün olay örgüsünü açıklamaya ayrıldığını öne sürdü; Ariadne’yi canlandıran oyuncu da karakterin seyirciye vekâlet ettiğini söyledi.",
+      "baska": "Eleştirmen David Denby ise bu yoğun açıklamayı bir zaaf olarak gördü: ona göre film neler olduğunu anlatabilmek için sayfalarca diyaloğa ihtiyaç duyuyor."
+    }
+  ],
+  "rewatchExercise": "İkinci izleyişte kuralların anlatıldığı sahneleri say. Hangisi gerçekten gerekliydi, hangisini atlasan da anlardın?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt0209144",
+      "soru": "Bu filmde bilgiyi sana hangi sırayla veriyor ve bu sıra seni nasıl yönlendiriyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}

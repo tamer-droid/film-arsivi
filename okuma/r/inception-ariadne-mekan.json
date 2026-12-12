@@ -1,0 +1,41 @@
+{
+  "readingId": "inception-ariadne-mekan",
+  "filmId": "tt1375666",
+  "eksen": "mizansen",
+  "conceptIds": [
+    "mizansen"
+  ],
+  "konu": "sinema-dili",
+  "beforeQuestion": {
+    "baslik": "Mekân kimin elinde?",
+    "metin": "Bir sahnede mekânı kimin kurduğunu, değiştirdiğini ya da yönettiğini izle. Mekânı değiştiren karakter hikâyede nasıl bir güce sahip oluyor?"
+  },
+  "sceneObservation": {
+    "etiket": "mizansen",
+    "baslik": "Katlanan Paris, sonsuz köprü",
+    "metin": "Ariadne rüyada Paris sokaklarını katlayıp şehri kendi üstüne kapatıyor. Bir köprünün altına karşılıklı aynalar yerleştirerek sonsuz bir koridor yanılsaması yaratıyor."
+  },
+  "viewerQuestion": "Ariadne mekânı değiştirdikçe ona bakışın değişti mi? Mekânı kuran kişiye daha çok mu güvendin?",
+  "interpretations": [
+    {
+      "yorum": "Aynalarla yaratılan sonsuzluk, sinemanın yanılsama gücüne dair bir metafor olarak görülebilir.",
+      "destek": "Wikipedia’ya göre La Croix’dan Stephanie Dreyfus, köprü altındaki aynaları sinemanın yanılsama gücü için güçlü bir metafor olarak yorumladı.",
+      "baska": "Sahne daha işlevsel bir amaca da hizmet ediyor olabilir: rüya mimarisinin kurallarını seyirciye gösteriyor; Ariadne bunları öğrenirken biz de öğreniyoruz."
+    }
+  ],
+  "rewatchExercise": "Ariadne sahnelerinde kadrajın merkezinde kim duruyor? Mekân değişirken kamera onun bakışını mı, Cobb’unkini mi izliyor?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt6751668",
+      "soru": "Bu filmde merdivenler ve katlar karakterlerin konumu hakkında ne söylüyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    }
+  ],
+  "reviewStatus": "pilot"
+}

@@ -1,0 +1,46 @@
+{
+  "readingId": "inception-donen-koridor",
+  "filmId": "tt1375666",
+  "eksen": "goruntu",
+  "conceptIds": [
+    "kamera-ici-efekt"
+  ],
+  "konu": "teknoloji",
+  "beforeQuestion": {
+    "baslik": "Bu gerçekten çekildi mi?",
+    "metin": "Bir sahnede fizik kuralları bozulduğunda, bunun bilgisayarla mı yoksa kameranın önünde kurulmuş bir düzenekle mi yapıldığını nasıl tahmin edersin? Işığa, saçların ve kumaşın hareketine, oyuncunun bedenine bak."
+  },
+  "sceneObservation": {
+    "etiket": "görüntü",
+    "baslik": "Dönen koridor",
+    "metin": "Otel katmanında yerçekimi yön değiştiriyor. Arthur koridorda dövüşürken duvar zemine, tavan duvara dönüşüyor; kamera da koridorla birlikte dönüyor gibi."
+  },
+  "viewerQuestion": "Dövüşte yerçekiminin değiştiğini en çok neyden anladın: kameradan mı, oyuncuların bedeninden mi?",
+  "interpretations": [
+    {
+      "yorum": "Gerçek bir dönen set, bedenlerin yerçekimine gerçekten tepki vermesini sağladığı için sahneye inandırıcılık katıyor olabilir.",
+      "destek": "Wikipedia’ya göre otel koridoru 360 derece dönebilen gerçek bir set olarak inşa edildi ve fikir Kubrick’in 2001: Bir Uzay Destanı’ndaki bir teknikten esinlendi.",
+      "baska": "Aynı tercih bir gösteri ve saygı duruşu olarak da okunabilir: seyirci sahnenin nasıl çekildiğini merak ettikçe filmle ilgili konuşma büyüyor."
+    }
+  ],
+  "rewatchExercise": "Sahneyi sesi kapalı izle. Kameranın döndüğü anlarla bedenlerin savrulduğu anları ayırmaya çalış. Hangisi sende daha çok baş dönmesi yaratıyor?",
+  "relatedFilmIds": [
+    {
+      "filmId": "tt0062622",
+      "soru": "Dönen set fikrinin esinlendiği filmde, yerçekimi yokluğu kamerayla nasıl hissettiriliyor?"
+    }
+  ],
+  "sources": [
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true
+    },
+    {
+      "ad": "Yale Film Analysis",
+      "url": "https://filmanalysis.yale.edu/",
+      "spoiler": false
+    }
+  ],
+  "reviewStatus": "pilot"
+}
