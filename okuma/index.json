@@ -9,6 +9,14 @@
    "inception-surekli-aciklama",
    "inception-totem",
    "inception-yonetmen-dili"
+  ],
+  "tt0252487": [
+   "hababam-kurgu",
+   "hababam-dublaj",
+   "hababam-sinif",
+   "hababam-uyarlama",
+   "hababam-tipler",
+   "hababam-arzu-ekolu"
   ]
  },
  "okumalar": {
@@ -82,6 +90,76 @@
     "tur-karisimi",
     "kamera-ici-efekt"
    ]
+  },
+  "hababam-kurgu": {
+   "ad": "Az kesme, kalabalık kadraj",
+   "dk": 4,
+   "eksen": "kurgu",
+   "konu": "sinema-dili",
+   "dosya": "r/hababam-kurgu.json",
+   "kavramlar": [
+    "uzun-plan",
+    "toplu-oyuncu-kadrosu"
+   ],
+   "onizleme": true
+  },
+  "hababam-dublaj": {
+   "ad": "Dublaj ve müzik",
+   "dk": 4,
+   "eksen": "ses",
+   "konu": "teknoloji",
+   "dosya": "r/hababam-dublaj.json",
+   "kavramlar": [
+    "post-senkron-ses"
+   ],
+   "onizleme": true
+  },
+  "hababam-sinif": {
+   "ad": "Sınıf ve topluluk",
+   "dk": 4,
+   "eksen": "mizansen",
+   "konu": "sinema-dili",
+   "dosya": "r/hababam-sinif.json",
+   "kavramlar": [
+    "mizansen",
+    "toplu-oyuncu-kadrosu"
+   ],
+   "onizleme": true
+  },
+  "hababam-uyarlama": {
+   "ad": "Romandan filme",
+   "dk": 5,
+   "eksen": "anlati",
+   "konu": "sanatlar",
+   "dosya": "r/hababam-uyarlama.json",
+   "kavramlar": [
+    "uyarlama"
+   ],
+   "onizleme": true
+  },
+  "hababam-tipler": {
+   "ad": "Tipler ve gülmenin yönü",
+   "dk": 4,
+   "eksen": "gostergebilim",
+   "konu": "kuram",
+   "dosya": "r/hababam-tipler.json",
+   "kavramlar": [
+    "tiplendirme",
+    "gosterge"
+   ],
+   "onizleme": true
+  },
+  "hababam-arzu-ekolu": {
+   "ad": "Arzu Film ekolü",
+   "dk": 4,
+   "eksen": "yonetmen-dili",
+   "konu": "tarih",
+   "dosya": "r/hababam-arzu-ekolu.json",
+   "kavramlar": [
+    "toplu-oyuncu-kadrosu",
+    "tur-karisimi"
+   ],
+   "onizleme": true
   }
  }
 }

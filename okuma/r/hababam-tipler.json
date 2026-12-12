@@ -1,0 +1,103 @@
+{
+ "readingId": "hababam-tipler",
+ "filmId": "tt0252487",
+ "eksen": "gostergebilim",
+ "conceptIds": [
+  "tiplendirme",
+  "gosterge"
+ ],
+ "konu": "kuram",
+ "beforeQuestion": {
+  "baslik": "Bu karakterleri daha önce görmüş müydün?",
+  "metin": "Saf ve sakar bir öğrenci, alaycı bir sınıf, otoritesini korkudan değil saygıdan alan bir öğretmen... Karakterlerin bir birey gibi mi, yoksa tanıdık bir tip gibi mi tanıtıldığına dikkat et."
+ },
+ "sceneObservation": {
+  "etiket": "göstergebilim",
+  "baslik": "Mahmut Hoca sınıfa giriyor",
+  "metin": "Öğrencilerin öğretmenlerle alay ettiği bir düzene Mahmut Hoca katılıyor. Sınıfla ilk karşılaşmalarında kahkahanın yönü değişmeye başlıyor."
+ },
+ "viewerQuestion": "Mahmut Hoca geldikten sonra kime güldüğün değişti mi?",
+ "interpretations": [
+  {
+   "yorum": "Mahmut Hoca'nın gelişi gülmenin hedefini değiştiriyor: alay eden öğrenciler artık gülünen taraf oluyor.",
+   "destek": "Saliha Deniz Şahinalp'e göre Mahmut Hoca, öğrencilerin alay, şaka ve hile silahlarını tersine çevirir; onun gelişi, bu gülmenin hayatın gerçeklerinden uzak olduğunu hatırlatır. Şahinalp, filmin bedensel gülmeden kültürel gülmeye evrildiğini yazar.",
+   "baska": "Gözde Eken Taşkaya ise Mahmut Hoca'yı bir eğitim önerisi olarak okur: öğrencilerle kurduğu ilişki hem dönemin eğitim düzenine bir eleştiri hem de bir çözüm önerisidir. Eken Taşkaya bu okumayı ilk beş filme birlikte dayandırır."
+  },
+  {
+   "yorum": "İnek Şaban, geleneksel halk güldürüsünden tanıdık bir tipin modern bir sürümü.",
+   "destek": "Deniz Türker, İnek Şaban'ın ilk kez bu filmde ortaya çıktığını yazar ve Erdoğan'a (1998) dayanarak onu “Karagöz'le karışmış modern bir Keloğlan” olarak tanımlar. M. Ö. Özkantar da Şaban tipini “saf, sakar, enayi, iyi niyetli ve komik” diye özetler.",
+   "baska": "Özkantar'a göre Sunal'ın güldürüsü yalnızca güldürmez, eleştiri de barındırır; tip, yalnızca gülünen biri değil, içinde bulunduğu düzeni gösteren bir işaret olarak da okunabilir."
+  }
+ ],
+ "rewatchExercise": "Her öğretmeni ve öğrenciyi tek kelimeyle tanımla (ör. saf, kurnaz, otoriter). Kaç karakter tek kelimeye sığıyor, hangileri sığmıyor?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Aydın Ilgaz (Rıfat Ilgaz'ın oğlu), İHA'ya anlatıyor (Posta'da yayımlandı)",
+   "metin": "“Kel Mahmut” karakterinin gerçek modelinin evine gittiklerini ve bu öğretmenin aslında kel olmadığını, saçlarının gür olduğunu anlatır. Babasının, öğretmene “kel” dediği için sansürden geçemeyince karakteri “Mahmut Hoca” yaptığını, filmin gerçeği yansıtması ve toplumcu olması gerektiğini savunduğunu söyler."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Deniz Türker",
+   "metin": "İnek Şaban'ın ilk kez bu filmde ortaya çıktığını yazar; onu “alçak” ve dışlanmış olana ait her şeyi temsil eden saf, güçsüz bir tip olarak anar ve Erdoğan'a (1998) dayanarak Karagöz'le karışmış modern bir Keloğlan diye tanımlar."
+  },
+  {
+   "kim": "Gözde Eken Taşkaya",
+   "metin": "Öğretmen ve öğrencileri dönemin eğitim politikasını ve sistemini gösteren tipler olarak okur. Seriden ilk beş filmi birlikte incelediği için örneklerinin bir kısmı devam filmlerinden gelir."
+  },
+  {
+   "kim": "Talha Göktentürk vd.",
+   "metin": "Filmi 1970'lerin temsilcisi olarak seçer; öğretmenlerin fiziksel olarak orada olup zihnen görevinden kopuk olduğu, bozulmanın okulun kendisinden kaynaklandığı bir “tükenmiş okul” modeli olarak okur."
+  },
+  {
+   "kim": "IGI Global kitap bölümü (yazarlar erişilen sayfada görünmüyor)",
+   "metin": "Kemal Sunal'ın kendi yüksek lisans tezine (2001) dayanarak filmin “toplumsal hiciv” olarak sınıflandırılabileceğini söyler. Sunal'ın tezine doğrudan ulaşılamadı."
+  }
+ ],
+ "sources": [
+  {
+   "ad": "Saliha Deniz Şahinalp, Türkiye'de Gülmenin Dönüşümü, yüksek lisans tezi, İstanbul Bilgi Üniversitesi (2010)",
+   "url": "https://openaccess.bilgi.edu.tr/server/api/core/bitstreams/cb15c344-14f9-40ea-8f6d-26509f4fa958/content",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Gözde Eken Taşkaya, International Journal of Turkish Educational Sciences 11(21) (2023), s. 359-384",
+   "url": "https://dergipark.org.tr/tr/download/article-file/2927199",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Deniz Türker, yüksek lisans tezi, ODTÜ (2006)",
+   "url": "https://open.metu.edu.tr/bitstream/handle/11511/15999/index.pdf",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "M. Ö. Özkantar, Medya ve Kültürel Çalışmalar Dergisi 7(2) (2025), s. 161-163",
+   "url": "https://dergipark.org.tr/tr/download/article-file/5154587",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Talha Göktentürk vd., Education and Science 51(227) (2026), s. 659-664",
+   "url": "https://educationandscience.ted.org.tr/article/download/2460/3505/10994",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Posta / İHA, Aydın Ilgaz söyleşisi (11.10.2018)",
+   "url": "https://www.posta.com.tr/gundem/rifat-ilgazin-oglundan-yillar-sonra-gelen-itiraf-babam-hababam-sinifi-ni-izlemek-istemezdi-2057374",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "IGI Global, “The Transformation of Sociological Criticism into Comedy with Satire Narrative” (kitap bölümü)",
+   "url": "https://igi-global.com/chapter/the-transformation-of-sociological-criticism-into-comedy-with-satire-narrative/322716",
+   "spoiler": false,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot"
+}

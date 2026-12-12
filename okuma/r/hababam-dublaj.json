@@ -1,0 +1,91 @@
+{
+ "readingId": "hababam-dublaj",
+ "filmId": "tt0252487",
+ "eksen": "ses",
+ "conceptIds": [
+  "post-senkron-ses"
+ ],
+ "konu": "teknoloji",
+ "beforeQuestion": {
+  "baslik": "Sesler ağızlara oturuyor mu?",
+  "metin": "Bu film, dönemin pek çok Yeşilçam filmi gibi çekimden sonra stüdyoda seslendirildi. Konuşmaları dinlerken sesle dudak hareketlerinin ne kadar örtüştüğüne ve müziğin ne zaman girdiğine dikkat et."
+ },
+ "sceneObservation": {
+  "etiket": "ses",
+  "baslik": "Müzik tonu önceden haber veriyor",
+  "metin": "Şamatalı sınıf sahnelerinden sonra, dramatik bir an gelmeden hemen önce müzik giriyor ve sahnenin havasını değiştiriyor."
+ },
+ "viewerQuestion": "Müzik girdiğinde bir şeyin değişeceğini sezdin mi, yoksa sahne seni hazırlıksız mı yakaladı?",
+ "interpretations": [
+  {
+   "yorum": "Müzik, filmin güldürüden duygusallığa geçişlerini seyirciye önceden duyuran bir işaret gibi çalışıyor.",
+   "destek": "Saliha Deniz Şahinalp, yüksek lisans tezinde filmde güldürüyle duygusal alt metnin iç içe geçtiğini ve dramatik olayların öncesinde giren müziklerin bu döngüyü güçlendirdiğini yazar. Filmin müziği Melih Kibar'ındır.",
+   "baska": "Şahinalp bunu yalnızca geçerken söyler; müziğin kullanımını ayrıntılı inceleyen bir çalışma bulunamadı. Tamamen sonradan kurulan bir ses bandında tonu müziğin taşıması, dönemin üretim koşullarının bir sonucu olarak da görülebilir."
+  }
+ ],
+ "rewatchExercise": "Duygusal bir sahneyi önce sesi kapalı, sonra sesli izle. Duyguyu ne kadar oyuncuların yüzü, ne kadar müzik taşıyor? Konuşmalarda sesin dudaklara oturmadığı bir an yakalayabiliyor musun?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Ergun Sözen (Boncuk rolünde oyuncu ve yönetmen yardımcısı), Habertürk'e anlatıyor",
+   "metin": "Nisanda çekime başladıklarını, mayıs başında çekimi, kurguyu ve dublajı bitirdiklerini anlatır; yani seslendirme de aynı birkaç haftalık süreye sığdı."
+  },
+  {
+   "kim": "Mehmet Çalışkan (gazeteci), Habertürk'te aktarıyor",
+   "metin": "Filmin 11 günde çekildiğini, banyo (laboratuvar) ve kurgu işlerinin 6 gün sürdüğünü ve film çekimin başladığı günden itibaren 17. günde gösterime girdiğini yazar. Bu rakamlar Sözen'in anlattığıyla tam örtüşmez; süreleri yaklaşık okumak gerekir."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Saliha Deniz Şahinalp",
+   "metin": "Dramatik olaylardan önce giren müziğin, güldürüyle duygusal alt metin arasındaki döngüyü güçlendirdiğini kısaca belirtir."
+  },
+  {
+   "kim": "Yağmur Eylül Dönmez & Ünal İmik",
+   "metin": "Özellikle 1965-1975 arasında pek çok filmin senkron ses kullanılmadan çekildiğini, şarkıların sonradan başka seslerle okunduğunu ve bu seslendirenlerin adının çoğu zaman jenerikte yer almadığını anlatır. Hababam Sınıfı'nı ayrıca ele almaz."
+  }
+ ],
+ "kameraArkasi": [
+  "Filmin müziği Melih Kibar'ındır; Kibar, Hababam Sınıfı serisinin müziklerini yaptı.",
+  "Karakterleri kimlerin seslendirdiğine dair güvenilir bir kaynak bulunamadı."
+ ],
+ "sources": [
+  {
+   "ad": "Habertürk, Ergun Sözen röportajı (Aytekin Teker, 15.12.2024)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-boncuk-u-ergun-sozen-geriye-bir-tek-ben-kaldim-3746035-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Habertürk, Mehmet Çalışkan, “Hababam Sınıfı seks furyasına meydan okudu” (20.04.2020)",
+   "url": "https://www.haberturk.com/hababam-sinifi-seks-furyasina-meydan-okudu-2651777",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Saliha Deniz Şahinalp, Türkiye'de Gülmenin Dönüşümü, yüksek lisans tezi, İstanbul Bilgi Üniversitesi (2010)",
+   "url": "https://openaccess.bilgi.edu.tr/server/api/core/bitstreams/cb15c344-14f9-40ea-8f6d-26509f4fa958/content",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Yağmur Eylül Dönmez & Ünal İmik, İnönü Üniversitesi Kültür ve Sanat Dergisi 6(1) (2020), s. 203-217",
+   "url": "https://dergipark.org.tr/en/download/article-file/1176569",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Diken, H. Ayhan Tinin köşe yazısı (22.04.2019)",
+   "url": "https://www.diken.com.tr/?p=668097",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "NTV / Anadolu Ajansı, Melih Kibar anma haberi (07.04.2023)",
+   "url": "https://www.ntv.com.tr/n-life/kultur-ve-sanat/yesilcamin-sevilen-film-muziklerinin-bestecisi-melih-kibar-aniliyor,mQlfNeQEJEuV0zckGqCZjg",
+   "spoiler": false,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot"
+}

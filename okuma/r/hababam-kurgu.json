@@ -1,0 +1,135 @@
+{
+ "readingId": "hababam-kurgu",
+ "filmId": "tt0252487",
+ "eksen": "kurgu",
+ "conceptIds": [
+  "uzun-plan",
+  "toplu-oyuncu-kadrosu"
+ ],
+ "konu": "sinema-dili",
+ "beforeQuestion": {
+  "baslik": "",
+  "metin": ""
+ },
+ "sceneObservation": {
+  "etiket": "kurgu ve kamera",
+  "baslik": "İnek Şaban konuşurken ötekiler",
+  "metin": "Eleştirmen Yekta Majiskül, Hababam Sınıfı filmlerinde İnek Şaban konuşurken diğer öğrencilerin yüzlerini ve hareketlerini izlemeyi öneriyor. Sınıf sahnelerinde kameranın yalnızca konuşana mı döndüğüne, yoksa sıralardaki öteki öğrencileri de kadrajda mı tuttuğuna dikkat et."
+ },
+ "viewerQuestion": "Bir sahnede kaç kesme olduğunu say. Kahkahayı kesme mi, yoksa aynı kadrajdaki oyuncuların tepkisi mi getiriyor?",
+ "interpretations": [
+  {
+   "yorum": "Kesmeyi az kullanan, geniş kadrajlı bir anlatım, kalabalık sınıfın bir arada ve canlı hissedilmesini sağlayabilir.",
+   "destek": "Bilal Çakay, Eğilmez'in başka bir Arzu Film komedisi olan Şabanoğlu Şaban'ı (1977) yazılımla ölçer: 91 dakikada 894 kesme, ortalama plan süresi yaklaşık 6 saniye ve 30 saniyeyi aşan 28 ya da 29 kesintisiz plan (makale iki farklı sayı veriyor). Bu sayılar Hababam Sınıfı'na değil, Şabanoğlu Şaban'a ait; Hababam Sınıfı için yayımlanmış böyle bir ölçüm bulunamadı. Çakay'a göre Eğilmez kesmekten kaçınır, sahneyi tiyatro sahnesi gibi geniş planlarla çerçeveler, kadraja hareketi kesmeyle değil zoom ve pan ile katar.",
+   "baska": "Cem Pekman ise 2010'daki bir söyleşide farklı bir tablo çizer: Eğilmez'in diyaloğa dayalı komedisinin görsel karşılığını hızlı kurguda ve kontra çekimlerde bulduğunu, Sovyetlerdeki kurgu anlayışından haberdar olduğunu söyler. Kaynaklar bu konuda ayrışıyor; bu filmin hangisine daha yakın durduğunu kesmeleri kendin sayarak görebilirsin."
+  }
+ ],
+ "rewatchExercise": "Bir sınıf sahnesini sesi kapatıp izle: konuşanı değil, arkadaki sıraları takip et. Kim, ne zaman tepki veriyor?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Tuncay Akça (oyuncu, serinin Bacaksız'ı)",
+   "metin": "Eski Hababam filmlerinde sürekli tekrar çekim yapılmadığını, iki provadan sonra tek seferde çekildiğini anlatır. Bu, kurgucunun elinde az sayıda alternatif çekim kaldığı anlamına gelebilir. Akça bu filmi ayrıca anmıyor, eski seriden genel olarak söz ediyor."
+  },
+  {
+   "kim": "Cem Pekman (Filim Bir Adam Ertem Eğilmez kitabının yazarı)",
+   "metin": "Eğilmez'in senaryoya aylarca zaman ayırıp çekimleri hızlı yaptığını söyler."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Bilal Çakay",
+   "metin": "Eğilmez'in kamerasının statik olduğunu, kamera kullanımıyla oyuncu performansını merkeze alan minimalist bir sinema dili kurduğunu yazar. Bulguları bu filme değil, Şabanoğlu Şaban'a dayanıyor; karşılaştırma olarak okunmalı."
+  },
+  {
+   "kim": "Nezih Erdoğan (1998; Çakay'ın aktarımıyla)",
+   "metin": "Yeşilçam'ın üretim hızına yetişmek için Batı'daki açı-karşı açı düzeninden büyük ölçüde vazgeçip oyuncuları kameraya dönük, cepheden sahnelediğini öne sürer; Çakay, Eğilmez'in bu yaygın alışkanlığı bilinçli bir üslup stratejisine dönüştürdüğünü savunur."
+  }
+ ],
+ "kameraArkasi": [
+  "Kurgu: İsmail Kalkan. 1946'da Biga'da doğdu; sinemaya çocuk yaşta Lale Film stüdyosunda Özdemir Öğüt'ün yanında başladı. Sinematurk'te adına 350 kurgu çalışması listeleniyor.",
+  "Görüntü yönetmeni: Hüseyin Özşahin. IMDb verilerine dayanan bir filmografi sitesine göre Yeşilçam'da ışık şefi olarak çalışmış, 1972'den itibaren kameramanlık yapmış. Bir yıl sonraki Hababam Sınıfı Uyanıyor'un (1976) görüntü yönetmeni de oydu.",
+  "Çekim süresi kaynaklarda farklı geçiyor: gazeteci Mehmet Çalışkan filmin 11 günde çekildiğini, banyo ve kurgunun 6 günde yapıldığını yazar; Boncuk'u oynayan Ergun Sözen ise çekime nisanda başlandığını, mayıs başında çekim, kurgu ve dublajın bittiğini anlatır."
+ ],
+ "sources": [
+  {
+   "ad": "Bilal Çakay, “Auteur Kuramı Bağlamında Yeşilçam Komedisi: Sakar Şakir (1977) ve Şabanoğlu Şaban (1977)”, Intermedia International e-Journal 13(24), 2026",
+   "url": "https://dergipark.org.tr/en/download/article-file/5627907",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Yekta Majiskül, “Söz Verilmiş Yazı: Ertem Eğilmez Üzerine”, Gazete Sanat (2 Ekim 2026)",
+   "url": "https://www.gazetesanat.com/sinema/soz-verilmis-yazi-ertem-egilmez-uzerine",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Cem Pekman söyleşisi, Sabah Pazar (13 Haziran 2010)",
+   "url": "https://www.sabah.com.tr/pazar/2010/06/13/bir_buyuk_sinemacinin_sirlari",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Tuncay Akça söyleşisi (Ayça Öztorun), Egemen Gazetesi (25 Eylül 2017)",
+   "url": "https://www.egemengzt.com/haber-bacaksizin-dilinden-turk-sinemasinin-efsanesi-hababam-sinifi-18501",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Mehmet Çalışkan, Habertürk (22 Eylül 2019)",
+   "url": "https://www.haberturk.com/ertem-egilmez-bakkaldi-sinemada-ekol-oldu-2524145",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Ergun Sözen söyleşisi (Aytekin Teker), Habertürk (15 Aralık 2024)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-boncuk-u-ergun-sozen-geriye-bir-tek-ben-kaldim-3746035-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Sinematurk: İsmail Kalkan",
+   "url": "https://www.sinematurk.com/kisi/3226-ismail-kalkan",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Görsel Hafıza Projesi: İsmail Kalkan",
+   "url": "https://gorselhafiza.org.tr/ismail-kalkan.php",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "SineEvren: Hababam Sınıfı künyesi",
+   "url": "https://sineevren.com/film/1017-hababam-sinifi",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "kameraarkasi.org: Hüseyin Özşahin (IMDb'ye dayanan filmografi; zayıf kaynak)",
+   "url": "https://mail.kameraarkasi.org/kamera/kameramanlar/huseyinozsahin.html",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Küre Ansiklopedisi: Hababam Sınıfı Uyanıyor",
+   "url": "https://kureansiklopedi.com/tr/detay/hababam-sinifi-uyaniyor-film-8872e",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Candan Mallı, yüksek lisans tezi, Marmara Üniversitesi (2013)",
+   "url": "https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/3A/eTez023737.pdf",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Wikipedia: Hababam Sınıfı",
+   "url": "https://en.wikipedia.org/wiki/Hababam_S%C4%B1n%C4%B1f%C4%B1",
+   "spoiler": false,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot"
+}

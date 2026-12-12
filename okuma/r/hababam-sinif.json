@@ -1,0 +1,97 @@
+{
+ "readingId": "hababam-sinif",
+ "filmId": "tt0252487",
+ "eksen": "mizansen",
+ "conceptIds": [
+  "mizansen",
+  "toplu-oyuncu-kadrosu"
+ ],
+ "konu": "sinema-dili",
+ "beforeQuestion": {
+  "baslik": "Sınıf kaç kişilik?",
+  "metin": "Sınıf sahnelerinde kadraja aynı anda kaç öğrencinin girdiğine bak. Kalabalık bir grup tek bir karakter gibi davranabiliyor mu?"
+ },
+ "sceneObservation": {
+  "etiket": "mizansen",
+  "baslik": "Bir yatılı okul, kalabalık bir sınıf",
+  "metin": "Film, öğrencilerin gece gündüz içinde yaşadığı bir yatılı okulda geçiyor ve derslerin döndüğü sınıf kalabalık. Boncuk'u oynayan Ergun Sözen çekimlerin ilk gününü “Filmin ilk günü sınıfı kurduk” diye anlatır: 25 kişilik sınıfta 24 kişi sıralara oturtuldu."
+ },
+ "viewerQuestion": "Öğrencileri tek tek mi tanıdın, yoksa önce bir grup olarak mı?",
+ "interpretations": [
+  {
+   "yorum": "Yatılı okul, öğrenciler için bir okuldan fazlası: ailelerinin yerini tutan bir yuva gibi işliyor.",
+   "destek": "Saliha Deniz Şahinalp, okulun yatılı olmasının ve öğrencilerin bütün zamanlarını orada geçirmesinin onları okulu bir yuva gibi görmeye götürdüğünü yazar. Ona göre öğrencilerin aileleri tarafından terk edilmişliği filmde alt metinlerle anlatılır ve sınıftaki karmaşa, eğitim ve aile sistemindeki çarpıklıkların bir sonucudur.",
+   "baska": "Mekân daha basit bir yapım koşulu olarak da okunabilir: Küre Ansiklopedisi filmin düşük bütçeyle çekildiğini, sahnelerin çoğunun Adile Sultan Kasrı ile İstanbul'daki bazı liselerde çekildiğini yazar."
+  },
+  {
+   "yorum": "Sınıf, tek tek karakterlerden çok bir topluluk olarak sahneleniyor.",
+   "destek": "Dilaver Gür, ilk filmde Eğilmez'in herkes kaynaşsın diye oyuncuları çekimlerden 15 gün önce Adile Sultan Kasrı'nda kampa aldığını anlatır. Bülent İğdiroğlu da Eğilmez'in kalabalık sahnelerde yalnızca bir kez prova yaptığını söyler.",
+   "baska": "Grubun içinde yine de öne çıkan yüzler var: kamp ve kalabalık sahneler topluluğu kurarken, İnek Şaban ya da Güdük Necmi gibi lakaplı tipler sınıfı tek tek tanınan yüzlere de ayırıyor."
+  }
+ ],
+ "rewatchExercise": "Bir sınıf sahnesinde arka sıralardaki öğrencileri izle. Onlar da olaya tepki veriyor mu, yoksa yalnızca dekorun parçası mı?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Bülent İğdiroğlu (Kalem Şakir rolünde oyuncu), Habertürk'e anlatıyor",
+   "metin": "Ertem Eğilmez'i bir orkestra şefine benzetir: kalabalık sahnelerde bir kez prova yaptığını, yaklaşık 100 kişilik ekibin yemeği aynı yerde birlikte yediğini anlatır. Bu anıların hangi filmden olduğunu ayrıca belirtmez."
+  },
+  {
+   "kim": "Dilaver Gür (oyuncu), Habertürk'e anlatıyor",
+   "metin": "İlk filmde Eğilmez'in oyuncuları çekimlerden 15 gün önce, herkes kaynaşsın diye Adile Sultan Kasrı'nda kampa aldığını anlatır. Habertürk, Gür'ün Eğilmez'i işine duyduğu saygı yüzünden çok sert biri olarak tanımladığını aktarır."
+  },
+  {
+   "kim": "Ergun Sözen (Boncuk rolünde oyuncu), Habertürk'e anlatıyor",
+   "metin": "Çekimlerin ilk günü sınıfı kurduklarını, 25 kişilik sınıfta 24 kişinin sıralarda oturduğunu anlatır."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Saliha Deniz Şahinalp",
+   "metin": "Yatılı okulu öğrencilerin bir yuva gibi gördüğü bir mekân olarak okur; öğrencilerin aileleri tarafından terk edilmişliğini ve eğitim ile aile sistemindeki çarpıklıkları filmin alt metni olarak görür."
+  }
+ ],
+ "kameraArkasi": [
+  "Ergun Sözen'e göre çekimlerin ilk günü sınıf kuruldu: 25 kişilik sınıfta 24 kişi sıralara oturtuldu.",
+  "Dilaver Gür, ilk filmden önceki kampın Adile Sultan Kasrı'nda yapıldığını anlatır; Gözde Eken Taşkaya ve Küre Ansiklopedisi de çekimlerin Adile Sultan Kasrı'nda yapıldığını yazar."
+ ],
+ "sources": [
+  {
+   "ad": "Habertürk, Bülent İğdiroğlu röportajı (Aytekin Teker, 19.12.2021)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-kalem-sakir-i-bulent-igdiroglu-sinemadan-pa-3287330-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Habertürk, Dilaver Gür röportajı (Aytekin Teker, 23.02.2025)",
+   "url": "https://www.haberturk.com/hababam-sinifi-oyuncusu-dilaver-gur-kacis-planini-ben-cizdim-3767515-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Habertürk, Ergun Sözen röportajı (Aytekin Teker, 15.12.2024)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-boncuk-u-ergun-sozen-geriye-bir-tek-ben-kaldim-3746035-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Saliha Deniz Şahinalp, Türkiye'de Gülmenin Dönüşümü, yüksek lisans tezi, İstanbul Bilgi Üniversitesi (2010)",
+   "url": "https://openaccess.bilgi.edu.tr/server/api/core/bitstreams/cb15c344-14f9-40ea-8f6d-26509f4fa958/content",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Küre Ansiklopedisi, “Hababam Sınıfı (film)”",
+   "url": "https://kureansiklopedi.com/detay/hababam-sinifi-film-41ee8",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Gözde Eken Taşkaya, International Journal of Turkish Educational Sciences 11(21) (2023), s. 359-384",
+   "url": "https://dergipark.org.tr/tr/download/article-file/2927199",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot"
+}

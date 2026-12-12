@@ -1,321 +1,351 @@
 {
-  "surum": 2,
-  "konular": {
-    "sanatlar": {
-      "ad": "Sanatlarla ilişki",
-      "sira": 1
-    },
-    "teknoloji": {
-      "ad": "Görüntü ve ses teknolojisi",
-      "sira": 2
-    },
-    "sinema-dili": {
-      "ad": "Sinema dili",
-      "sira": 3
-    },
-    "tarih": {
-      "ad": "Sinema tarihi",
-      "sira": 4
-    },
-    "kuram": {
-      "ad": "Kuram ve yorum",
-      "sira": 5
-    },
-    "medya": {
-      "ad": "Medya",
-      "sira": 6
-    },
-    "dijital": {
-      "ad": "Dijital dönüşüm",
-      "sira": 7
-    }
+ "surum": 2,
+ "konular": {
+  "sanatlar": {
+   "ad": "Sanatlarla ilişki",
+   "sira": 1
   },
-  "terimler": {
-    "paralel-kurgu": {
-      "ad": "Paralel kurgu",
-      "konu": "sinema-dili",
-      "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez.",
-      "ornekler": [
-        {
-          "filmId": "tt0006864",
-          "not": "Dört ayrı çağda geçen dört hikâyeyi dönüşümlü kurguyla birbirine bağlar; paralel kurgunun erken ve ünlü örneklerinden."
-        },
-        {
-          "filmId": "tt0068646",
-          "not": "Vaftiz sahnesi, kilisedeki törenle şehrin başka yerlerinde aynı anda olup bitenleri dönüşümlü gösterir."
-        },
-        {
-          "filmId": "tt5013056",
-          "not": "Kara, deniz ve havada farklı uzunlukta üç zaman çizgisini iç içe anlatır."
-        },
-        {
-          "filmId": "tt0102926",
-          "not": "Gerilimin doruğundaki bir sahnede iki ayrı mekânı dönüşümlü göstererek seyircinin beklentisini kurgu yoluyla yönlendirir."
-        },
-        {
-          "filmId": "tt1371111",
-          "not": "Farklı çağlarda geçen altı hikâyeyi dönüşümlü kurguyla birleştirir."
-        }
-      ]
-    },
-    "kamera-ici-efekt": {
-      "ad": "Kamera içi efekt",
-      "konu": "teknoloji",
-      "tanim": "Bir etkinin sonradan bilgisayarda eklenmek yerine çekim sırasında, kameranın önünde gerçek bir düzenekle yaratılması: dönen setler, maketler, mekanik düzenekler gibi.",
-      "ornekler": [
-        {
-          "filmId": "tt0062622",
-          "not": "Uzay gemisinin dönen bölümündeki sahneler, gerçek boyutlu dönen bir setle çekildi."
-        },
-        {
-          "filmId": "tt1392190",
-          "not": "Araç takipleri büyük ölçüde gerçek araçlar ve dublörlerle çekildi."
-        },
-        {
-          "filmId": "tt0107290",
-          "not": "Dinozorlarda animatronik maketler bilgisayar efektleriyle birlikte kullanıldı."
-        },
-        {
-          "filmId": "tt0084787",
-          "not": "Yaratığın dönüşümleri mekanik ve makyaj efektleriyle yapıldı."
-        }
-      ]
-    },
-    "diegetik-ses": {
-      "ad": "Diegetik ses",
-      "konu": "teknoloji",
-      "tanim": "Kaynağı filmin dünyasında olan ve karakterlerin de duyabildiği ses: bir radyodan çalan şarkı gibi. Yalnızca seyircinin duyduğu film müziği ise diegetik olmayan sestir.",
-      "ornekler": [
-        {
-          "filmId": "tt3890160",
-          "not": "Müziğin büyük kısmı kahramanın kulaklığından geliyor ve kurgu bu müziğe göre işliyor."
-        },
-        {
-          "filmId": "tt2015381",
-          "not": "Kahramanın kasetçalarından çalan şarkılar hikâyenin içinde duyuluyor."
-        },
-        {
-          "filmId": "tt0105236",
-          "not": "Karakterlerin dünyasında çalan bir radyo programının (K-Billy) yayını filmde tekrar tekrar duyulur."
-        },
-        {
-          "filmId": "tt0097216",
-          "not": "Bir karakterin taşıdığı radyodan çalan şarkı filmin ses dünyasına damga vuruyor."
-        }
-      ]
-    },
-    "mizansen": {
-      "ad": "Mizansen",
-      "konu": "sinema-dili",
-      "tanim": "Kadrajın içine yerleştirilen her şey: mekân, dekor, ışık, kostüm ve oyuncuların konumu. Plan içinde neyin nerede durduğu anlam üretir.",
-      "ornekler": [
-        {
-          "filmId": "tt6751668",
-          "not": "İki evin katları, merdivenleri ve pencereleri sınıflar arasındaki mesafeyi gösterir."
-        },
-        {
-          "filmId": "tt0047396",
-          "not": "Neredeyse tüm film tek bir dairede geçer; karşı binanın pencereleri ayrı sahnelere dönüşür."
-        },
-        {
-          "filmId": "tt2278388",
-          "not": "Simetrik kadrajlar ve dönemlere göre değişen en-boy oranları mekânı bir anlatı aracına çevirir."
-        },
-        {
-          "filmId": "tt0062136",
-          "not": "Cam ve çelik binalarla dolu modern Paris, kalabalık ve ayrıntılı kadrajlarla kurulur."
-        }
-      ]
-    },
-    "aciklama-exposition": {
-      "ad": "Açıklama (exposition)",
-      "konu": "kuram",
-      "tanim": "Seyirciye hikâyeyi anlaması için gereken bilgilerin verilmesi: kurallar, geçmiş olaylar, plan. Genellikle diyalogla, bazen görüntüyle yapılır.",
-      "ornekler": [
-        {
-          "filmId": "tt0240772",
-          "not": "Ekip toplanır ve soygun planı ayrıntılarıyla anlatılır; türün klasik açıklama kalıbı."
-        },
-        {
-          "filmId": "tt0133093",
-          "not": "Kahraman yeni dünyanın kurallarını öğrenirken seyirci de onlarla birlikte öğrenir."
-        },
-        {
-          "filmId": "tt6723592",
-          "not": "Aynı yönetmenin bu filminde de kurallar ilerledikçe yeniden açıklanır."
-        }
-      ]
-    },
-    "gosterge": {
-      "ad": "Gösterge",
-      "konu": "kuram",
-      "tanim": "Kendisinden başka bir şeyi temsil eden işaret. Filmde bir nesne, renk ya da ses tekrarlandıkça bir anlam taşımaya başlayabilir.",
-      "ornekler": [
-        {
-          "filmId": "tt0033467",
-          "not": "Bir kelime, filmin sonuna kadar anlamı aranan bir işaret olarak taşınır."
-        },
-        {
-          "filmId": "tt0108052",
-          "not": "Siyah-beyaz filmde kırmızı renkle gösterilen bir figür güçlü bir işarete dönüşür."
-        }
-      ]
-    },
-    "tur-karisimi": {
-      "ad": "Tür karışımı",
-      "konu": "tarih",
-      "tanim": "Bir filmin birden fazla türün kalıplarını bir arada kullanması: bir soygun filminin yapısıyla bilimkurgunun fikrini birleştirmek gibi.",
-      "ornekler": [
-        {
-          "filmId": "tt0083658",
-          "not": "Bilimkurgu dünyasını kara filmin dedektif ve atmosferiyle birleştirir."
-        },
-        {
-          "filmId": "tt0078748",
-          "not": "Bilimkurguyu korku filminin yapısıyla birleştirir."
-        },
-        {
-          "filmId": "tt0133093",
-          "not": "Bilimkurgu, dövüş filmi ve felsefi bir sorgulamayı bir araya getirir."
-        },
-        {
-          "filmId": "tt0116367",
-          "not": "Suç filmi olarak başlar, ama yolun yarısında türünü beklenmedik biçimde değiştirir."
-        }
-      ]
-    }
+  "teknoloji": {
+   "ad": "Görüntü ve ses teknolojisi",
+   "sira": 2
   },
-  "eksenler": {
-    "kurgu": {
-      "ad": "Kurgu",
-      "sira": 1,
-      "nedir": "Kurgu, çekilmiş planların seçilip hangi sırayla, ne kadar süreyle ve nasıl bir geçişle art arda geleceğine karar verme işidir.",
-      "neden": "Aynı görüntüler farklı sırayla dizildiğinde farklı anlamlar üretir. Kurgu filmin ritmini, zamanını ve seyircinin neyi ne zaman bildiğini belirler.",
-      "turAd": "Başlıca kurgu teknikleri",
-      "turler": [
-        "Devamlılık kurgusu",
-        "Çekim / karşı çekim",
-        "Paralel kurgu",
-        "Montaj sekansı",
-        "Eşleşme kesmesi",
-        "Atlama kesmesi",
-        "Ara plan (cutaway)",
-        "Sovyet montajı"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "goruntu": {
-      "ad": "Görüntü",
-      "sira": 2,
-      "nedir": "Görüntü (sinematografi), bir sahnenin kameraya nasıl kaydedileceğiyle ilgili kararların bütünüdür: kadraj, açı, kamera hareketi, ışık, lens ve renk.",
-      "neden": "Neyi ne kadar yakından, hangi açıdan ve hangi ışıkta gördüğümüz, sahneye ne hissettiğimizi doğrudan etkiler.",
-      "turAd": "Başlıca görüntü araçları",
-      "turler": [
-        "Çekim ölçeği",
-        "Kamera açısı",
-        "Kamera hareketi",
-        "Işık",
-        "Lens ve alan derinliği",
-        "Renk",
-        "Kamera içi efekt"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "ses": {
-      "ad": "Ses",
-      "sira": 3,
-      "nedir": "Film sesi; diyalog, ses efektleri, müzik ve sessizlikten oluşur. Bu öğeler çekimden sonra ayrı ayrı düzenlenip görüntüyle birleştirilir.",
-      "neden": "Ses, görüntünün göstermediği şeyleri duyurur; mekânı genişletir, zamanı hissettirir ve duyguyu yönlendirir.",
-      "turAd": "Başlıca ses öğeleri",
-      "turler": [
-        "Diyalog",
-        "Ses efektleri",
-        "Film müziği",
-        "Diegetik ses",
-        "Diegetik olmayan ses",
-        "Ses köprüsü",
-        "Sessizlik"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "mizansen": {
-      "ad": "Mizansen",
-      "sira": 4,
-      "nedir": "Mizansen, kadrajın içine yerleştirilen her şeydir: mekân ve dekor, kostüm ve makyaj, ışık, oyuncuların konumu ve hareketi.",
-      "neden": "Plan içinde neyin nerede durduğu, karakterler arasındaki ilişkiyi ve güç dengesini sözsüz biçimde anlatır.",
-      "turAd": "Mizansenin öğeleri",
-      "turler": [
-        "Mekân ve dekor",
-        "Kostüm ve makyaj",
-        "Işık",
-        "Oyuncu konumu ve hareketi",
-        "Kadraj kompozisyonu"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "anlati": {
-      "ad": "Anlatı",
-      "sira": 5,
-      "nedir": "Anlatı, olayların seyirciye hangi sırayla, kimin gözünden ve ne kadar bilgiyle sunulduğudur.",
-      "neden": "Aynı hikâye farklı bir sırayla ya da farklı bir bakış açısından anlatıldığında merak, gerilim ve sürpriz bambaşka işler.",
-      "turAd": "Başlıca anlatı araçları",
-      "turler": [
-        "Doğrusal anlatı",
-        "Doğrusal olmayan anlatı",
-        "Geriye dönüş",
-        "Bakış açısı",
-        "Açıklama (exposition)",
-        "Güvenilmez anlatıcı",
-        "Çerçeve hikâye"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "gostergebilim": {
-      "ad": "Göstergebilim",
-      "sira": 6,
-      "nedir": "Göstergebilim, işaretlerin nasıl anlam ürettiğini inceler. Filmde bir nesne, renk, ses ya da hareket kendisinden fazlasını temsil edebilir.",
-      "neden": "Filmi yalnızca olaylar üzerinden değil, tekrar eden imgeler ve semboller üzerinden de okumamızı sağlar.",
-      "turAd": "Başlıca kavramlar",
-      "turler": [
-        "Gösteren ve gösterilen",
-        "İkon, indeks, simge",
-        "Düz anlam ve yan anlam",
-        "Motif",
-        "Metafor",
-        "Kod"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "yonetmen-dili": {
-      "ad": "Yönetmen dili",
-      "sira": 7,
-      "nedir": "Yönetmen dili, bir yönetmenin filmlerinde tekrar eden tercihlerin bütünüdür: konular, görsel üslup, anlatı yapısı, tür seçimleri ve çalıştığı ekip.",
-      "neden": "Bir yönetmenin dilini tanımak, filmlerini birbirleriyle karşılaştırarak okumayı mümkün kılar; buna auteur yaklaşımı denir.",
-      "turAd": "Başlıca bakış noktaları",
-      "turler": [
-        "Tekrar eden temalar",
-        "Görsel üslup",
-        "Anlatı tercihleri",
-        "Tür kullanımı",
-        "İş birlikleri"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    },
-    "yapim": {
-      "ad": "Yapım ve çekim",
-      "sira": 8,
-      "nedir": "Bir filmin fikirden gösterime uzanan üretim süreci.",
-      "neden": "Çekim koşulları ve teknik tercihler, ekranda gördüğümüz sonucu doğrudan şekillendirir.",
-      "turAd": "Başlıca aşamalar",
-      "turler": [
-        "Geliştirme",
-        "Çekim öncesi",
-        "Çekim",
-        "Çekim sonrası",
-        "Dağıtım"
-      ],
-      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
-    }
+  "sinema-dili": {
+   "ad": "Sinema dili",
+   "sira": 3
   },
-  "not_ornekler": "Örnekler editör seçkisidir; okumaların yayın öncesi kontrolüyle birlikte gözden geçirilmelidir."
+  "tarih": {
+   "ad": "Sinema tarihi",
+   "sira": 4
+  },
+  "kuram": {
+   "ad": "Kuram ve yorum",
+   "sira": 5
+  },
+  "medya": {
+   "ad": "Medya",
+   "sira": 6
+  },
+  "dijital": {
+   "ad": "Dijital dönüşüm",
+   "sira": 7
+  }
+ },
+ "terimler": {
+  "paralel-kurgu": {
+   "ad": "Paralel kurgu",
+   "konu": "sinema-dili",
+   "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez.",
+   "ornekler": [
+    {
+     "filmId": "tt0006864",
+     "not": "Dört ayrı çağda geçen dört hikâyeyi dönüşümlü kurguyla birbirine bağlar; paralel kurgunun erken ve ünlü örneklerinden."
+    },
+    {
+     "filmId": "tt0068646",
+     "not": "Vaftiz sahnesi, kilisedeki törenle şehrin başka yerlerinde aynı anda olup bitenleri dönüşümlü gösterir."
+    },
+    {
+     "filmId": "tt5013056",
+     "not": "Kara, deniz ve havada farklı uzunlukta üç zaman çizgisini iç içe anlatır."
+    },
+    {
+     "filmId": "tt0102926",
+     "not": "Gerilimin doruğundaki bir sahnede iki ayrı mekânı dönüşümlü göstererek seyircinin beklentisini kurgu yoluyla yönlendirir."
+    },
+    {
+     "filmId": "tt1371111",
+     "not": "Farklı çağlarda geçen altı hikâyeyi dönüşümlü kurguyla birleştirir."
+    }
+   ]
+  },
+  "kamera-ici-efekt": {
+   "ad": "Kamera içi efekt",
+   "konu": "teknoloji",
+   "tanim": "Bir etkinin sonradan bilgisayarda eklenmek yerine çekim sırasında, kameranın önünde gerçek bir düzenekle yaratılması: dönen setler, maketler, mekanik düzenekler gibi.",
+   "ornekler": [
+    {
+     "filmId": "tt0062622",
+     "not": "Uzay gemisinin dönen bölümündeki sahneler, gerçek boyutlu dönen bir setle çekildi."
+    },
+    {
+     "filmId": "tt1392190",
+     "not": "Araç takipleri büyük ölçüde gerçek araçlar ve dublörlerle çekildi."
+    },
+    {
+     "filmId": "tt0107290",
+     "not": "Dinozorlarda animatronik maketler bilgisayar efektleriyle birlikte kullanıldı."
+    },
+    {
+     "filmId": "tt0084787",
+     "not": "Yaratığın dönüşümleri mekanik ve makyaj efektleriyle yapıldı."
+    }
+   ]
+  },
+  "diegetik-ses": {
+   "ad": "Diegetik ses",
+   "konu": "teknoloji",
+   "tanim": "Kaynağı filmin dünyasında olan ve karakterlerin de duyabildiği ses: bir radyodan çalan şarkı gibi. Yalnızca seyircinin duyduğu film müziği ise diegetik olmayan sestir.",
+   "ornekler": [
+    {
+     "filmId": "tt3890160",
+     "not": "Müziğin büyük kısmı kahramanın kulaklığından geliyor ve kurgu bu müziğe göre işliyor."
+    },
+    {
+     "filmId": "tt2015381",
+     "not": "Kahramanın kasetçalarından çalan şarkılar hikâyenin içinde duyuluyor."
+    },
+    {
+     "filmId": "tt0105236",
+     "not": "Karakterlerin dünyasında çalan bir radyo programının (K-Billy) yayını filmde tekrar tekrar duyulur."
+    },
+    {
+     "filmId": "tt0097216",
+     "not": "Bir karakterin taşıdığı radyodan çalan şarkı filmin ses dünyasına damga vuruyor."
+    }
+   ]
+  },
+  "mizansen": {
+   "ad": "Mizansen",
+   "konu": "sinema-dili",
+   "tanim": "Kadrajın içine yerleştirilen her şey: mekân, dekor, ışık, kostüm ve oyuncuların konumu. Plan içinde neyin nerede durduğu anlam üretir.",
+   "ornekler": [
+    {
+     "filmId": "tt6751668",
+     "not": "İki evin katları, merdivenleri ve pencereleri sınıflar arasındaki mesafeyi gösterir."
+    },
+    {
+     "filmId": "tt0047396",
+     "not": "Neredeyse tüm film tek bir dairede geçer; karşı binanın pencereleri ayrı sahnelere dönüşür."
+    },
+    {
+     "filmId": "tt2278388",
+     "not": "Simetrik kadrajlar ve dönemlere göre değişen en-boy oranları mekânı bir anlatı aracına çevirir."
+    },
+    {
+     "filmId": "tt0062136",
+     "not": "Cam ve çelik binalarla dolu modern Paris, kalabalık ve ayrıntılı kadrajlarla kurulur."
+    }
+   ]
+  },
+  "aciklama-exposition": {
+   "ad": "Açıklama (exposition)",
+   "konu": "kuram",
+   "tanim": "Seyirciye hikâyeyi anlaması için gereken bilgilerin verilmesi: kurallar, geçmiş olaylar, plan. Genellikle diyalogla, bazen görüntüyle yapılır.",
+   "ornekler": [
+    {
+     "filmId": "tt0240772",
+     "not": "Ekip toplanır ve soygun planı ayrıntılarıyla anlatılır; türün klasik açıklama kalıbı."
+    },
+    {
+     "filmId": "tt0133093",
+     "not": "Kahraman yeni dünyanın kurallarını öğrenirken seyirci de onlarla birlikte öğrenir."
+    },
+    {
+     "filmId": "tt6723592",
+     "not": "Aynı yönetmenin bu filminde de kurallar ilerledikçe yeniden açıklanır."
+    }
+   ]
+  },
+  "gosterge": {
+   "ad": "Gösterge",
+   "konu": "kuram",
+   "tanim": "Kendisinden başka bir şeyi temsil eden işaret. Filmde bir nesne, renk ya da ses tekrarlandıkça bir anlam taşımaya başlayabilir.",
+   "ornekler": [
+    {
+     "filmId": "tt0033467",
+     "not": "Bir kelime, filmin sonuna kadar anlamı aranan bir işaret olarak taşınır."
+    },
+    {
+     "filmId": "tt0108052",
+     "not": "Siyah-beyaz filmde kırmızı renkle gösterilen bir figür güçlü bir işarete dönüşür."
+    }
+   ]
+  },
+  "tur-karisimi": {
+   "ad": "Tür karışımı",
+   "konu": "tarih",
+   "tanim": "Bir filmin birden fazla türün kalıplarını bir arada kullanması: bir soygun filminin yapısıyla bilimkurgunun fikrini birleştirmek gibi.",
+   "ornekler": [
+    {
+     "filmId": "tt0083658",
+     "not": "Bilimkurgu dünyasını kara filmin dedektif ve atmosferiyle birleştirir."
+    },
+    {
+     "filmId": "tt0078748",
+     "not": "Bilimkurguyu korku filminin yapısıyla birleştirir."
+    },
+    {
+     "filmId": "tt0133093",
+     "not": "Bilimkurgu, dövüş filmi ve felsefi bir sorgulamayı bir araya getirir."
+    },
+    {
+     "filmId": "tt0116367",
+     "not": "Suç filmi olarak başlar, ama yolun yarısında türünü beklenmedik biçimde değiştirir."
+    }
+   ]
+  },
+  "post-senkron-ses": {
+   "ad": "Post-senkron ses (dublaj)",
+   "konu": "teknoloji",
+   "tanim": "Konuşmaların ve seslerin çekim sırasında değil, çekimden sonra stüdyoda görüntüye uyularak kaydedilmesi. Yeşilçam'da, özellikle 1960'ların ortasından 1970'lerin ortasına kadar, pek çok film bu yolla seslendirildi.",
+   "ornekler": []
+  },
+  "toplu-oyuncu-kadrosu": {
+   "ad": "Toplu oyuncu kadrosu (ensemble)",
+   "konu": "sinema-dili",
+   "tanim": "Tek bir başrol yerine ağırlığın birçok oyuncu arasında paylaşıldığı kadro. Hikâye bir grubun ortak hâli üzerinden anlatılır.",
+   "ornekler": []
+  },
+  "tiplendirme": {
+   "ad": "Tiplendirme",
+   "konu": "kuram",
+   "tanim": "Karakterin ayrıntılı bir birey olarak değil, seyircinin hemen tanıdığı bir tip olarak kurulması: saf, kurnaz, otoriter gibi. Tipler kısa yoldan anlam ve güldürü üretir.",
+   "ornekler": []
+  },
+  "uyarlama": {
+   "ad": "Uyarlama",
+   "konu": "sanatlar",
+   "tanim": "Bir romanın, oyunun ya da başka bir eserin filme aktarılması. Uyarlama sırasında karakterler eklenebilir, çıkarılabilir; hikâyenin tonu ve vurgusu değişebilir.",
+   "ornekler": []
+  },
+  "uzun-plan": {
+   "ad": "Uzun plan (long take)",
+   "konu": "sinema-dili",
+   "tanim": "Kamera durmadan ve araya hiç kesme girmeden uzun süre devam eden tek bir çekim; kameranın uzaktan çektiği “uzak/genel plan” (long shot) ile karıştırılmamalıdır.",
+   "ornekler": []
+  }
+ },
+ "eksenler": {
+  "kurgu": {
+   "ad": "Kurgu",
+   "sira": 1,
+   "nedir": "Kurgu, çekilmiş planların seçilip hangi sırayla, ne kadar süreyle ve nasıl bir geçişle art arda geleceğine karar verme işidir.",
+   "neden": "Aynı görüntüler farklı sırayla dizildiğinde farklı anlamlar üretir. Kurgu filmin ritmini, zamanını ve seyircinin neyi ne zaman bildiğini belirler.",
+   "turAd": "Başlıca kurgu teknikleri",
+   "turler": [
+    "Devamlılık kurgusu",
+    "Çekim / karşı çekim",
+    "Paralel kurgu",
+    "Montaj sekansı",
+    "Eşleşme kesmesi",
+    "Atlama kesmesi",
+    "Ara plan (cutaway)",
+    "Sovyet montajı"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "goruntu": {
+   "ad": "Görüntü",
+   "sira": 2,
+   "nedir": "Görüntü (sinematografi), bir sahnenin kameraya nasıl kaydedileceğiyle ilgili kararların bütünüdür: kadraj, açı, kamera hareketi, ışık, lens ve renk.",
+   "neden": "Neyi ne kadar yakından, hangi açıdan ve hangi ışıkta gördüğümüz, sahneye ne hissettiğimizi doğrudan etkiler.",
+   "turAd": "Başlıca görüntü araçları",
+   "turler": [
+    "Çekim ölçeği",
+    "Kamera açısı",
+    "Kamera hareketi",
+    "Işık",
+    "Lens ve alan derinliği",
+    "Renk",
+    "Kamera içi efekt"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "ses": {
+   "ad": "Ses",
+   "sira": 3,
+   "nedir": "Film sesi; diyalog, ses efektleri, müzik ve sessizlikten oluşur. Bu öğeler çekimden sonra ayrı ayrı düzenlenip görüntüyle birleştirilir.",
+   "neden": "Ses, görüntünün göstermediği şeyleri duyurur; mekânı genişletir, zamanı hissettirir ve duyguyu yönlendirir.",
+   "turAd": "Başlıca ses öğeleri",
+   "turler": [
+    "Diyalog",
+    "Ses efektleri",
+    "Film müziği",
+    "Diegetik ses",
+    "Diegetik olmayan ses",
+    "Ses köprüsü",
+    "Sessizlik"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "mizansen": {
+   "ad": "Mizansen",
+   "sira": 4,
+   "nedir": "Mizansen, kadrajın içine yerleştirilen her şeydir: mekân ve dekor, kostüm ve makyaj, ışık, oyuncuların konumu ve hareketi.",
+   "neden": "Plan içinde neyin nerede durduğu, karakterler arasındaki ilişkiyi ve güç dengesini sözsüz biçimde anlatır.",
+   "turAd": "Mizansenin öğeleri",
+   "turler": [
+    "Mekân ve dekor",
+    "Kostüm ve makyaj",
+    "Işık",
+    "Oyuncu konumu ve hareketi",
+    "Kadraj kompozisyonu"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "anlati": {
+   "ad": "Anlatı",
+   "sira": 5,
+   "nedir": "Anlatı, olayların seyirciye hangi sırayla, kimin gözünden ve ne kadar bilgiyle sunulduğudur.",
+   "neden": "Aynı hikâye farklı bir sırayla ya da farklı bir bakış açısından anlatıldığında merak, gerilim ve sürpriz bambaşka işler.",
+   "turAd": "Başlıca anlatı araçları",
+   "turler": [
+    "Doğrusal anlatı",
+    "Doğrusal olmayan anlatı",
+    "Geriye dönüş",
+    "Bakış açısı",
+    "Açıklama (exposition)",
+    "Güvenilmez anlatıcı",
+    "Çerçeve hikâye"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "gostergebilim": {
+   "ad": "Göstergebilim",
+   "sira": 6,
+   "nedir": "Göstergebilim, işaretlerin nasıl anlam ürettiğini inceler. Filmde bir nesne, renk, ses ya da hareket kendisinden fazlasını temsil edebilir.",
+   "neden": "Filmi yalnızca olaylar üzerinden değil, tekrar eden imgeler ve semboller üzerinden de okumamızı sağlar.",
+   "turAd": "Başlıca kavramlar",
+   "turler": [
+    "Gösteren ve gösterilen",
+    "İkon, indeks, simge",
+    "Düz anlam ve yan anlam",
+    "Motif",
+    "Metafor",
+    "Kod"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "yonetmen-dili": {
+   "ad": "Yönetmen dili",
+   "sira": 7,
+   "nedir": "Yönetmen dili, bir yönetmenin filmlerinde tekrar eden tercihlerin bütünüdür: konular, görsel üslup, anlatı yapısı, tür seçimleri ve çalıştığı ekip.",
+   "neden": "Bir yönetmenin dilini tanımak, filmlerini birbirleriyle karşılaştırarak okumayı mümkün kılar; buna auteur yaklaşımı denir.",
+   "turAd": "Başlıca bakış noktaları",
+   "turler": [
+    "Tekrar eden temalar",
+    "Görsel üslup",
+    "Anlatı tercihleri",
+    "Tür kullanımı",
+    "İş birlikleri"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  },
+  "yapim": {
+   "ad": "Yapım ve çekim",
+   "sira": 8,
+   "nedir": "Bir filmin fikirden gösterime uzanan üretim süreci.",
+   "neden": "Çekim koşulları ve teknik tercihler, ekranda gördüğümüz sonucu doğrudan şekillendirir.",
+   "turAd": "Başlıca aşamalar",
+   "turler": [
+    "Geliştirme",
+    "Çekim öncesi",
+    "Çekim",
+    "Çekim sonrası",
+    "Dağıtım"
+   ],
+   "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+  }
+ },
+ "not_ornekler": "Örnekler editör seçkisidir; okumaların yayın öncesi kontrolüyle birlikte gözden geçirilmelidir."
 }

@@ -1,0 +1,91 @@
+{
+ "readingId": "hababam-arzu-ekolu",
+ "filmId": "tt0252487",
+ "eksen": "yonetmen-dili",
+ "conceptIds": [
+  "toplu-oyuncu-kadrosu",
+  "tur-karisimi"
+ ],
+ "konu": "tarih",
+ "beforeQuestion": {
+  "baslik": "Bir yönetmen mi, bir atölye mi?",
+  "metin": "Hababam Sınıfı, Ertem Eğilmez'in Arzu Film'inde senaryoların kalabalık ekiplerle yazıldığı ve oyuncuların bir topluluk gibi çalıştığı bir düzende çekildi. İzlerken bunun tek bir yıldızın mı, yoksa bir topluluğun filmi mi olduğuna bak."
+ },
+ "sceneObservation": {
+  "etiket": "yönetmen dili",
+  "baslik": "Profesyonel olmayan bir sınıf",
+  "metin": "Sıralarda oturan öğrencilerin çoğu profesyonel oyuncu değildi: Arı'ya (2019) dayanan bir çalışmaya göre filmin 26 öğrenci oyuncusundan 23'ü profesyonel değildi. Boncuk'u oynayan Ergun Sözen ise Eğilmez'in isteğiyle hem oynadı hem de kamera arkasında reji asistanı olarak çalıştı."
+ },
+ "viewerQuestion": "Öğrencilerin oyunculuğu sana doğal mı geldi, yoksa amatörlüğü fark ettiren anlar oldu mu?",
+ "interpretations": [
+  {
+   "yorum": "Eğilmez'in güldürüsü bedensel kusurlardan çok toplumsal çelişkilerden doğuyor ve sıcak, içten bir tonla anlatılıyor.",
+   "destek": "Sinem Solak ve Yasemin Bayram, Eğilmez'in toplumsal sorunları sıradan insan hikâyelerinde sıcak ve samimi bir dille perdeye taşıdığını, insanların fiziksel kusurlarıyla dalga geçmek yerine toplumsal çelişkilerdeki komikliği merkeze aldığını yazar.",
+   "baska": "Selçuk Sevim ve Burcu Aydın Sevim, Onaran'a dayanarak güçlülere karşı “gözü pek küçük insanları” anlatan Frank Capra tarzı komediyi Türk sinemasına Eğilmez'in getirdiğini aktarır ve Arzu Film'in bazı filmlerini “santimantal aile komedileri” diye anar; Eğilmez güldürüsü bu yönüyle bir tür karışımı olarak da okunabilir."
+  },
+  {
+   "yorum": "Film, tek bir yazarın değil bir atölyenin ürünü gibi.",
+   "destek": "Gazeteci Mehmet Çalışkan, Arzu Film'in oyuncu ve senaristlerinin Eğilmez'in evinde 30-40 kişi toplanıp senaryo üzerinde çalıştığını, Sadık Şendil'in ortaya çıkanı senaryoya döktüğünü ve oyuncuların şirketin maaşlı çalışanları olduğunu yazar. Ergun Sözen de Eğilmez'in ona “İki işi birden yapacaksın” dediğini anlatır.",
+   "baska": "Atölye düzeni yönetmenin silindiği anlamına gelmiyor: Çalışkan'a göre senaryoyu son olarak Eğilmez kontrol edip eklemeler ve çıkarmalar yapıyordu; evdeki çalışmalara saat 9'dan sonra gelen, mazereti ne olursa olsun içeri alınmıyordu."
+  }
+ ],
+ "rewatchExercise": "Filmi izlerken her sahnede kimin “başrolde” olduğunu not et. Tek bir karakter mi öne çıkıyor, yoksa ağırlık sahneden sahneye farklı kişilere mi geçiyor?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Mehmet Çalışkan (gazeteci), Habertürk'te aktarıyor",
+   "metin": "Arzu Film'de senaryoların Eğilmez'in evinde 30-40 kişiyle kurulduğunu, Sadık Şendil'in ortaya çıkanı senaryoya döktüğünü, Eğilmez'in son kontrolü yaptığını ve oyuncuların şirketin maaşlı çalışanları olduğunu yazar."
+  },
+  {
+   "kim": "Ergun Sözen (Boncuk rolünde oyuncu ve reji asistanı), Habertürk'e anlatıyor",
+   "metin": "Yönetmen yardımcısı olmak istediğini, Eğilmez'in ona “İki işi birden yapacaksın” diyerek hem oynamasını hem de kamera arkasında çalışmasını istediğini anlatır."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Sinem Solak & Yasemin Bayram",
+   "metin": "Eğilmez'in fiziksel kusurlar yerine toplumsal çelişkilerdeki komikliği merkeze aldığını yazar; Arı'ya (2019) dayanarak Hababam Sınıfı'nın 26 öğrenci oyuncusundan 23'ünün profesyonel olmadığını aktarır."
+  },
+  {
+   "kim": "Selçuk Sevim & Burcu Aydın Sevim",
+   "metin": "Onaran'a dayanarak Frank Capra'nın güçlülere karşı “küçük insanları” anlatan komedi üslubunu Türk sinemasına Eğilmez'in getirdiğini aktarır; Dikiciler'e dayanarak Arzu Film güldürüsünü gerçekçi ve doğal olarak niteler."
+  },
+  {
+   "kim": "Deniz Türker",
+   "metin": "Eğilmez'in komedi filmleri ve üslubunun “Arzu Film Ekolü” diye anılmaya başladığını yazar; Kemal Sunal, Metin Akpınar ve Zeki Alasya gibi güldürü oyuncularının Arzu Film'de yetiştiğini belirtir."
+  }
+ ],
+ "sources": [
+  {
+   "ad": "Habertürk, Mehmet Çalışkan, Ertem Eğilmez ve Arzu Film yazısı (22.09.2019)",
+   "url": "https://www.haberturk.com/ertem-egilmez-bakkaldi-sinemada-ekol-oldu-2524145",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Habertürk, Ergun Sözen röportajı (Aytekin Teker, 15.12.2024)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-boncuk-u-ergun-sozen-geriye-bir-tek-ben-kaldim-3746035-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Sinem Solak & Yasemin Bayram, Kritik İletişim Çalışmaları Dergisi (Güz 2024), s. 353-354",
+   "url": "https://dergipark.org.tr/tr/download/article-file/4328682",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Selçuk Sevim & Burcu Aydın Sevim, Etkileşim 8 (2021), s. 140",
+   "url": "https://dergipark.org.tr/en/download/article-file/1919952",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Deniz Türker, yüksek lisans tezi, ODTÜ (2006)",
+   "url": "https://open.metu.edu.tr/bitstream/handle/11511/15999/index.pdf",
+   "spoiler": false,
+   "rol": "birincil"
+  }
+ ],
+ "reviewStatus": "pilot"
+}

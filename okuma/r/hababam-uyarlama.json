@@ -1,0 +1,137 @@
+{
+ "readingId": "hababam-uyarlama",
+ "filmId": "tt0252487",
+ "eksen": "anlati",
+ "conceptIds": [
+  "uyarlama"
+ ],
+ "konu": "sanatlar",
+ "beforeQuestion": {
+  "baslik": "Romandan perdeye ne değişti?",
+  "metin": "Film, Rıfat Ilgaz'ın önce bir mizah dergisinde tefrika edilen, sonra kitaplaşıp sahneye de taşınan eserinden uyarlandı. İzlerken kendine sor: hikâye tek bir büyük çatışmayla mı, yoksa bölüm bölüm mi ilerliyor?"
+ },
+ "sceneObservation": {
+  "etiket": "anlatı",
+  "baslik": "Sürpriz yazılı",
+  "metin": "Sınıfın uzun eşek oynadığını gören bir öğretmen öfkelenip “Kaldırın kitapları” diyerek ansızın yazılı yaptırıyor. Bir başka derste gözleri iyi görmeyen öğretmen, cevabı kitaptan okuyan öğrenciyi “Aferin kitap gibi ezberlemişsin, otur 10” diye ödüllendiriyor. Bu ders sahneleri kendi içinde tamamlanan küçük skeçler gibi."
+ },
+ "viewerQuestion": "Bu ders sahnelerinden birini çıkarsan hikâye eksik kalır mıydı?",
+ "interpretations": [
+  {
+   "yorum": "Film, tek bir olay örgüsünden çok art arda gelen ders sahneleriyle ilerleyen epizodik bir yapıya sahip.",
+   "destek": "Cem Doğan Doğan, 1975 filmindeki sınıf sahnelerinden örnekleri (ceza olarak yapılan ani yazılı, sınav soruları, kitaptan okunan cevabın ezber sanılıp 10'la ödüllendirilmesi) tek tek alıntılar. Saliha Deniz Şahinalp de film boyunca kahkahaların sürekli yön değiştirdiğini ve bunun filmi “çok katmanlı komedi” yaptığını yazar.",
+   "baska": "Bölümler yine de birbirinden kopuk değil: Şahinalp'e göre Mahmut Hoca'nın okula gelişi gülmenin yönünü değiştirir; yani skeçler bir dönüşüme doğru ilerliyor."
+  },
+  {
+   "yorum": "Uyarlama, Ilgaz'ın eğitim yergisini daha yumuşak bir komediye çeviriyor.",
+   "destek": "Mehmet Saydur'un anılarına göre Rıfat Ilgaz eserini “bir eğitim yergisi” olarak tanımlamıştı. IGI Global'de yayımlanan bir kitap bölümü, eğitim sistemini yermeyi amaçlayan anlatının komediye dönüştüğünü savunur; gazeteci Mehmet Çalışkan da Umur Bugay'ın yazdığı senaryoda eğitim eleştirisinin yumuşatıldığını ve Kel Mahmut'un öğrenci dostu bir öğretmene dönüştürüldüğünü yazar.",
+   "baska": "Ilgaz'ın bir söyleşide aktarılan sözlerine göre insanlar çöken bir eğitim sistemine bakarak gülüyordu ve o da tam bu sistemi anlatmıştı; yani gülmek eleştiriyi ortadan kaldırmak zorunda değil. Şahinalp de filmin olay örgüsünün romana bağlı kaldığını yazar."
+  }
+ ],
+ "rewatchExercise": "Her ders sahnesine kısa bir başlık ver. Sonra listeye bak: hangi sahnelerin yeri değişse fark etmezdi, hangileri sırayla gelmek zorunda?",
+ "relatedFilmIds": [],
+ "neden": [
+  {
+   "kim": "Ergun Sözen (Boncuk rolünde oyuncu ve yönetmen yardımcısı), Habertürk'e anlatıyor",
+   "metin": "İlk filmin senaryo çalışmasının üç ay sürdüğünü ve bunun o dönemin filmleri için çok uzun bir süre olduğunu söyler. Röportajda ayrıca Boncuk'un romanda olmadığı, çalışkan bir öğrenci karakteri kontrast olsun diye senaryoya yazıldığı aktarılır."
+  },
+  {
+   "kim": "Aydın Ilgaz (Rıfat Ilgaz'ın oğlu), İHA'ya anlatıyor (Posta'da yayımlandı)",
+   "metin": "Babasının filmi izlemek istemediğini, adı jenerikte olmadığı için canının sıkıldığını ve adın sonradan mahkeme kararıyla kasetlere ve filmlere yazdırıldığını anlatır. Haberde Damat Ferit karakterinin kitapta olmadığını söylediği de aktarılır."
+  },
+  {
+   "kim": "Rıfat Ilgaz (yazar), Mehmet Saydur'un anı kitabından aktaran AA haberiyle (NTV)",
+   "metin": "Eserini “bir eğitim yergisi” olarak tanımlar."
+  }
+ ],
+ "akademik": [
+  {
+   "kim": "Cem Doğan Doğan",
+   "metin": "1975 filmindeki sınıf sahnelerinden, ceza olarak yapılan ani yazılıdan ve kitaptan okunan cevabın ezber sanılıp ödüllendirilmesinden örnekler alıntılar."
+  },
+  {
+   "kim": "IGI Global kitap bölümü (yazarlar erişilen sayfada görünmüyor)",
+   "metin": "1975-1981 arasındaki altı filmi toplumbilimsel eleştiri açısından okur ve eğitim sistemini yermeyi amaçlayan anlatının komediye dönüştüğünü savunur; Dolmuş kökenini, 1966 sahnelemesini, sansürü ve Eğilmez'in sert eleştiriyi yumuşatmasını da anar."
+  },
+  {
+   "kim": "Saliha Deniz Şahinalp",
+   "metin": "Filmi Ilgaz'ın romanının bir uyarlaması olarak ele alır; olay örgüsünün romana bağlı kaldığını ve film boyunca kahkahaların yön değiştirdiğini yazar. Tez filmi 1974 tarihiyle anar."
+  }
+ ],
+ "kameraArkasi": [
+  "Eser önce Dolmuş dergisinde “Stepne” takma adıyla tefrika edildi. Kitap baskısının yılı kaynaklarda farklı geçer: AA haberi 1959, IGI Global'deki bölüm ve Küre Ansiklopedisi 1957 der.",
+  "Film öncesinde eser 1966'da Ulvi Uraz Tiyatro Topluluğu'nca ve 1969'da İstanbul Tiyatrosu'nda sahnelendi. Mehmet Çalışkan'a göre 1960'ların sonundaki film girişimleri sansüre takıldı.",
+  "Senaryo kaynaklarda Umur Bugay'a atfedilir (Çalışkan, Diken, Küre). Sadık Şendil'in adı ise Arzu Film'in ortak senaryo yönteminde geçer: Çalışkan'a göre evdeki toplantılardan çıkanı senaryoya döken oydu.",
+  "Çalışkan'a göre Damat Ferit ve Hafize Ana karakterleri romanda yoktu; Eğilmez onları Tarık Akan ve Adile Naşit için ekledi.",
+  "Adın jeneriğe eklenmesi konusunda kaynaklar ayrışır: Aydın Ilgaz mahkeme kararıyla eklendiğini söyler, Çalışkan ise Ilgaz'ın açtığı davanın Eğilmez aleyhine sonuçlanmadığını yazar."
+ ],
+ "sources": [
+  {
+   "ad": "Habertürk, Ergun Sözen röportajı (Aytekin Teker, 15.12.2024)",
+   "url": "https://www.haberturk.com/hababam-sinifi-nin-boncuk-u-ergun-sozen-geriye-bir-tek-ben-kaldim-3746035-magazin",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Posta / İHA, Aydın Ilgaz söyleşisi (11.10.2018)",
+   "url": "https://www.posta.com.tr/gundem/rifat-ilgazin-oglundan-yillar-sonra-gelen-itiraf-babam-hababam-sinifi-ni-izlemek-istemezdi-2057374",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "NTV / Anadolu Ajansı, Rıfat Ilgaz anma haberi (07.07.2020)",
+   "url": "https://www.ntv.com.tr/sanat/hem-aglatan-hem-gulduren-mizah-yazari-rifat-ilgaz,xbvL4jD-eEaFgaQ-SGBjww",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "CNN Türk, Eyüp Özer, “Hababam Sınıfı'nın bilinmeyen yönü” (05.09.2015)",
+   "url": "https://www.cnnturk.com/universiterehberim/hababam-sinifinin-bilinmeyen-yonu",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Habertürk, Mehmet Çalışkan, “Hababam Sınıfı seks furyasına meydan okudu” (20.04.2020)",
+   "url": "https://www.haberturk.com/hababam-sinifi-seks-furyasina-meydan-okudu-2651777",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Cem Doğan Doğan, AİBÜ Eğitim Fakültesi Dergisi 17(1) (2017)",
+   "url": "https://dergipark.org.tr/en/download/article-file/291993",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "IGI Global, “The Transformation of Sociological Criticism into Comedy with Satire Narrative” (kitap bölümü)",
+   "url": "https://igi-global.com/chapter/the-transformation-of-sociological-criticism-into-comedy-with-satire-narrative/322716",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Saliha Deniz Şahinalp, Türkiye'de Gülmenin Dönüşümü, yüksek lisans tezi, İstanbul Bilgi Üniversitesi (2010)",
+   "url": "https://openaccess.bilgi.edu.tr/server/api/core/bitstreams/cb15c344-14f9-40ea-8f6d-26509f4fa958/content",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Diken, H. Ayhan Tinin köşe yazısı (22.04.2019)",
+   "url": "https://www.diken.com.tr/?p=668097",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Habertürk, Mehmet Çalışkan, Ertem Eğilmez ve Arzu Film yazısı (22.09.2019)",
+   "url": "https://www.haberturk.com/ertem-egilmez-bakkaldi-sinemada-ekol-oldu-2524145",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Küre Ansiklopedisi, “Hababam Sınıfı (film)”",
+   "url": "https://kureansiklopedi.com/detay/hababam-sinifi-film-41ee8",
+   "spoiler": false,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot"
+}
