@@ -34,22 +34,32 @@
     {
       "ad": "Kristin Thompson, Observations on Film Art (2010)",
       "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
       "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "Jim Emerson, RogerEbert.com Scanners (2010)",
       "url": "https://www.rogerebert.com/scanners/inception-has-christopher-nolan-forgotten-how-to-dream",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
       "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot",

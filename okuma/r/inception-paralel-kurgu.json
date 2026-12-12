@@ -33,27 +33,38 @@
     {
       "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
       "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "NPR, David Edelstein eleştirisi (2010)",
       "url": "https://www.npr.org/2010/07/15/128493953/inception-a-masterpiece-only-in-someones-dream",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
     },
     {
       "ad": "NPR, “The Music Of Inception Exposed” (2010)",
       "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "Yale Film Analysis",
       "url": "https://filmanalysis.yale.edu/",
-      "spoiler": false
+      "spoiler": false,
+      "rol": "birincil"
     },
     {
       "ad": "Kristin Thompson, Observations on Film Art (2010)",
       "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot",

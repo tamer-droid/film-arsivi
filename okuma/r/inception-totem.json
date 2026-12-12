@@ -34,12 +34,20 @@
     {
       "ad": "Variety, Nolan’ın son sahne açıklaması (2023)",
       "url": "https://variety.com/2023/film/news/christopher-nolan-inception-ending-correct-answer-1235676875",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
     },
     {
       "ad": "No Film School, Inception eleştirileri derlemesi (2010)",
       "url": "https://nofilmschool.com/2010/08/reception",
-      "spoiler": true
+      "spoiler": true,
+      "rol": "birincil"
+    },
+    {
+      "ad": "Wikipedia: Inception",
+      "url": "https://en.wikipedia.org/wiki/Inception",
+      "spoiler": true,
+      "rol": "teyit"
     }
   ],
   "reviewStatus": "pilot"
