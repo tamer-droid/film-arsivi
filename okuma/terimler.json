@@ -34,37 +34,155 @@
     "paralel-kurgu": {
       "ad": "Paralel kurgu",
       "konu": "sinema-dili",
-      "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez."
+      "tanim": "Bir olay sürerken başka bir olaya geçip sonra ilkine dönmek. Bu geçişler iki olayı birlikte düşünmemizi sağlar. İki yerde zamanın aynı hızda akması gerekmez.",
+      "ornekler": [
+        {
+          "filmId": "tt0006864",
+          "not": "Dört ayrı çağda geçen hikâyeyi dönüşümlü kurguyla birbirine bağlar; paralel kurgunun erken ve ünlü örneklerinden."
+        },
+        {
+          "filmId": "tt0068646",
+          "not": "Vaftiz sahnesi, kilisedeki törenle şehirdeki suikastları dönüşümlü gösterir."
+        },
+        {
+          "filmId": "tt5013056",
+          "not": "Kara, deniz ve havada farklı uzunlukta üç zaman çizgisini iç içe anlatır."
+        },
+        {
+          "filmId": "tt0102926",
+          "not": "Kapı zili sahnesinde iki ayrı mekânı dönüşümlü göstererek seyirciyi yanıltır."
+        },
+        {
+          "filmId": "tt1371111",
+          "not": "Farklı çağlarda geçen altı hikâyeyi dönüşümlü kurguyla birleştirir."
+        }
+      ]
     },
     "kamera-ici-efekt": {
       "ad": "Kamera içi efekt",
       "konu": "teknoloji",
-      "tanim": "Bir etkinin sonradan bilgisayarda eklenmek yerine çekim sırasında, kameranın önünde gerçek bir düzenekle yaratılması: dönen setler, maketler, mekanik düzenekler gibi."
+      "tanim": "Bir etkinin sonradan bilgisayarda eklenmek yerine çekim sırasında, kameranın önünde gerçek bir düzenekle yaratılması: dönen setler, maketler, mekanik düzenekler gibi.",
+      "ornekler": [
+        {
+          "filmId": "tt0062622",
+          "not": "Uzay gemisinin dönen bölümündeki sahneler, gerçek boyutlu dönen bir setle çekildi."
+        },
+        {
+          "filmId": "tt1392190",
+          "not": "Araç takipleri büyük ölçüde gerçek araçlar ve dublörlerle çekildi."
+        },
+        {
+          "filmId": "tt0107290",
+          "not": "Dinozorlarda animatronik maketler bilgisayar efektleriyle birlikte kullanıldı."
+        },
+        {
+          "filmId": "tt0084787",
+          "not": "Yaratığın dönüşümleri mekanik ve makyaj efektleriyle yapıldı."
+        }
+      ]
     },
     "diegetik-ses": {
       "ad": "Diegetik ses",
       "konu": "teknoloji",
-      "tanim": "Kaynağı filmin dünyasında olan ve karakterlerin de duyabildiği ses: bir radyodan çalan şarkı gibi. Yalnızca seyircinin duyduğu film müziği ise diegetik olmayan sestir."
+      "tanim": "Kaynağı filmin dünyasında olan ve karakterlerin de duyabildiği ses: bir radyodan çalan şarkı gibi. Yalnızca seyircinin duyduğu film müziği ise diegetik olmayan sestir.",
+      "ornekler": [
+        {
+          "filmId": "tt3890160",
+          "not": "Müziğin büyük kısmı kahramanın kulaklığından geliyor ve kurgu bu müziğe göre işliyor."
+        },
+        {
+          "filmId": "tt2015381",
+          "not": "Kahramanın kasetçalarından çalan şarkılar hikâyenin içinde duyuluyor."
+        },
+        {
+          "filmId": "tt0105236",
+          "not": "Film boyunca bir radyo istasyonunun yayını karakterlerin dünyasında çalıyor."
+        },
+        {
+          "filmId": "tt0097216",
+          "not": "Bir karakterin taşıdığı radyodan çalan şarkı filmin ses dünyasına damga vuruyor."
+        }
+      ]
     },
     "mizansen": {
       "ad": "Mizansen",
       "konu": "sinema-dili",
-      "tanim": "Kadrajın içine yerleştirilen her şey: mekân, dekor, ışık, kostüm ve oyuncuların konumu. Plan içinde neyin nerede durduğu anlam üretir."
+      "tanim": "Kadrajın içine yerleştirilen her şey: mekân, dekor, ışık, kostüm ve oyuncuların konumu. Plan içinde neyin nerede durduğu anlam üretir.",
+      "ornekler": [
+        {
+          "filmId": "tt6751668",
+          "not": "İki evin katları, merdivenleri ve pencereleri sınıflar arasındaki mesafeyi gösterir."
+        },
+        {
+          "filmId": "tt0047396",
+          "not": "Neredeyse tüm film tek bir dairede geçer; karşı binanın pencereleri ayrı sahnelere dönüşür."
+        },
+        {
+          "filmId": "tt2278388",
+          "not": "Simetrik kadrajlar ve dönemlere göre değişen en-boy oranları mekânı bir anlatı aracına çevirir."
+        },
+        {
+          "filmId": "tt0062136",
+          "not": "Cam ve çelik binalarla dolu modern Paris, kalabalık ve ayrıntılı kadrajlarla kurulur."
+        }
+      ]
     },
     "aciklama-exposition": {
       "ad": "Açıklama (exposition)",
       "konu": "kuram",
-      "tanim": "Seyirciye hikâyeyi anlaması için gereken bilgilerin verilmesi: kurallar, geçmiş olaylar, plan. Genellikle diyalogla, bazen görüntüyle yapılır."
+      "tanim": "Seyirciye hikâyeyi anlaması için gereken bilgilerin verilmesi: kurallar, geçmiş olaylar, plan. Genellikle diyalogla, bazen görüntüyle yapılır.",
+      "ornekler": [
+        {
+          "filmId": "tt0240772",
+          "not": "Ekip toplanır ve soygun planı ayrıntılarıyla anlatılır; türün klasik açıklama kalıbı."
+        },
+        {
+          "filmId": "tt0133093",
+          "not": "Kahraman yeni dünyanın kurallarını öğrenirken seyirci de onlarla birlikte öğrenir."
+        },
+        {
+          "filmId": "tt6723592",
+          "not": "Aynı yönetmenin bu filminde de kurallar ilerledikçe yeniden açıklanır."
+        }
+      ]
     },
     "gosterge": {
       "ad": "Gösterge",
       "konu": "kuram",
-      "tanim": "Kendisinden başka bir şeyi temsil eden işaret. Filmde bir nesne, renk ya da ses tekrarlandıkça bir anlam taşımaya başlayabilir."
+      "tanim": "Kendisinden başka bir şeyi temsil eden işaret. Filmde bir nesne, renk ya da ses tekrarlandıkça bir anlam taşımaya başlayabilir.",
+      "ornekler": [
+        {
+          "filmId": "tt0033467",
+          "not": "Bir kelime ve bir nesne, filmin sonuna kadar çözülmesi beklenen bir işaret olarak taşınır."
+        },
+        {
+          "filmId": "tt0108052",
+          "not": "Siyah-beyaz filmde kırmızı renkle gösterilen bir figür güçlü bir işarete dönüşür."
+        }
+      ]
     },
     "tur-karisimi": {
       "ad": "Tür karışımı",
       "konu": "tarih",
-      "tanim": "Bir filmin birden fazla türün kalıplarını bir arada kullanması: bir soygun filminin yapısıyla bilimkurgunun fikrini birleştirmek gibi."
+      "tanim": "Bir filmin birden fazla türün kalıplarını bir arada kullanması: bir soygun filminin yapısıyla bilimkurgunun fikrini birleştirmek gibi.",
+      "ornekler": [
+        {
+          "filmId": "tt0083658",
+          "not": "Bilimkurgu dünyasını kara filmin dedektif ve atmosferiyle birleştirir."
+        },
+        {
+          "filmId": "tt0078748",
+          "not": "Bilimkurguyu korku filminin yapısıyla birleştirir."
+        },
+        {
+          "filmId": "tt0133093",
+          "not": "Bilimkurgu, dövüş filmi ve felsefi bir sorgulamayı bir araya getirir."
+        },
+        {
+          "filmId": "tt0116367",
+          "not": "Film ortasında suç filminden korkuya geçer."
+        }
+      ]
     }
   },
   "eksenler": {
@@ -96,5 +214,6 @@
       "ad": "Yönetmen dili",
       "sira": 7
     }
-  }
+  },
+  "not_ornekler": "Örnekler editör seçkisidir; okumaların yayın öncesi kontrolüyle birlikte gözden geçirilmelidir."
 }

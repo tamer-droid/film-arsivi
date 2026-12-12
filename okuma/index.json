@@ -17,49 +17,71 @@
       "dk": 5,
       "eksen": "kurgu",
       "konu": "sinema-dili",
-      "dosya": "r/inception-paralel-kurgu.json"
+      "dosya": "r/inception-paralel-kurgu.json",
+      "kavramlar": [
+        "paralel-kurgu"
+      ]
     },
     "inception-donen-koridor": {
       "ad": "Kamera içi efekt",
       "dk": 4,
       "eksen": "goruntu",
       "konu": "teknoloji",
-      "dosya": "r/inception-donen-koridor.json"
+      "dosya": "r/inception-donen-koridor.json",
+      "kavramlar": [
+        "kamera-ici-efekt"
+      ]
     },
     "inception-piaf-zamanlama": {
       "ad": "Diegetik müzik",
       "dk": 4,
       "eksen": "ses",
       "konu": "teknoloji",
-      "dosya": "r/inception-piaf-zamanlama.json"
+      "dosya": "r/inception-piaf-zamanlama.json",
+      "kavramlar": [
+        "diegetik-ses"
+      ]
     },
     "inception-ariadne-mekan": {
       "ad": "Mekân ve mizansen",
       "dk": 4,
       "eksen": "mizansen",
       "konu": "sinema-dili",
-      "dosya": "r/inception-ariadne-mekan.json"
+      "dosya": "r/inception-ariadne-mekan.json",
+      "kavramlar": [
+        "mizansen"
+      ]
     },
     "inception-surekli-aciklama": {
       "ad": "Sürekli açıklama",
       "dk": 4,
       "eksen": "anlati",
       "konu": "kuram",
-      "dosya": "r/inception-surekli-aciklama.json"
+      "dosya": "r/inception-surekli-aciklama.json",
+      "kavramlar": [
+        "aciklama-exposition"
+      ]
     },
     "inception-totem": {
       "ad": "Gösterge: totem",
       "dk": 4,
       "eksen": "gostergebilim",
       "konu": "kuram",
-      "dosya": "r/inception-totem.json"
+      "dosya": "r/inception-totem.json",
+      "kavramlar": [
+        "gosterge"
+      ]
     },
     "inception-yonetmen-dili": {
       "ad": "Tür karışımı",
       "dk": 4,
       "eksen": "yonetmen-dili",
       "konu": "tarih",
-      "dosya": "r/inception-yonetmen-dili.json"
+      "dosya": "r/inception-yonetmen-dili.json",
+      "kavramlar": [
+        "tur-karisimi",
+        "kamera-ici-efekt"
+      ]
     }
   }
 }
