@@ -69,11 +69,17 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler. David Bordwell'e göre Nolan'ın asıl başarısı çekim düzeyindeki görsel üslubu değildir; bu alandaki zaaflarını, anlatıyı kuruşundaki yenilikçilik telafi eder.",
+ "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
  "kameraArkasi": [
   "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
   "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
   "İkincisi dikey olarak kuruldu: kamera aşağıdan yukarı bakarken oyuncular tellerle indirilip kaldırıldı.",
   "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu."
+ ],
+ "akademik": [
+  {
+   "kim": "David Bordwell",
+   "metin": "Nolan'ın asıl başarısının çekim düzeyindeki görsel üslubu olmadığını, bu alandaki zaaflarını anlatıyı kuruşundaki yenilikçiliğin telafi ettiğini yazar."
+  }
  ]
 }

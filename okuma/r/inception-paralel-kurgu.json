@@ -1,130 +1,140 @@
 {
-  "readingId": "inception-paralel-kurgu",
-  "filmId": "tt1375666",
-  "conceptIds": [
-    "paralel-kurgu"
-  ],
-  "konu": "sinema-dili",
-  "beforeQuestion": {
-    "baslik": "Bir saniye ne kadar sürer?",
-    "metin": "Film bir mekândan diğerine geçip geri döndüğünde, ilk mekânda ne kadar zaman geçmiş gibi geliyor? Bunu hangi hareketten anladığını aklında tut."
+ "readingId": "inception-paralel-kurgu",
+ "filmId": "tt1375666",
+ "conceptIds": [
+  "paralel-kurgu"
+ ],
+ "konu": "sinema-dili",
+ "beforeQuestion": {
+  "baslik": "Bir saniye ne kadar sürer?",
+  "metin": "Film bir mekândan diğerine geçip geri döndüğünde, ilk mekânda ne kadar zaman geçmiş gibi geliyor? Bunu hangi hareketten anladığını aklında tut."
+ },
+ "sceneObservation": {
+  "baslik": "Minibüs hâlâ havada",
+  "metin": "Minibüs köprüden ayrılıyor. Film oteldeki Arthur’a ve karlı tesisteki ekibe geçiyor. Minibüse döndüğümüzde araç henüz suya değmemiş.",
+  "etiket": "kurgu"
+ },
+ "viewerQuestion": "Minibüsü bir daha görmeseydin oteldeki sahneyi nasıl izlerdin?",
+ "interpretations": [
+  {
+   "yorum": "Minibüs bir saate dönüşüyor. Kadranda rakam yok ama araçla su arasındaki mesafe ölçülebiliyor; oteldeki her gecikmenin bedeli o mesafeden okunuyor.",
+   "destek": "Film otele ve karlı tesise geçip minibüse döndüğünde araç hâlâ suya değmemiş oluyor; bu dönüşler mesafeyi her seferinde yeniden gösteriyor.",
+   "baska": "Minibüse her dönüş, gerilimi artırmak kadar hangi rüya katmanında olduğumuzu hatırlatmaya da yarıyor olabilir. Sende hangi etki baskındı?"
+  }
+ ],
+ "rewatchExercise": "İlk geçişte yalnızca görüntüye, ikincisinde sese odaklan. Mekân değiştiğinde hangi ses kesiliyor, hangisi devam ediyor? Gözünü kapatsan geçişi aynı anda fark eder miydin?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt5013056",
+   "soru": "Bu kez ayrı olayların zamanlarını ortak bir nesne mi, ses mi, yoksa bir buluşma anı mı birbirine bağlıyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+   "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "sceneObservation": {
-    "baslik": "Minibüs hâlâ havada",
-    "metin": "Minibüs köprüden ayrılıyor. Film oteldeki Arthur’a ve karlı tesisteki ekibe geçiyor. Minibüse döndüğümüzde araç henüz suya değmemiş.",
-    "etiket": "kurgu"
+  {
+   "ad": "NPR, David Edelstein eleştirisi (2010)",
+   "url": "https://www.npr.org/2010/07/15/128493953/inception-a-masterpiece-only-in-someones-dream",
+   "spoiler": false,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Minibüsü bir daha görmeseydin oteldeki sahneyi nasıl izlerdin?",
-  "interpretations": [
-    {
-      "yorum": "Minibüs bir saate dönüşüyor. Kadranda rakam yok ama araçla su arasındaki mesafe ölçülebiliyor; oteldeki her gecikmenin bedeli o mesafeden okunuyor.",
-      "destek": "Film otele ve karlı tesise geçip minibüse döndüğünde araç hâlâ suya değmemiş oluyor; bu dönüşler mesafeyi her seferinde yeniden gösteriyor.",
-      "baska": "Minibüse her dönüş, gerilimi artırmak kadar hangi rüya katmanında olduğumuzu hatırlatmaya da yarıyor olabilir. Sende hangi etki baskındı?"
-    }
-  ],
-  "rewatchExercise": "İlk geçişte yalnızca görüntüye, ikincisinde sese odaklan. Mekân değiştiğinde hangi ses kesiliyor, hangisi devam ediyor? Gözünü kapatsan geçişi aynı anda fark eder miydin?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt5013056",
-      "soru": "Bu kez ayrı olayların zamanlarını ortak bir nesne mi, ses mi, yoksa bir buluşma anı mı birbirine bağlıyor?"
-    }
-  ],
-  "sources": [
-    {
-      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
-      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "NPR, David Edelstein eleştirisi (2010)",
-      "url": "https://www.npr.org/2010/07/15/128493953/inception-a-masterpiece-only-in-someones-dream",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "NPR, “The Music Of Inception Exposed” (2010)",
-      "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Yale Film Analysis",
-      "url": "https://filmanalysis.yale.edu/",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Kristin Thompson, Observations on Film Art (2010)",
-      "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
-      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "BFI Sight and Sound, “Non-linear Nolan”",
-      "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Jacqueline Furby & Stuart Joy (ed.), The Cinema of Christopher Nolan, Columbia University Press (2015)",
-      "url": "https://doi.org/10.7312/furb17396",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot",
-  "eksen": "kurgu",
-  "sema": {
-    "tip": "zaman-katmanlari",
-    "baslik": "Üç rüya katmanı, üç ayrı zaman hızı",
-    "kural": "Her alt katmanda zaman daha yavaş akar: uyanık dünyadaki bir dakika rüyada çok daha uzun sürer. Ekip, uyanma zamanını bir şarkıyla birbirine haber verir.",
-    "katmanlar": [
-      {
-        "ad": "Katman 1 · Yağmurlu şehir",
-        "kisa": "Minibüs",
-        "metin": "Yusuf’un rüyası. Minibüs köprüden düşüyor; bu düşüş bütün alt katmanların saati oluyor.",
-        "oran": 1
-      },
-      {
-        "ad": "Katman 2 · Otel",
-        "kisa": "Otel",
-        "metin": "Arthur’un rüyası. Yukarıdaki düşüş burada yerçekimini bozuyor; ekip zamana karşı çalışıyor.",
-        "oran": 2.4
-      },
-      {
-        "ad": "Katman 3 · Karlı kale",
-        "kisa": "Kar kalesi",
-        "metin": "Eames’in rüyası. En uzun zaman burada yaşanıyor; ekip hedefe ulaşmaya çalışıyor.",
-        "oran": 5
-      }
-    ],
-    "kesmeler": [
-      0,
-      1,
-      2,
-      0,
-      1,
-      2,
-      0
-    ],
-    "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
+  {
+   "ad": "NPR, “The Music Of Inception Exposed” (2010)",
+   "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "yonetmen": "Nolan’ın filmlerinde zaman baştan beri merkezde durur; BFI Sight and Sound onun kronoloji beklentimizi bozan “zaman oyunu” filmlerini ayrı bir yazıda inceler. Nolan sinemasını ele alan akademik derleme The Cinema of Christopher Nolan, yönetmenin başlıca temaları arasında hafıza, zaman ve kimliği sayar. Bordwell ve Thompson da onun farklı zaman dilimleri arasında paralel kurguya ilgisini vurgular; Nolan bu konuda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
-  "kameraArkasi": [
-    "Minibüsün düşüşü için araç yüksek hızlı kameralarla, saniyede 1.000 kareyi hedefleyerek çekildi; filmdeki ağır çekim buradan geliyor.",
-    "Nolan, farklı çekim yerlerinin doğal renk tonlarını kurguya yardımcı olsun diye kullandığını söyledi."
-  ]
+  {
+   "ad": "Yale Film Analysis",
+   "url": "https://filmanalysis.yale.edu/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Kristin Thompson, Observations on Film Art (2010)",
+   "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+   "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "BFI Sight and Sound, “Non-linear Nolan”",
+   "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Jacqueline Furby & Stuart Joy (ed.), The Cinema of Christopher Nolan, Columbia University Press (2015)",
+   "url": "https://doi.org/10.7312/furb17396",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "eksen": "kurgu",
+ "sema": {
+  "tip": "zaman-katmanlari",
+  "baslik": "Üç rüya katmanı, üç ayrı zaman hızı",
+  "kural": "Her alt katmanda zaman daha yavaş akar: uyanık dünyadaki bir dakika rüyada çok daha uzun sürer. Ekip, uyanma zamanını bir şarkıyla birbirine haber verir.",
+  "katmanlar": [
+   {
+    "ad": "Katman 1 · Yağmurlu şehir",
+    "kisa": "Minibüs",
+    "metin": "Yusuf’un rüyası. Minibüs köprüden düşüyor; bu düşüş bütün alt katmanların saati oluyor.",
+    "oran": 1
+   },
+   {
+    "ad": "Katman 2 · Otel",
+    "kisa": "Otel",
+    "metin": "Arthur’un rüyası. Yukarıdaki düşüş burada yerçekimini bozuyor; ekip zamana karşı çalışıyor.",
+    "oran": 2.4
+   },
+   {
+    "ad": "Katman 3 · Karlı kale",
+    "kisa": "Kar kalesi",
+    "metin": "Eames’in rüyası. En uzun zaman burada yaşanıyor; ekip hedefe ulaşmaya çalışıyor.",
+    "oran": 5
+   }
+  ],
+  "kesmeler": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   2,
+   0
+  ],
+  "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
+ },
+ "yonetmen": "Nolan’ın filmlerinde zaman baştan beri merkezde durur; BFI Sight and Sound onun kronoloji beklentimizi bozan “zaman oyunu” filmlerini ayrı bir yazıda inceler. Nolan, farklı zaman dilimleri arasında paralel kurgu konusunda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
+ "kameraArkasi": [
+  "Minibüsün düşüşü için araç yüksek hızlı kameralarla, saniyede 1.000 kareyi hedefleyerek çekildi; filmdeki ağır çekim buradan geliyor.",
+  "Nolan, farklı çekim yerlerinin doğal renk tonlarını kurguya yardımcı olsun diye kullandığını söyledi."
+ ],
+ "akademik": [
+  {
+   "kim": "Furby & Joy (ed.)",
+   "metin": "Nolan sinemasını ele alan akademik derleme The Cinema of Christopher Nolan, yönetmenin başlıca temaları arasında hafıza, zaman ve kimliği sayar."
+  },
+  {
+   "kim": "Bordwell & Thompson",
+   "metin": "Nolan'ın farklı zaman dilimleri arasında paralel kurguya ilgisini vurgular ve Waterland etkisine dikkat çekerler."
+  }
+ ]
 }

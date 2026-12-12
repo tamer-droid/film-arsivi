@@ -75,5 +75,19 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir. Bordwell ve Thompson'ın Nolan kitabı filmi özünde bir soygun filmi olarak okur, ancak tipik soygun filmlerinin aksine açıklamaların bütün film boyunca sürdüğünü vurgular. Bordwell, bu sürekli açıklamanın filmi karmaşık olmaktan çok karışık kılabileceği yönündeki çekincesini de dile getirir. Warren Buckland ise Cobb'un Ariadne'ye verdiği dersleri, oyuncuya kuralları öğreten video oyunu eğitim bölümlerine benzetir."
+ "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir.",
+ "akademik": [
+  {
+   "kim": "Bordwell & Thompson",
+   "metin": "Filmi özünde bir soygun filmi olarak okurlar, ancak tipik soygun filmlerinin aksine açıklamaların bütün film boyunca sürdüğünü vurgularlar."
+  },
+  {
+   "kim": "David Bordwell",
+   "metin": "Bu sürekli açıklamanın filmi karmaşık olmaktan çok karışık kılabileceği yönündeki çekincesini dile getirir."
+  },
+  {
+   "kim": "Warren Buckland",
+   "metin": "Cobb'un Ariadne'ye verdiği dersleri, oyuncuya kuralları öğreten video oyunu eğitim bölümlerine benzetir."
+  }
+ ]
 }

@@ -86,8 +86,22 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır. Film akademisyenleri bu mekânları labirent olarak okur. David Bordwell ile Kristin Thompson'ın Nolan kitabına göre Ariadne, mitolojideki adaşı gibi seyirciye labirentte yol gösterir. Warren Buckland ise rüya katlarını, açık ve kapalı alanları karıştıran, video oyunlarındaki bölümleri andıran labirentler olarak görür. Thomas Moser ise mitte labirenti Ariadne'nin değil Daidalos'un kurduğunu hatırlatır ve filmin Ariadne'ye biçtiği rolü feminist bir bakışla sorgular.",
+ "yonetmen": "Rüya mekânları için Nolan gerçek mekânlarda çekim yaptı ve büyük setler kurdurdu; American Cinematographer bu setleri ve çekim yerlerini ayrıntılı anlatır.",
  "kameraArkasi": [
   "Paris’te yaklaşık bir hafta çekim yapıldı. Nolan, rüyaların gereksiz gerçeküstücülükten uzak, gerçek gibi hissettirmesini istediğini söyledi."
+ ],
+ "akademik": [
+  {
+   "kim": "Bordwell & Thompson",
+   "metin": "Nolan kitaplarına göre Ariadne, mitolojideki adaşı gibi seyirciye labirentte yol gösterir."
+  },
+  {
+   "kim": "Warren Buckland",
+   "metin": "Rüya katlarını, açık ve kapalı alanları karıştıran, video oyunlarındaki bölümleri andıran labirentler olarak görür."
+  },
+  {
+   "kim": "Thomas Moser",
+   "metin": "Mitte labirenti Ariadne'nin değil Daidalos'un kurduğunu hatırlatır ve filmin Ariadne'ye biçtiği rolü feminist bir bakışla sorgular."
+  }
  ]
 }

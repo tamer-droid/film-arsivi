@@ -86,5 +86,15 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi. Thomas Elsaesser'in \"zihin oyunu filmi\" (mind-game film) kavramı bu filmleri bir tür değil bir eğilim olarak tanımlar: dengesi bozuk ya da yanılgı içindeki kahramanlar, ters köşeler ve çözümsüz kalan ikilemler. Elsaesser'in örnekleri arasında Memento da vardır. Bordwell ise Nolan'ı ana akım içinde yenilik yapan bir yönetmen olarak görür: Kubrick gibi hem sanat filmi hem olay filmi olan tür filmleri çektiğini yazar ve orta düzey bir modernizmin yerleşik kalıpları yeniden canlandırabileceğini savunur."
+ "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi.",
+ "akademik": [
+  {
+   "kim": "Thomas Elsaesser",
+   "metin": "\"Zihin oyunu filmi\" (mind-game film) kavramını bir tür değil bir eğilim olarak tanımlar: dengesi bozuk ya da yanılgı içindeki kahramanlar, ters köşeler ve çözümsüz kalan ikilemler. Örnekleri arasında Memento da vardır."
+  },
+  {
+   "kim": "David Bordwell",
+   "metin": "Nolan'ı ana akım içinde yenilik yapan bir yönetmen olarak görür: Kubrick gibi hem sanat filmi hem olay filmi olan tür filmleri çektiğini yazar ve orta düzey bir modernizmin yerleşik kalıpları yeniden canlandırabileceğini savunur."
+  }
+ ]
 }
