@@ -1,66 +1,90 @@
 {
-  "readingId": "inception-yonetmen-dili",
-  "filmId": "tt1375666",
-  "eksen": "yonetmen-dili",
-  "conceptIds": [
-    "tur-karisimi",
-    "kamera-ici-efekt"
-  ],
-  "konu": "tarih",
-  "beforeQuestion": {
-    "baslik": "Bu film hangi türden?",
-    "metin": "Filmi üç türle tarif etmeyi dene. Hangi sahneler sana bir soygun filmini, hangileri bilimkurguyu, hangileri eski bir kara filmi hatırlatıyor?"
+ "readingId": "inception-yonetmen-dili",
+ "filmId": "tt1375666",
+ "eksen": "yonetmen-dili",
+ "conceptIds": [
+  "tur-karisimi",
+  "kamera-ici-efekt"
+ ],
+ "konu": "tarih",
+ "beforeQuestion": {
+  "baslik": "Bu film hangi türden?",
+  "metin": "Filmi üç türle tarif etmeyi dene. Hangi sahneler sana bir soygun filmini, hangileri bilimkurguyu, hangileri eski bir kara filmi hatırlatıyor?"
+ },
+ "sceneObservation": {
+  "etiket": "yönetmen dili",
+  "baslik": "Soygun, bilimkurgu ve kara film",
+  "metin": "Film soygun filminin yapısını bilimkurgu fikriyle birleştiriyor. Cobb’un rüyalarında sürekli beliren Mal, onun kontrol edemediği tehditkâr bir varlık olarak kara filmlerin tehlikeli kadın figürünü çağrıştırıyor."
+ },
+ "viewerQuestion": "Mal’i bir kötü karakter olarak mı, yoksa Cobb’un kendi içindeki bir şey olarak mı izledin?",
+ "interpretations": [
+  {
+   "yorum": "Yönetmen dili burada türleri üst üste bindirmekten doğuyor: soygunun mantığı, bilimkurgunun fikri ve kara filmin karanlık duygusu aynı yapıda birleşiyor.",
+   "destek": "Maclean’s’teki yazıya göre Cobb’un ölmüş eşi rüyalarda görevi raydan çıkarmakla tehdit eden bir femme fatale olarak beliriyor. Nolan soygun filminde pek duygu olmadığını söylüyor; anlatıyı duygunun sürüklemesinde ısrar edenin ise DiCaprio olduğunu belirtiyor. BFI Sight and Sound da Nolan’ın son filmlerinin, ilk filmlerindeki kara film parıltısını, tematik takıntıları ve teknik cüreti koruduğunu yazar.",
+   "baska": "Aynı dil bir mekanizma sevgisi olarak da okunabilir: Bordwell, filmin ilgi çekici yanlarından birinin iç içe hikâyeler arasındaki serbest paralel kurgu olduğunu yazar; Thompson ise neredeyse kesintisiz açıklamaya dikkat çeker."
+  }
+ ],
+ "rewatchExercise": "Filmi yalnızca Mal’in göründüğü sahneler üzerinden düşün. Işık, renk ya da müzik o sahnelerde değişiyor mu?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt0209144",
+   "soru": "Aynı yönetmenin bu filminde zaman ve bellek nasıl bir yapı kuruyor?"
   },
-  "sceneObservation": {
-    "etiket": "yönetmen dili",
-    "baslik": "Soygun, bilimkurgu ve kara film",
-    "metin": "Film soygun filminin yapısını bilimkurgu fikriyle birleştiriyor. Cobb’un rüyalarında sürekli beliren Mal, onun kontrol edemediği tehditkâr bir varlık olarak kara filmlerin tehlikeli kadın figürünü çağrıştırıyor."
+  {
+   "filmId": "tt5013056",
+   "soru": "Bu filmde zamanın farklı hızlarda aktığı olaylar nasıl birbirine bağlanıyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
+   "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Mal’i bir kötü karakter olarak mı, yoksa Cobb’un kendi içindeki bir şey olarak mı izledin?",
-  "interpretations": [
-    {
-      "yorum": "Yönetmen dili burada türleri üst üste bindirmekten doğuyor: soygunun mantığı, bilimkurgunun fikri ve kara filmin karanlık duygusu aynı yapıda birleşiyor.",
-      "destek": "Maclean’s’teki yazıya göre Cobb’un ölmüş eşi rüyalarda görevi raydan çıkarmakla tehdit eden bir femme fatale olarak beliriyor. Nolan soygun filminde pek duygu olmadığını söylüyor; anlatıyı duygunun sürüklemesinde ısrar edenin ise DiCaprio olduğunu belirtiyor. BFI Sight and Sound da Nolan’ın son filmlerinin, ilk filmlerindeki kara film parıltısını, tematik takıntıları ve teknik cüreti koruduğunu yazar.",
-      "baska": "Aynı dil bir mekanizma sevgisi olarak da okunabilir: Bordwell, filmin ilgi çekici yanlarından birinin iç içe hikâyeler arasındaki serbest paralel kurgu olduğunu yazar; Thompson ise neredeyse kesintisiz açıklamaya dikkat çeker."
-    }
-  ],
-  "rewatchExercise": "Filmi yalnızca Mal’in göründüğü sahneler üzerinden düşün. Işık, renk ya da müzik o sahnelerde değişiyor mu?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt0209144",
-      "soru": "Aynı yönetmenin bu filminde zaman ve bellek nasıl bir yapı kuruyor?"
-    },
-    {
-      "filmId": "tt5013056",
-      "soru": "Bu filmde zamanın farklı hızlarda aktığı olaylar nasıl birbirine bağlanıyor?"
-    }
-  ],
-  "sources": [
-    {
-      "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
-      "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "BFI Sight and Sound, Joseph Bevan, “Christopher Nolan: escape artist” (2012)",
-      "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-escape-artist",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
-      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot",
-  "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi."
+  {
+   "ad": "BFI Sight and Sound, Joseph Bevan, “Christopher Nolan: escape artist” (2012)",
+   "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-escape-artist",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+   "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Thomas Elsaesser, \"The Mind-Game Film\", Warren Buckland (ed.), Puzzle Films: Complex Storytelling in Contemporary Cinema, Wiley-Blackwell (2009), s. 13-41",
+   "url": "https://www.dare.uva.nl/id/0de491cb-ba29-4041-a274-52dff81377c5",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Warren Buckland, açılış yazısı, Elsaesser, Buckland, Polan, Jeong, The Mind-Game Film: Distributed Agency, Time Travel, and Productive Pathology, Routledge (2021)",
+   "url": "https://radar.brookes.ac.uk/radar/file/04ca24b5-222a-40e2-bbd3-25792899c751/1/Mind%20game%20film%20-%209780415968126%20-%202021%20-%20Buckland.pdf",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Thomas Elsaesser, \"Über Mind-Game-Filme als Kipppunkte\", nach dem film 18 (2020) (Memento örneği için)",
+   "url": "https://nachdemfilm.de/node/1083",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "David Bordwell (Kristin Thompson ile), Christopher Nolan: A Labyrinth of Linkages, 2. baskı (e-kitap, 2019)",
+   "url": "https://www.davidbordwell.net/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi. Thomas Elsaesser'in \"zihin oyunu filmi\" (mind-game film) kavramı bu filmleri bir tür değil bir eğilim olarak tanımlar: dengesi bozuk ya da yanılgı içindeki kahramanlar, ters köşeler ve çözümsüz kalan ikilemler. Elsaesser'in örnekleri arasında Memento da vardır. Bordwell ise Nolan'ı ana akım içinde yenilik yapan bir yönetmen olarak görür: Kubrick gibi hem sanat filmi hem olay filmi olan tür filmleri çektiğini yazar ve orta düzey bir modernizmin yerleşik kalıpları yeniden canlandırabileceğini savunur."
 }

@@ -1,67 +1,79 @@
 {
-  "readingId": "inception-donen-koridor",
-  "filmId": "tt1375666",
-  "eksen": "goruntu",
-  "conceptIds": [
-    "kamera-ici-efekt"
-  ],
-  "konu": "teknoloji",
-  "beforeQuestion": {
-    "baslik": "Bu gerçekten çekildi mi?",
-    "metin": "Bir sahnede fizik kuralları bozulduğunda, bunun bilgisayarla mı yoksa kameranın önünde kurulmuş bir düzenekle mi yapıldığını nasıl tahmin edersin? Işığa, saçların ve kumaşın hareketine, oyuncunun bedenine bak."
+ "readingId": "inception-donen-koridor",
+ "filmId": "tt1375666",
+ "eksen": "goruntu",
+ "conceptIds": [
+  "kamera-ici-efekt"
+ ],
+ "konu": "teknoloji",
+ "beforeQuestion": {
+  "baslik": "Bu gerçekten çekildi mi?",
+  "metin": "Bir sahnede fizik kuralları bozulduğunda, bunun bilgisayarla mı yoksa kameranın önünde kurulmuş bir düzenekle mi yapıldığını nasıl tahmin edersin? Işığa, saçların ve kumaşın hareketine, oyuncunun bedenine bak."
+ },
+ "sceneObservation": {
+  "etiket": "görüntü",
+  "baslik": "Dönen koridor",
+  "metin": "Otel katmanında yerçekimi yön değiştiriyor. Arthur koridorda dövüşürken duvar zemine, tavan duvara dönüşüyor; kamera da koridorla birlikte dönüyor gibi."
+ },
+ "viewerQuestion": "Dövüşte yerçekiminin değiştiğini en çok neyden anladın: kameradan mı, oyuncuların bedeninden mi?",
+ "interpretations": [
+  {
+   "yorum": "Gerçek bir dönen set, bedenlerin yerçekimine gerçekten tepki vermesini sağladığı için sahneye inandırıcılık katıyor olabilir.",
+   "destek": "American Cinematographer’a göre yerçekiminin yön değiştirdiği dövüş için 360 derece dönebilen bir koridor seti kuruldu; Nolan, kamerada efekt yaratmak için kullandıkları birkaç önemli düzeneğin doğrudan 2001: Bir Uzay Destanı’ndan esinlendiğini söyledi. Görüntü yönetmeni Wally Pfister de TheWrap’e verdiği söyleşide dönen koridoru 2001’deki dönen santrifüje bağladı.",
+   "baska": "Aynı tercih bir gösteri ve saygı duruşu olarak da okunabilir: seyirci sahnenin nasıl çekildiğini merak ettikçe filmle ilgili konuşma büyüyor."
+  }
+ ],
+ "rewatchExercise": "Sahneyi sesi kapalı izle. Kameranın döndüğü anlarla bedenlerin savrulduğu anları ayırmaya çalış. Hangisi sende daha çok baş dönmesi yaratıyor?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt0062622",
+   "soru": "Dönen set fikrinin esinlendiği filmde, yerçekimi yokluğu kamerayla nasıl hissettiriliyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
+   "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "sceneObservation": {
-    "etiket": "görüntü",
-    "baslik": "Dönen koridor",
-    "metin": "Otel katmanında yerçekimi yön değiştiriyor. Arthur koridorda dövüşürken duvar zemine, tavan duvara dönüşüyor; kamera da koridorla birlikte dönüyor gibi."
+  {
+   "ad": "TheWrap, Wally Pfister söyleşisi",
+   "url": "https://www.thewrap.com/movies/article/inception-cinematographer-3-d-may-be-flash-pan-22480",
+   "spoiler": false,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Dövüşte yerçekiminin değiştiğini en çok neyden anladın: kameradan mı, oyuncuların bedeninden mi?",
-  "interpretations": [
-    {
-      "yorum": "Gerçek bir dönen set, bedenlerin yerçekimine gerçekten tepki vermesini sağladığı için sahneye inandırıcılık katıyor olabilir.",
-      "destek": "American Cinematographer’a göre yerçekiminin yön değiştirdiği dövüş için 360 derece dönebilen bir koridor seti kuruldu; Nolan, kamerada efekt yaratmak için kullandıkları birkaç önemli düzeneğin doğrudan 2001: Bir Uzay Destanı’ndan esinlendiğini söyledi. Görüntü yönetmeni Wally Pfister de TheWrap’e verdiği söyleşide dönen koridoru 2001’deki dönen santrifüje bağladı.",
-      "baska": "Aynı tercih bir gösteri ve saygı duruşu olarak da okunabilir: seyirci sahnenin nasıl çekildiğini merak ettikçe filmle ilgili konuşma büyüyor."
-    }
-  ],
-  "rewatchExercise": "Sahneyi sesi kapalı izle. Kameranın döndüğü anlarla bedenlerin savrulduğu anları ayırmaya çalış. Hangisi sende daha çok baş dönmesi yaratıyor?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt0062622",
-      "soru": "Dönen set fikrinin esinlendiği filmde, yerçekimi yokluğu kamerayla nasıl hissettiriliyor?"
-    }
-  ],
-  "sources": [
-    {
-      "ad": "American Cinematographer, “Dream Thieves” (Temmuz 2010)",
-      "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "TheWrap, Wally Pfister söyleşisi",
-      "url": "https://www.thewrap.com/movies/article/inception-cinematographer-3-d-may-be-flash-pan-22480",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Yale Film Analysis",
-      "url": "https://filmanalysis.yale.edu/",
-      "spoiler": false,
-      "rol": "teyit"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot",
-  "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler.",
-  "kameraArkasi": [
-    "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
-    "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
-    "İkincisi dikey olarak kuruldu: kamera aşağıdan yukarı bakarken oyuncular tellerle indirilip kaldırıldı.",
-    "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu."
-  ]
+  {
+   "ad": "Yale Film Analysis",
+   "url": "https://filmanalysis.yale.edu/",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "David Bordwell (Kristin Thompson ile), Christopher Nolan: A Labyrinth of Linkages, 2. baskı (e-kitap, 2019)",
+   "url": "https://www.davidbordwell.net/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Kitabın tanıtım sayfası, davidbordwell.net",
+   "url": "https://www.davidbordwell.net/books/nolan.php",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "yonetmen": "Nolan ve görüntü yönetmeni Wally Pfister, rüyaların gerçekmiş gibi hissettirmesini istedi; zorlu sahneleri mümkün olduğunca kamerada, gerçek setlerle çekmeyi tercih ettiler. David Bordwell'e göre Nolan'ın asıl başarısı çekim düzeyindeki görsel üslubu değildir; bu alandaki zaaflarını, anlatıyı kuruşundaki yenilikçilik telafi eder.",
+ "kameraArkasi": [
+  "Koridor iki kez, birbirinin aynısı olarak inşa edildi.",
+  "Birincisi bir şiş gibi 360 derece dönüyordu; kameralar bir Technocrane’e ya da jiroskoplu bir ray düzeneğine bağlıydı.",
+  "İkincisi dikey olarak kuruldu: kamera aşağıdan yukarı bakarken oyuncular tellerle indirilip kaldırıldı.",
+  "Otel barı da hidrolik bir düzenekle 30 derece eğilebilecek şekilde kuruldu."
+ ]
 }

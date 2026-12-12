@@ -1,67 +1,79 @@
 {
-  "readingId": "inception-surekli-aciklama",
-  "filmId": "tt1375666",
-  "eksen": "anlati",
-  "conceptIds": [
-    "aciklama-exposition"
-  ],
-  "konu": "kuram",
-  "beforeQuestion": {
-    "baslik": "Kim senin yerine soru soruyor?",
-    "metin": "Bir ekip kurulup plan anlatılırken, kuralları öğrenmeye çalışan bir karakter olup olmadığına bak. Onun sorduğu sorular senin aklındaki sorulara benziyor mu?"
+ "readingId": "inception-surekli-aciklama",
+ "filmId": "tt1375666",
+ "eksen": "anlati",
+ "conceptIds": [
+  "aciklama-exposition"
+ ],
+ "konu": "kuram",
+ "beforeQuestion": {
+  "baslik": "Kim senin yerine soru soruyor?",
+  "metin": "Bir ekip kurulup plan anlatılırken, kuralları öğrenmeye çalışan bir karakter olup olmadığına bak. Onun sorduğu sorular senin aklındaki sorulara benziyor mu?"
+ },
+ "sceneObservation": {
+  "etiket": "anlatı",
+  "baslik": "Hiç bitmeyen plan anlatımı",
+  "metin": "Film bir soygun filmi gibi kuruluyor: ekip toplanıyor, plan anlatılıyor. Ama açıklamalar başta bitmiyor; ekip her yeni katmana indikçe kurallar yeniden anlatılıyor."
+ },
+ "viewerQuestion": "Açıklamalar seni filmin içine mi çekti, yoksa karakterleri tanımana engel mi oldu?",
+ "interpretations": [
+  {
+   "yorum": "Açıklama burada filmin ana biçimsel aracı: plan anlatımı neredeyse kesintisiz sürüyor ve karakterler daha çok becerileri ve rolleriyle tanımlanıyor.",
+   "destek": "Kristin Thompson’a göre Nolan, yeni kuralların açıklanmasını karakterler arasındaki ana iletişim biçimine yükseltiyor; kişisel ilişkiler, umutlar ve şüpheler büyük ölçüde geri planda kalıyor ve karakterleri çoğunlukla sağladıkları bilgiyle tanıyoruz. Thompson, Ariadne’yi bu açıdan ayrı tutar: Cobb’un geçmişine dair hikâyede açıklamayı taşıyan figür odur.",
+   "baska": "Eleştirmen Jim Emerson filme başka bir yerden itiraz eder: ona göre filmdeki rüyalar rüya gibi işlemez; mekânlar ve karakterler kimliklerini korur, neden-sonuç ilişkisi sürer ve zaman doğrusal, hesapla çevrilebilir bir şey olarak ele alınır."
+  }
+ ],
+ "rewatchExercise": "İkinci izleyişte kuralların anlatıldığı sahneleri say. Hangisi gerçekten gerekliydi, hangisini atlasan da anlardın?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt0209144",
+   "soru": "Bu film bilgiyi sana hangi sırayla veriyor ve bu sıra seni nasıl yönlendiriyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "Kristin Thompson, Observations on Film Art (2010)",
+   "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "sceneObservation": {
-    "etiket": "anlatı",
-    "baslik": "Hiç bitmeyen plan anlatımı",
-    "metin": "Film bir soygun filmi gibi kuruluyor: ekip toplanıyor, plan anlatılıyor. Ama açıklamalar başta bitmiyor; ekip her yeni katmana indikçe kurallar yeniden anlatılıyor."
+  {
+   "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
+   "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Açıklamalar seni filmin içine mi çekti, yoksa karakterleri tanımana engel mi oldu?",
-  "interpretations": [
-    {
-      "yorum": "Açıklama burada filmin ana biçimsel aracı: plan anlatımı neredeyse kesintisiz sürüyor ve karakterler daha çok becerileri ve rolleriyle tanımlanıyor.",
-      "destek": "Kristin Thompson’a göre Nolan, yeni kuralların açıklanmasını karakterler arasındaki ana iletişim biçimine yükseltiyor; kişisel ilişkiler, umutlar ve şüpheler büyük ölçüde geri planda kalıyor ve karakterleri çoğunlukla sağladıkları bilgiyle tanıyoruz. Thompson, Ariadne’yi bu açıdan ayrı tutar: Cobb’un geçmişine dair hikâyede açıklamayı taşıyan figür odur.",
-      "baska": "Eleştirmen Jim Emerson filme başka bir yerden itiraz eder: ona göre filmdeki rüyalar rüya gibi işlemez; mekânlar ve karakterler kimliklerini korur, neden-sonuç ilişkisi sürer ve zaman doğrusal, hesapla çevrilebilir bir şey olarak ele alınır."
-    }
-  ],
-  "rewatchExercise": "İkinci izleyişte kuralların anlatıldığı sahneleri say. Hangisi gerçekten gerekliydi, hangisini atlasan da anlardın?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt0209144",
-      "soru": "Bu film bilgiyi sana hangi sırayla veriyor ve bu sıra seni nasıl yönlendiriyor?"
-    }
-  ],
-  "sources": [
-    {
-      "ad": "Kristin Thompson, Observations on Film Art (2010)",
-      "url": "https://www.davidbordwell.net/blog/2010/08/06/inception-or-dream-a-little-dream-within-a-dream-with-me/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Bordwell & Thompson, “Revisiting INCEPTION” (2010)",
-      "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Jim Emerson, RogerEbert.com Scanners",
-      "url": "https://www.rogerebert.com/scanners/inception-has-christopher-nolan-forgotten-how-to-dream",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
-      "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot",
-  "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir."
+  {
+   "ad": "Jim Emerson, RogerEbert.com Scanners",
+   "url": "https://www.rogerebert.com/scanners/inception-has-christopher-nolan-forgotten-how-to-dream",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Maclean’s, Christopher Nolan söyleşisi (2010)",
+   "url": "https://macleans.ca/culture/a-blockbuster-with-brains/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "David Bordwell (Kristin Thompson ile), Christopher Nolan: A Labyrinth of Linkages, 2. baskı (e-kitap, 2019)",
+   "url": "https://www.davidbordwell.net/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Warren Buckland, \"Revisiting Videogame Logic: Impossible Storyworlds in the Contemporary Hollywood Blockbuster\", Panoptikum 26 (2021), s. 155-167, DOI 10.26881/pan.2021.26.07",
+   "url": "https://czasopisma.bg.ug.edu.pl/index.php/panoptikum/article/view/6517",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir. Bordwell ve Thompson'ın Nolan kitabı filmi özünde bir soygun filmi olarak okur, ancak tipik soygun filmlerinin aksine açıklamaların bütün film boyunca sürdüğünü vurgular. Bordwell, bu sürekli açıklamanın filmi karmaşık olmaktan çok karışık kılabileceği yönündeki çekincesini de dile getirir. Warren Buckland ise Cobb'un Ariadne'ye verdiği dersleri, oyuncuya kuralları öğreten video oyunu eğitim bölümlerine benzetir."
 }
