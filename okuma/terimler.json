@@ -265,7 +265,8 @@
     "Diegetik ses",
     "Diegetik olmayan ses",
     "Ses köprüsü",
-    "Sessizlik"
+    "Sessizlik",
+    "Post-senkron ses (dublaj)"
    ],
    "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
   },
@@ -297,7 +298,8 @@
     "Bakış açısı",
     "Açıklama (exposition)",
     "Güvenilmez anlatıcı",
-    "Çerçeve hikâye"
+    "Çerçeve hikâye",
+    "Uyarlama"
    ],
    "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
   },
@@ -313,7 +315,8 @@
     "Düz anlam ve yan anlam",
     "Motif",
     "Metafor",
-    "Kod"
+    "Kod",
+    "Tiplendirme"
    ],
    "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
   },
