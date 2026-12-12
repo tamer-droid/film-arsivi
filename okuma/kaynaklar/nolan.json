@@ -1,0 +1,730 @@
+{
+ "yonetmen": "Christopher Nolan",
+ "not": "Doğrulanmış akademik kaynak havuzu; içerik değil, okuma yazarken başvuru. seen:false = yalnızca künye/içindekiler görüldü, argüman doğrulanmadı.",
+ "filmler": {
+  "Following (1998)": [
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 18-21",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "The protagonist's story is split into three phases intercut in a fixed pattern, framed by a police interrogation; Bordwell treats this as an early example of Nolan's audience-learned 'rule sets'.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "kurgu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 20",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Brief black-frame bursts mark the shifts between time zones.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 21",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Climax crosscuts a police trap in the present with the burglar's plan completed in the past (reveals ending).",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 1 'The Snare of Truth: Following and the Perfect Patsy'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; book-level thesis is that in Nolan fiction/lies precede truth. Chapter text not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "yapim",
+    "source": "Mottram, James. 'Non-linear Nolan.' Sight and Sound (BFI), 28 Aug 2020",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
+    "type": "journalistic",
+    "claim": "Time was a practical constraint: a short noir shot over weekends with limited film stock.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "Memento (2000)": [
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 23-24",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Reverse-chronology colour segments are intercut with a chronological black-and-white strand; the reverse order mimics Leonard's amnesia within noir conventions.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "goruntu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 13",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Present-time scenes are shot plainly, while colour flashbacks are handheld and impressionistic - one of the few cases where Bordwell finds style varied expressively.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 24",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Discusses the betrayal by Natalie and the shooting of Teddy (plot reveals).",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Kania, Andrew (ed.). Memento. Routledge, 2009 (Philosophers on Film). doi 10.4324/9780203876596",
+    "url": "https://digitalcommons.trinity.edu/mono/37",
+    "type": "academic book",
+    "claim": "Collection of philosophical essays on the film: personal identity, memory, free will, knowledge, agency/responsibility, plus aesthetics of its narrative structure and neo-noir genre.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 2 'Memento and the Desire Not to Know'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; title signals a reading of Leonard as not wanting to know the truth. Chapter text not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "yonetmen-dili",
+    "source": "Buckland, Warren, intro to Elsaesser et al., The Mind-Game Film (Routledge, 2021)",
+    "url": "https://radar.brookes.ac.uk/radar/file/04ca24b5-222a-40e2-bbd3-25792899c751/1/Mind%20game%20film%20-%209780415968126%20-%202021%20-%20Buckland.pdf",
+    "type": "academic book",
+    "claim": "Memento listed among films that challenged the notion of post-classical Hollywood and prompted the 'puzzle film' concept.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "mizansen",
+    "source": "Toth, Margaret A. 'Memento's Postmodern Noir Fantasy: Place, Domesticity and Gender Identity' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Treats place/domestic space and gender in Memento as postmodern noir.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "Insomnia (2002)": [
+   {
+    "axis": "kurgu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 7-10",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Very fast cutting (average shot under ~2 seconds, about 3,400 shots); Bordwell finds the choppy coverage and loose framing perfunctory.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "goruntu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 11-13",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Compared with the 1997 Norwegian original, which uses longer takes and more precise staging.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 8, 12",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Flash inserts of the crime and sound bridges draw the viewer into Dormer's subjectivity.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 7",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Mentions that Dormer accidentally shoots his partner and lies about it (early plot point).",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Joy, Stuart. 'Revisiting the Scene of the Crime: Insomnia and the Return of the Repressed' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Psychoanalytic reading (return of the repressed).",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 3 'The Dirty Cop: Insomnia and the Art of Detection'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; text not read.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "Batman Begins (2005)": [
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 19, 21-22",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "A straightforward origin story whose climax crosscuts Batman vs Ra's al Ghul, the Arkham thugs and the police response.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 4 'The Banal Superhero: The Politicized Realism of Batman Begins'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; title points to a reading of the film's 'politicized realism'. Text not read.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "The Prestige (2006)": [
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 25-29",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Four time phases are 'braided' rather than presented in blocks; Robert's diary and Alfred's notebook create nested (embedded) narration - a bold experiment in story-within-story.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "goruntu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 14-16",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Parallel shots and camera movements (e.g., tracking across audience rows) set up the rivals' mirrored relationship.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 14 and p. 59",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Voice-overs and sound bridges link distant periods; Bordwell also refers to David Julyan's Shepard-tone-like score.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 25, 28-29",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Discusses the twin and clone reveals and the final diary twist.",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Olson, Jonathan R. 'Nolan's Immersive Allegories of Filmmaking in Inception and The Prestige' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015, pp. 44-61",
+    "url": "https://zaguan.unizar.es/record/94739/files/TAZ-TFG-2020-1774.pdf",
+    "type": "academic book",
+    "claim": "Reads The Prestige (with Inception) as an allegory of filmmaking/illusion-making. Known second-hand only.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 5 'The Violence of Creation in The Prestige'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; text not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Tembo, Kwasu David. 'On the Work of the Double in Christopher Nolan's The Prestige' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Theme of the double.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "The Dark Knight (2008)": [
+   {
+    "axis": "kurgu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 22",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Climax crosscuts seven lines of action over about sixteen minutes, with different lines running on different apparent clocks.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 5-6",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Shows 'strategic ambiguity': touches on terrorism, torture and surveillance without committing to a clear position.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012, Ch. 6 'The Hero's Form of Appearance: The Necessary Darkness of The Dark Knight'",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Chapter exists; text not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "yapim",
+    "source": "Whitney, Allison. 'Cinephilia Writ Large: IMAX in Christopher Nolan's The Dark Knight and The Dark Knight Rises' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. On Nolan's use of IMAX cameras in the Batman films.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Taylor, Tosha. 'Saints, Sinners and Terrorists: The Women of Christopher Nolan's Gotham' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Gender representation in the Batman films.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "The Dark Knight Rises (2012)": [
+   {
+    "axis": "kurgu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 22",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Climax crosscuts six lines of action over twenty-six minutes.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 5-6",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Raises finance, class and 99%/1% themes but leaves them unresolved.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "yapim",
+    "source": "Whitney 2015 (see The Dark Knight)",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "axis": "yonetmen-dili",
+    "source": "McGowan, Todd. 'Stumbling over the Superhero: Christopher Nolan's Victories and Compromises' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Assesses Nolan's superhero films.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "Interstellar (2014)": [
+   {
+    "axis": "kurgu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), Ch. 5 'Pathos and the Puzzle Box', pp. 42, 47-48",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "The tesseract sequence is a virtuoso crosscutting piece among Cooper and young/adult Murph.",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 41-43",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Time dilation (an hour = years on Miller's planet) supplies deadlines and pathos; many viewers miss the science, and Bordwell points to Kip Thorne's book as a guide.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 49",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Zimmer's score is called the most lyrical in Nolan's work, built on organ ostinatos and string figures.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "gostergebilim",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 46-49",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Argues the film's rule set makes love a force on a par with gravity; 'form finds room for feelings'. Also discusses reveals about the narrator and the epilogue.",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "axis": "anlati",
+    "source": "Furby, Jacqueline. 'About Time Too: From Interstellar to Following, Christopher Nolan's Continuing Preoccupation with Time-Travel' in Furby & Joy (eds.), The Cinema of Christopher Nolan: Imagining the Impossible, Columbia UP/Wallflower, 2015",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author seen in catalogue contents); argument inferred only from the title, text not read. Time travel as a career-long preoccupation.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "Dunkirk (2017)": [
+   {
+    "axis": "anlati",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), Ch. 6 'The Art Film as Event Movie', pp. 50-55",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Minimal exposition (titles, leaflet map; characters barely named); three time scales - Mole one week, Sea one day, Air one hour - braided rather than in blocks.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), pp. 56, 59",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Zimmer's 'endlessly propulsive' ticking score; the corkscrewing time structure compared to a Shepard tone.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "goruntu",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 50",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Notes the film was released in three aspect ratios (contrasting Kubrick's control).",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "yonetmen-dili",
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), p. 60",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "An effort to innovate within Hollywood storytelling: art-cinema devices (crosscutting, three time schemes) applied to a war genre; an 'all-climax' structure.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Mottram, James. 'Non-linear Nolan.' Sight and Sound (BFI), 28 Aug 2020",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
+    "type": "journalistic",
+    "claim": "Editor Lee Smith described the film as a giant ticking clock; the score supports converging timeframes.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "Tenet (2020)": [
+   {
+    "axis": "anlati",
+    "source": "Kemp, Philip. 'Tenet' review, Sight and Sound (BFI), 27 Aug 2020",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/tenet-christopher-nolan-time-loop-spectacle",
+    "type": "journalistic",
+    "claim": "Concerned with time inversion rather than time travel; Laura's role is a pure exposition device; plot hard to follow and emotional engagement limited.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "ses",
+    "source": "Kemp 2020 (Sight and Sound)",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/tenet-christopher-nolan-time-loop-spectacle",
+    "type": "journalistic",
+    "claim": "Ludwig Göransson's score described as Wagner-meets-electronica, heightening the action.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "yapim",
+    "source": "Kemp 2020 (Sight and Sound)",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/tenet-christopher-nolan-time-loop-spectacle",
+    "type": "journalistic",
+    "claim": "Shot on IMAX and 70mm, avoids green screen, shot and finished on film.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Mottram, James. 'Non-linear Nolan.' Sight and Sound (BFI), 28 Aug 2020",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/christopher-nolan-time-games",
+    "type": "journalistic",
+    "claim": "Time as commodity; inversion and palindromic structure let time be read forwards and backwards.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "Oppenheimer (2023)": [
+   {
+    "axis": "gostergebilim",
+    "source": "Slaughter, Aimee. 'Nuclear Imaginaries and Power in Oppenheimer.' Technology and Culture 65(1), Jan 2024, 319-332. doi 10.1353/tech.2024.a920526",
+    "url": "https://muse.jhu.edu/article/920526",
+    "type": "journal",
+    "claim": "The film both questions and reinforces the Oppenheimer myth, frames science as a lone male genius's achievement, treats nukes mainly as political instruments, and blends personal anxiety with spectacle while missing the weapons' human scale. (Abstract.)",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "axis": "anlati",
+    "source": "Parikh, E. & A. Vats. 'Oppenheimer and the Introduction of First-Person Narratives in Screenwriting.' Journal of African Film & Diaspora Studies 8(1), 2025. doi 10.31920/2516-2713/2025/8n1a2",
+    "url": "https://www.ebsco.com/articles/literature-and-writing/cd408af6-3cc3-59a8-8d9e-e3b2735695e9/oppenheimer-and-the-introduction-of-first-person-narratives-in-screenwriting",
+    "type": "journal",
+    "claim": "Reads the film as an Elsaesserian 'mind-game film' with a fractured nonlinear structure and first-person screenplay; split into 'fission' (inner conflict) and 'fusion' (how others see him). Abstract only; journal is minor/less established.",
+    "seen": true,
+    "spoiler": false
+   }
+  ]
+ },
+ "profil": [
+  {
+   "source": "Bordwell, 'Nolan book 2.0: Cerebral blockbusters meet blunt-force cinephilia', Observations on Film Art, 28 Jan 2019",
+   "url": "https://www.davidbordwell.net/blog/2019/01/28/nolan-book-2-0-cerebral-blockbusters-meet-blunt-force-cinephilia/print/",
+   "type": "scholar blog",
+   "claim": "Nolan pursues a consistent 'formal project' of experiments with cinematic time via subjective viewpoint and crosscutting, governed by rule sets taught to viewers; he blends studio genre conventions with indie complexity in 'cerebral blockbusters'.",
+   "seen": true,
+   "spoiler": false
+  },
+  {
+   "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), Ch. 1 and Ch. 2",
+   "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+   "type": "scholar blog",
+   "claim": "Shot-level style is conventional/functional rather than innovative; Nolan's distinctiveness lies in narrative architecture - crosscutting (expansive) reconciled with subjectivity (intensive), and embedded stories.",
+   "seen": true,
+   "spoiler": false
+  },
+  {
+   "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages, 2nd ed. (e-book, c. 2019), Conclusion 'Midcult auteur?'",
+   "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+   "type": "scholar blog",
+   "claim": "Weighs the 'Midcult' charge (modernism made too easy) and defends Nolan as a 'light modernist' revitalising mainstream forms.",
+   "seen": true,
+   "spoiler": false
+  },
+  {
+   "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012 (publisher description; TOC 'The Ethics of the Lie')",
+   "url": "https://utpress.utexas.edu/9780292756786",
+   "type": "academic book",
+   "claim": "Across Following to Inception, fiction and lies precede truth; Nolan builds a Hegelian philosophical cinema on the deceptive nature of film.",
+   "seen": true,
+   "spoiler": false
+  },
+  {
+   "source": "Kania, 'Inception's Singular Lack of Unity among Christopher Nolan's Puzzle Films', in Furby & Joy 2015, pp. 175-188",
+   "url": "https://digitalcommons.trinity.edu/phil_faculty/176",
+   "type": "academic book",
+   "claim": "Nolan's 'more personal' films (Following, Memento, The Prestige, Inception) share formal features, notably puzzles posed both by plot order and by story.",
+   "seen": true,
+   "spoiler": false
+  },
+  {
+   "source": "Elsaesser, 'The Mind-Game Film', in Buckland (ed.), Puzzle Films, Wiley-Blackwell 2009 (definition via Buckland 2021 intro)",
+   "url": "https://radar.brookes.ac.uk/radar/file/04ca24b5-222a-40e2-bbd3-25792899c751/1/Mind%20game%20film%20-%209780415968126%20-%202021%20-%20Buckland.pdf",
+   "type": "academic book",
+   "claim": "Framework often applied to Nolan: mind-game films are a mode (not a genre) built on unstable/deluded protagonists, twists and unresolvable dilemmas; Memento is cited among founding examples.",
+   "seen": true,
+   "spoiler": false
+  }
+ ],
+ "inception_eksenler": {
+  "mizansen": [
+   {
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages. 2nd ed. e-book PDF, davidbordwell.net (1st ed. 2013; 2nd ed. c. Feb 2019, per PDF filename). Ch. 4 'Dream a Little Dream within a Dream with Me', pp. 31-35",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Ariadne is the 'dream architect' who supplies the dream worlds' architecture; Bordwell says she lives up to her mythic namesake by guiding the viewer through the maze, and calls the Cobb-Mal plot a mystery at the centre of a labyrinth.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Buckland, Warren. 'Revisiting Videogame Logic: Impossible Storyworlds in the Contemporary Hollywood Blockbuster.' Panoptikum 26 (33), 2021, pp. 155-167. (Develops his chapter 'Inception's Video Game Logic' in Furby & Joy 2015.)",
+    "url": "https://radar.brookes.ac.uk/radar/file/0315e31f-c9d2-434f-a99d-ca098b4cf920/1/Revisiting%20videogame%20logic%20-%202021%20-%20Buckland.pdf",
+    "type": "journal",
+    "claim": "Reads Ariadne's dream levels as videogame-like environments: labyrinths mixing open and closed spaces; each move between nested levels is a 'space warp'; Limbo works like a game's sandbox mode.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Moser, T. 'Whose Labyrinth? Gender, Architecture and Filmmaking in Christopher Nolan's Inception.' Chapter in an edited open-access volume (TU Wien Academic Press), 2026, pp. 148-159. DOI 10.34727/2026/isbn.978-3-85448-083-9_10",
+    "url": "https://repositum.tuwien.at/bitstream/20.500.12708/227173/1/Moser-2026-Whose%20Labyrinth%20Gender%2C%20Architecture%20and%20Filmmaking%20in%20Christo...-vor.pdf",
+    "type": "academic book",
+    "claim": "Feminist reading of Ariadne the architect: notes that in myth Daedalus, not Ariadne, builds the labyrinth; argues the film gives her agency but then subordinates her, making Nolan and his (male) VFX team the 'real' architects; follows Olson in seeing her as the production designer in a filmmaking allegory.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "goruntu": [
+   {
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages. 2nd ed. e-book PDF, davidbordwell.net (1st ed. 2013; 2nd ed. c. Feb 2019, per PDF filename). Ch. 1 'Style without style?', pp. 7-13; Conclusion p. 61",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Argues Nolan's visual style is functional rather than distinctive - a loose visual texture enlivened by brusque editing; cites Jameson's complaint that Inception's opening could be cut to far fewer shots; in the conclusion calls some Inception cuts disjointed and its action scenes weaker than its 'mind games'.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Whitney, Allison. 'Cinephilia Writ Large: IMAX in Christopher Nolan's The Dark Knight and The Dark Knight Rises.' In Furby, Jacqueline & Stuart Joy (eds.). The Cinema of Christopher Nolan: Imagining the Impossible. Wallflower / Columbia University Press, 2015. pp. 31-43 (approx.)",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (title/author confirmed in contents note) and addresses Nolan's IMAX large-format filming as a form of cinephilia; argument itself NOT read - concerns Dark Knight films, not Inception.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "source": "Heuring, David. 'Dream Thieves: Wally Pfister, ASC and Christopher Nolan on Inception.' American Cinematographer, July 2010 (online repost theasc.com 2025).",
+    "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+    "type": "journalistic",
+    "claim": "TRADE PRESS / primary interview source, not academic. Inception shot mainly on 35mm anamorphic with 65mm for big set pieces and VistaVision for aerials; Nolan wanted as much in-camera as possible; the rotating hallway was physically built (a 360-degree rotating version plus a vertical version with actors on wires); Pfister timed the film photochemically.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "ses": [
+   {
+    "source": "Waeber, Jacqueline. 'What's in a Song: The Case of Christopher Nolan's Inception.' SoundEffects (journal) 3, 2013, pp. 45-63.",
+    "url": "https://scholars.duke.edu/publication/1008010",
+    "type": "journal",
+    "claim": "Argues the film treats a brief fragment of Piaf's 1960 'Non, je ne regrette rien' as a physical/sonic object rather than background music; fragmenting the song strips its familiar associations and foregrounds its raw sound; the vintage recording contrasts with the slick visuals yet fits Nolan's aim of grounding effects in realism. (Seen = abstract only.)",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Horton, Justin. 'The Building and Blurring of Worlds: Sound, Space, and Complex Narrative Cinema.' In Marta Boni (ed.), World Building: Transmedia, Fans, Industries. Amsterdam University Press, 2017, pp. 187-203. DOI 10.1017/9789048525317.011",
+    "url": "https://www.cambridge.org/core/books/world-building-transmedia-fans-industries/building-and-blurring-of-worlds-sound-space-and-complex-narrative-cinema/F96E041744E5C7F0D9C87F0EBC8ED6C8",
+    "type": "academic book",
+    "claim": "Central case study is Inception, which Horton says contains up to five distinct worlds all mediated by sound; its sound design both builds those worlds and blurs the boundaries between them (sound as spatial/narrative information). Abstract only; no explicit Piaf/Zimmer detail visible.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Engel, Felix & Janina Wildfeuer. 'Hearing Music in Dreams: Towards the Semiotic Role of Music in Nolan's Inception.' In Furby, Jacqueline & Stuart Joy (eds.). The Cinema of Christopher Nolan: Imagining the Impossible. Wallflower / Columbia University Press, 2015. (p. 233 per De Gruyter TOC)",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Chapter exists (confirmed in two catalogue TOCs) and offers a semiotic account of music in Inception; its specific argument was NOT accessible.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "anlati": [
+   {
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages. 2nd ed. e-book PDF, davidbordwell.net (1st ed. 2013; 2nd ed. c. Feb 2019, per PDF filename). Ch. 4, pp. 30-38; Conclusion p. 63",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Inception is 'at bottom a heist movie' in a classical four-part structure, but unlike typical heists its explanations run throughout the film; characters are defined largely by explaining roles; climax crosscuts four nested dream levels, each with its own clock stretched further down (compared to Griffith's Intolerance). In the conclusion he worries the continuous exposition 'apologizes too much' and the film may be complicated rather than complex.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Bordwell, David. 'Revisiting INCEPTION.' Observations on Film Art (blog), 12 Aug 2010.",
+    "url": "https://www.davidbordwell.net/blog/2010/08/12/revisiting-inception/",
+    "type": "scholar blog",
+    "claim": "Reports Kristin Thompson's point that Nolan makes the heist exposition nearly continuous so viewers learn the plan alongside the characters, at the cost of character intimacy; dream nesting creates simultaneity rather than flashback order (four embedded timelines within a fifth).",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Buckland 2021, Panoptikum (see mizansen)",
+    "url": "https://radar.brookes.ac.uk/radar/file/0315e31f-c9d2-434f-a99d-ca098b4cf920/1/Revisiting%20videogame%20logic%20-%202021%20-%20Buckland.pdf",
+    "type": "journal",
+    "claim": "Reads the opening heist and Cobb's lessons to Ariadne as game 'tutorials' teaching viewers the rules; failure is punished (waking or limbo); tasks escalate in difficulty and pace like game levels.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "gostergebilim": [
+   {
+    "source": "McGowan, Todd. The Fictional Christopher Nolan. University of Texas Press, 2012. Ch. 7 'A Plea for the Abandonment of Reality in Inception', pp. 147-170.",
+    "url": "https://muse.jhu.edu/book/15076",
+    "type": "academic book",
+    "claim": "Hegelian/psychoanalytic thesis: in Nolan, fiction and lies precede truth, and truth must emerge through the lie; Nolan uses cinema's deceptive nature as the basis of philosophical filmmaking (publisher description + TOC seen). Per Johnson 2020, McGowan reads Inception as urging viewers to abandon concern with knowing reality. Chapter text itself not read.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Johnson, David Kyle. 'Inception as Philosophy: Choose Your Dreams or Seek Reality.' In The Palgrave Handbook of Popular Culture as Philosophy. Palgrave Macmillan, 2020. DOI 10.1007/978-3-319-97134-6_5-1",
+    "url": "https://link.springer.com/10.1007/978-3-319-97134-6_5-1",
+    "type": "academic book",
+    "claim": "The ambiguous ending leaves open that the whole film may be a dream; summarises McGowan's 'choose what you want to believe' reading and rebuts it, arguing knowledge of reality should always be pursued.",
+    "seen": true,
+    "spoiler": true
+   },
+   {
+    "source": "Olson, Jonathan R. 'Nolan's Immersive Allegories of Filmmaking in Inception and The Prestige.' In Furby, Jacqueline & Stuart Joy (eds.). The Cinema of Christopher Nolan: Imagining the Impossible. Wallflower / Columbia University Press, 2015. pp. 44-61.",
+    "url": "https://zaguan.unizar.es/record/94739/files/TAZ-TFG-2020-1774.pdf",
+    "type": "academic book",
+    "claim": "Inception as allegory of filmmaking: the heist stands for making a film; Cobb = director/Nolan alter ego, Eames = actor, Ariadne = production designer (not screenwriter). Reported second-hand via a Univ. of Zaragoza undergraduate thesis (2020) and Moser 2026; original chapter not read.",
+    "seen": false,
+    "spoiler": false
+   }
+  ],
+  "yonetmen-dili": [
+   {
+    "source": "Elsaesser, Thomas. 'The Mind-Game Film.' In Warren Buckland (ed.), Puzzle Films: Complex Storytelling in Contemporary Cinema. Wiley-Blackwell, 2009, pp. 13-41.",
+    "url": "https://www.dare.uva.nl/id/0de491cb-ba29-4041-a274-52dff81377c5",
+    "type": "academic book",
+    "claim": "Citation confirmed. Per Buckland's 2021 intro (Routledge, The Mind-Game Film: Distributed Agency, Time Travel, and Productive Pathology), Elsaesser defines the mind-game film as a mode/tendency, not a genre, centred on mentally unstable or deluded protagonists, plot twists and unresolvable dilemmas; Memento is cited as a founding example. Nolan-specific text of Elsaesser's essay not seen.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Kania, Andrew. 'Inception's Singular Lack of Unity among Christopher Nolan's Puzzle Films.' In Furby, Jacqueline & Stuart Joy (eds.). The Cinema of Christopher Nolan: Imagining the Impossible. Wallflower / Columbia University Press, 2015. pp. 175-188. DOI 10.7312/furb17396-015",
+    "url": "https://digitalcommons.trinity.edu/phil_faculty/176",
+    "type": "academic book",
+    "claim": "Splits Nolan's films into 'more personal' (Following, Memento, The Prestige, Inception - more script control) and 'less personal' (Insomnia, Batman trilogy); the personal films share puzzles posed both by plot order and by story; title signals Inception as the odd one out in unity.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Bordwell, David (with Kristin Thompson). Christopher Nolan: A Labyrinth of Linkages. 2nd ed. e-book PDF, davidbordwell.net (1st ed. 2013; 2nd ed. c. Feb 2019, per PDF filename). Ch. 6 & Conclusion 'Midcult auteur?', pp. 50-63",
+    "url": "https://mail.davidbordwell.com/books/nolan-labyrinth-of-linkages-davidbordwell-190211.pdf",
+    "type": "scholar blog",
+    "claim": "Nolan as an innovator within mainstream: films built on 'rule sets', crosscutting and stories-within-stories; like Kubrick, makes genre films that are at once art films and event movies; weighs Dwight Macdonald's 'Midcult' charge but defends 'light'/middlebrow modernism as revitalising conventional forms.",
+    "seen": true,
+    "spoiler": false
+   }
+  ],
+  "yapim": [
+   {
+    "source": "Heuring 2010, American Cinematographer (see goruntu)",
+    "url": "https://theasc.com/article/dream-thieves-wally-pfister-asc-and-christopher-nolan-on-inception/",
+    "type": "journalistic",
+    "claim": "Trade-press production account: physical rotating hallway sets, physically built elevator shaft, in-camera priority, film formats (35mm anamorphic / 65mm / VistaVision), photochemical timing.",
+    "seen": true,
+    "spoiler": false
+   },
+   {
+    "source": "Whitney, 'Cinephilia Writ Large' in Furby & Joy 2015 (see goruntu)",
+    "url": "https://library.holycross.edu/Record/eres_ocn926883378/Details",
+    "type": "academic book",
+    "claim": "Academic chapter on Nolan's IMAX practice (Dark Knight films); exists, argument not read.",
+    "seen": false,
+    "spoiler": false
+   },
+   {
+    "source": "Shone, Tom. The Nolan Variations: The Movies, Mysteries, and Marvels of Christopher Nolan. Knopf, 2020.",
+    "url": "https://www.penguinrandomhouse.com/books/597562/the-nolan-variations-by-tom-shone/",
+    "type": "journalistic",
+    "claim": "JOURNALISTIC, not academic: written with Nolan's full cooperation from conversations over three years; covers art, architecture and music influences (per Kirkus blurb). Useful for Nolan's own statements; specific Inception content not verified.",
+    "seen": true,
+    "spoiler": false
+   }
+  ]
+ }
+}

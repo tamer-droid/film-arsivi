@@ -1,61 +1,79 @@
 {
-  "readingId": "inception-piaf-zamanlama",
-  "filmId": "tt1375666",
-  "eksen": "ses",
-  "conceptIds": [
-    "diegetik-ses"
-  ],
-  "konu": "teknoloji",
-  "beforeQuestion": {
-    "baslik": "Bu müziği karakterler de duyuyor mu?",
-    "metin": "Film boyunca bazı müzikleri yalnızca sen duyarsın, bazılarını karakterler de duyar. İkisini ayırt etmeye çalış: karakterler müziğe tepki veriyor mu?"
+ "readingId": "inception-piaf-zamanlama",
+ "filmId": "tt1375666",
+ "eksen": "ses",
+ "conceptIds": [
+  "diegetik-ses"
+ ],
+ "konu": "teknoloji",
+ "beforeQuestion": {
+  "baslik": "Bu müziği karakterler de duyuyor mu?",
+  "metin": "Film boyunca bazı müzikleri yalnızca sen duyarsın, bazılarını karakterler de duyar. İkisini ayırt etmeye çalış: karakterler müziğe tepki veriyor mu?"
+ },
+ "sceneObservation": {
+  "etiket": "ses",
+  "baslik": "Bir şarkı, bir saat",
+  "metin": "Édith Piaf’ın “Non, je ne regrette rien” şarkısı filmde rüyaların zamanlamasında kullanılıyor: ekip bu şarkıyı duyduğunda uyanma zamanının yaklaştığını anlıyor."
+ },
+ "viewerQuestion": "Şarkıyı ilk duyduğunda bunun bir uyarı olduğunu anladın mı, yoksa sonradan mı fark ettin?",
+ "interpretations": [
+  {
+   "yorum": "Şarkı, katmanlar arasında taşınan ortak bir saat gibi çalışıyor; her katmanda aynı sesin duyulması seyirciye katmanların birbirine bağlı olduğunu hatırlatıyor.",
+   "destek": "NPR’a göre karakterler bu şarkıyı birbirlerini uyanma zamanının geldiği konusunda uyarmak için çalıyor. NPR’ın All Songs Considered blogu, Hans Zimmer’in film müziğinin belirleyici iki notasını şarkının yavaşlatılmış hâlinden aldığını yazar; No Film School da şarkının yavaşlatılmış bir hâlinin filmin en tanınan müzik parçasında duyulduğunu belirtir.",
+   "baska": "Bu tercih bir oyun olarak da okunabilir: Zimmer, The New York Times’a müziğin tamamının şarkının temposunun bölünmesi ve katlanmasıyla kurulduğunu söylemiş (NPR aktarıyor). Rüyada zamanın yavaşlaması fikri müziğin yapısına da taşınmış olabilir."
+  }
+ ],
+ "rewatchExercise": "Şarkının duyulduğu anları not et. Aynı anda film müziği değişiyor mu? Şarkı ile müzik arasında ortak bir şey duyabiliyor musun?",
+ "relatedFilmIds": [
+  {
+   "filmId": "tt5013056",
+   "soru": "Bu filmde zamanın aktığını sana müzik ya da ses nasıl hissettiriyor?"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "NPR, “The Music Of Inception Exposed” (2010)",
+   "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
+   "spoiler": true,
+   "rol": "birincil"
   },
-  "sceneObservation": {
-    "etiket": "ses",
-    "baslik": "Bir şarkı, bir saat",
-    "metin": "Édith Piaf’ın “Non, je ne regrette rien” şarkısı filmde rüyaların zamanlamasında kullanılıyor: ekip bu şarkıyı duyduğunda uyanma zamanının yaklaştığını anlıyor."
+  {
+   "ad": "No Film School, Hans Zimmer söyleşisi",
+   "url": "https://nofilmschool.com/2018/07/watch-hans-zimmer-scoring-gladiator-interstellar",
+   "spoiler": false,
+   "rol": "birincil"
   },
-  "viewerQuestion": "Şarkıyı ilk duyduğunda bunun bir uyarı olduğunu anladın mı, yoksa sonradan mı fark ettin?",
-  "interpretations": [
-    {
-      "yorum": "Şarkı, katmanlar arasında taşınan ortak bir saat gibi çalışıyor; her katmanda aynı sesin duyulması seyirciye katmanların birbirine bağlı olduğunu hatırlatıyor.",
-      "destek": "NPR’a göre karakterler bu şarkıyı birbirlerini uyanma zamanının geldiği konusunda uyarmak için çalıyor. NPR’ın All Songs Considered blogu, Hans Zimmer’in film müziğinin belirleyici iki notasını şarkının yavaşlatılmış hâlinden aldığını yazar; No Film School da şarkının yavaşlatılmış bir hâlinin filmin en tanınan müzik parçasında duyulduğunu belirtir.",
-      "baska": "Bu tercih bir oyun olarak da okunabilir: Zimmer, The New York Times’a müziğin tamamının şarkının temposunun bölünmesi ve katlanmasıyla kurulduğunu söylemiş (NPR aktarıyor). Rüyada zamanın yavaşlaması fikri müziğin yapısına da taşınmış olabilir."
-    }
-  ],
-  "rewatchExercise": "Şarkının duyulduğu anları not et. Aynı anda film müziği değişiyor mu? Şarkı ile müzik arasında ortak bir şey duyabiliyor musun?",
-  "relatedFilmIds": [
-    {
-      "filmId": "tt5013056",
-      "soru": "Bu filmde zamanın aktığını sana müzik ya da ses nasıl hissettiriyor?"
-    }
-  ],
-  "sources": [
-    {
-      "ad": "NPR, “The Music Of Inception Exposed” (2010)",
-      "url": "https://www.npr.org/sections/allsongs/2010/08/02/128932586/the-music-of-inception-exposed",
-      "spoiler": true,
-      "rol": "birincil"
-    },
-    {
-      "ad": "No Film School, Hans Zimmer söyleşisi",
-      "url": "https://nofilmschool.com/2018/07/watch-hans-zimmer-scoring-gladiator-interstellar",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Post Magazine, Christopher Nolan söyleşisi (2010)",
-      "url": "https://www.postmagazine.com/Publications/Post-Magazine/2010/August-1-2010/DIRECTORS-CHAIR-CHRISTOPHER-NOLAN-INCEPTION.aspx",
-      "spoiler": false,
-      "rol": "birincil"
-    },
-    {
-      "ad": "Wikipedia: Inception",
-      "url": "https://en.wikipedia.org/wiki/Inception",
-      "spoiler": true,
-      "rol": "teyit"
-    }
-  ],
-  "reviewStatus": "pilot",
-  "yonetmen": "Nolan, özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler. Zimmer de müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır."
+  {
+   "ad": "Post Magazine, Christopher Nolan söyleşisi (2010)",
+   "url": "https://www.postmagazine.com/Publications/Post-Magazine/2010/August-1-2010/DIRECTORS-CHAIR-CHRISTOPHER-NOLAN-INCEPTION.aspx",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Jacqueline Waeber, \"What's in a Song: The Case of Christopher Nolan's Inception\", SoundEffects 3(1-2) (2013), s. 44-63, DOI 10.7146/se.v3i1-2.15639",
+   "url": "https://www.soundeffects.dk/article/view/15639",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Duke Scholars kaydı (özet)",
+   "url": "https://scholars.duke.edu/publication/1008010",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Justin Horton, \"The Building and Blurring of Worlds: Sound, Space, and Complex Narrative Cinema\", Marta Boni (ed.), World Building: Transmedia, Fans, Industries, Amsterdam University Press (2017), s. 187-203, DOI 10.1017/9789048525317.011",
+   "url": "https://www.cambridge.org/core/books/world-building-transmedia-fans-industries/building-and-blurring-of-worlds-sound-space-and-complex-narrative-cinema/F96E041744E5C7F0D9C87F0EBC8ED6C8",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Wikipedia: Inception",
+   "url": "https://en.wikipedia.org/wiki/Inception",
+   "spoiler": true,
+   "rol": "teyit"
+  }
+ ],
+ "reviewStatus": "pilot",
+ "yonetmen": "Nolan, özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler. Zimmer de müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır. Müzikolog Jacqueline Waeber, filmin Édith Piaf şarkısından kısa bir parçayı fon müziği gibi değil, fiziksel bir ses nesnesi gibi kullandığını savunur. Justin Horton da filmin ses tasarımının beşe varan sayıda dünyayı hem kurduğunu hem de aralarındaki sınırları bulanıklaştırdığını yazar."
 }
