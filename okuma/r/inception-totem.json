@@ -63,5 +63,10 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Todd McGowan'ın The Fictional Christopher Nolan kitabı, Nolan filmlerinde kurgunun ve yalanın gerçekten önce geldiğini savunur; ona göre Nolan, sinemanın aldatıcı doğasını yeni bir felsefi sinemanın temeline koyar."
+ "akademik": [
+  {
+   "kim": "Todd McGowan",
+   "metin": "The Fictional Christopher Nolan kitabında, Nolan filmlerinde kurgunun ve yalanın gerçekten önce geldiğini savunur; ona göre Nolan, sinemanın aldatıcı doğasını yeni bir felsefi sinemanın temeline koyar."
+  }
+ ]
 }

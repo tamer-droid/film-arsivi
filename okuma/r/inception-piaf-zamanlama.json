@@ -75,5 +75,15 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan, özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler. Zimmer de müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır. Müzikolog Jacqueline Waeber, filmin Édith Piaf şarkısından kısa bir parçayı fon müziği gibi değil, fiziksel bir ses nesnesi gibi kullandığını savunur. Justin Horton da filmin ses tasarımının beşe varan sayıda dünyayı hem kurduğunu hem de aralarındaki sınırları bulanıklaştırdığını yazar."
+ "yonetmen": "Nolan, özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler. Zimmer de müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır.",
+ "akademik": [
+  {
+   "kim": "Jacqueline Waeber",
+   "metin": "Müzikolog; filmin Édith Piaf şarkısından kısa bir parçayı fon müziği gibi değil, fiziksel bir ses nesnesi gibi kullandığını savunur."
+  },
+  {
+   "kim": "Justin Horton",
+   "metin": "Filmin ses tasarımının beşe varan sayıda dünyayı hem kurduğunu hem de aralarındaki sınırları bulanıklaştırdığını yazar."
+  }
+ ]
 }
