@@ -133,5 +133,63 @@
    "rol": "teyit"
   }
  ],
- "reviewStatus": "pilot"
+ "reviewStatus": "pilot",
+ "farkliOkumalar": [
+  {
+   "soru": "Kitaptan okuyana neden “aferin” deniyor?",
+   "metin": "Doğan, 1975 filminin sınıf sahnelerini örnek olarak alıntılar: ceza olarak yapılan ani yazılı ve kitaptan okunan cevabın ezber sanılıp ödüllendirilmesi bunlardan ikisi. İzlerken bu ders sahnelerinin kendi içinde tamamlanan küçük skeçler gibi nasıl işlediğine bak.",
+   "kim": "Cem Doğan Doğan",
+   "kimdir": "eğitim fakültesi dergisinde makale yazarı"
+  },
+  {
+   "soru": "Eleştiri nasıl komediye dönüştü?",
+   "metin": "Bu kitap bölümü 1975-1981 arasındaki altı filmi topluma eleştirel bakış açısından okur ve eğitim sistemini yermek için kurulan hikâyenin komediye dönüştüğünü savunur; yorum yalnızca bu filmi değil seriyi kapsar. Hikâyenin Dolmuş dergisindeki kökenini, 1966 sahnelemesini, sansürü ve Eğilmez'in sert eleştiriyi yumuşatmasını da anar. İzlerken eleştirinin sert mi, yumuşatılmış mı geldiğine bak.",
+   "kim": "IGI Global kitap bölümü (yazarlar erişilen sayfada görünmüyor)",
+   "kimdir": "akademik kitap bölümü; yazarları belirsiz"
+  },
+  {
+   "soru": "Film romana ne kadar sadık?",
+   "metin": "Şahinalp filmi Rıfat Ilgaz'ın romanının bir uyarlaması olarak ele alır ve olay örgüsünün romana bağlı kaldığını yazar; tez filmi 1974 tarihiyle anar. Ona göre film boyunca kahkahaların yönü değişir. İzlerken kimin güldüğüne, kime gülündüğüne ve bunun film ilerledikçe nasıl değiştiğine bak.",
+   "kim": "Saliha Deniz Şahinalp",
+   "kimdir": "gülme üzerine yüksek lisans tezi yazarı"
+  }
+ ],
+ "sema": {
+  "tip": "zaman-cizgisi",
+  "baslik": "Dergiden beyazperdeye",
+  "olaylar": [
+   {
+    "yil": "Önce",
+    "baslik": "Dolmuş dergisi",
+    "metin": "“Stepne” takma adıyla tefrika"
+   },
+   {
+    "yil": "1957/59",
+    "baslik": "Kitap",
+    "metin": "Kaynaklar yılı farklı verir"
+   },
+   {
+    "yil": "1966",
+    "baslik": "İlk sahneleme",
+    "metin": "Ulvi Uraz Tiyatro Topluluğu"
+   },
+   {
+    "yil": "1969",
+    "baslik": "Yeniden sahnede",
+    "metin": "İstanbul Tiyatrosu"
+   },
+   {
+    "yil": "60'lar sonu",
+    "baslik": "Film girişimleri",
+    "metin": "Çalışkan'a göre sansüre takıldı"
+   },
+   {
+    "yil": "1975",
+    "baslik": "Film",
+    "metin": "Damat Ferit, Hafize Ana, Boncuk eklendi",
+    "vurgu": true
+   }
+  ],
+  "not": "Kaynaklar: AA, Küre Ansiklopedisi, IGI Global bölümü, Mehmet Çalışkan (Habertürk), Ergun Sözen söyleşisi."
+ }
 }

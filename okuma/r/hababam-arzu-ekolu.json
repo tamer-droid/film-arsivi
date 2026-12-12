@@ -87,5 +87,25 @@
    "rol": "birincil"
   }
  ],
- "reviewStatus": "pilot"
+ "reviewStatus": "pilot",
+ "farkliOkumalar": [
+  {
+   "soru": "Gülünen şey kusur mu, toplum mu?",
+   "metin": "Bu yazarlara göre Eğilmez, insanların bedensel kusurlarıyla değil, toplumdaki çelişkilerle güldürür. Başka bir çalışmaya (Arı, 2019) dayanarak filmdeki 26 öğrenci oyuncusundan 23'ünün profesyonel olmadığını da aktarırlar. İzlerken kahkahanın kime ve neye yöneldiğine bak.",
+   "kim": "Sinem Solak & Yasemin Bayram",
+   "kimdir": "akademik dergi makalesinin yazarları"
+  },
+  {
+   "soru": "Eğilmez “küçük insanın” komedisini nereden aldı?",
+   "metin": "Bu yazarlar, başka bir araştırmacıya (Onaran) dayanarak, güçlülere karşı sıradan “küçük insanları” anlatan yönetmen Frank Capra'nın komedi tarzını Türk sinemasına Eğilmez'in getirdiğini aktarır; bir başka kaynağa (Dikiciler) dayanarak da Arzu Film güldürüsünü gerçekçi ve doğal bulurlar. İzlerken karakterlerin ne kadar doğal konuştuğuna ve kimin güçlü, kimin “küçük” konumda olduğuna bak.",
+   "kim": "Selçuk Sevim & Burcu Aydın Sevim",
+   "kimdir": "akademik dergi makalesinin yazarları"
+  },
+  {
+   "soru": "Bir film şirketi okul olabilir mi?",
+   "metin": "Türker'e göre Eğilmez'in komedileri ve tarzı zamanla “Arzu Film Ekolü” diye anılmaya başladı; ekol, ortak bir tarzı paylaşan çevre demek. Kemal Sunal, Metin Akpınar ve Zeki Alasya gibi güldürü oyuncularının Arzu Film'de yetiştiğini de belirtir. İzlerken oyuncuların tek tek yıldız gibi mi, bir topluluk gibi mi oynadığına bak.",
+   "kim": "Deniz Türker",
+   "kimdir": "yüksek lisans tezi yazarı (ODTÜ, 2006)"
+  }
+ ]
 }

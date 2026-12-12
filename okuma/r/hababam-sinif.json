@@ -93,5 +93,24 @@
    "rol": "teyit"
   }
  ],
- "reviewStatus": "pilot"
+ "reviewStatus": "pilot",
+ "farkliOkumalar": [
+  {
+   "soru": "Yatılı okul bir yuva olabilir mi?",
+   "metin": "Şahinalp, yatılı okulu öğrencilerin bir yuva gibi gördüğü bir yer olarak okur. Ona göre filmin altında, aileleri tarafından terk edilmiş çocuklar ve eğitim ile aile düzenindeki çarpıklıklar yatar. İzlerken öğrencilerin gece gündüz içinde yaşadığı okulun onlar için nasıl bir eve dönüştüğüne bak.",
+   "kim": "Saliha Deniz Şahinalp",
+   "kimdir": "gülme üzerine yüksek lisans tezi yazarı"
+  }
+ ],
+ "sema": {
+  "tip": "sinif-plani",
+  "baslik": "Kalabalık sınıf, tek kadraj",
+  "sira": 5,
+  "sutun": 5,
+  "dolu": 24,
+  "ust": "Öğretmen masası · kara tahta",
+  "kamera": "kamera (şematik)",
+  "aciklama": "Ergun Sözen'e göre çekimin ilk günü 25 kişilik sınıfta 24 kişi sıralara yerleştirildi. Kalabalık bir sınıfı tek kadrajda göstermek, tepkileri de aynı anda görmeyi sağlar.",
+  "not": "Oturma düzeni ve kamera konumu şematiktir; filmdeki gerçek yerleşimi göstermez."
+ }
 }

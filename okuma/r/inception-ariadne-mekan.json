@@ -146,5 +146,31 @@
    "kim": "Emma Thomas (yapımcı)",
    "metin": "Gerçek mekânda çekmenin farkını anlatır: Fas'mış gibi yapılan bir sette de harika şeyler yapılabilir, ama gerçek mekânlarda enerji farklı hissedilir. (Film Japonya, Fas, Fransa, Kanada, ABD ve İngiltere'de çekildi.)"
   }
- ]
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Ariadne neden bu adı taşıyor?",
+   "metin": "Nolan üzerine yazdıkları kitaba göre Ariadne, mitolojide labirentte yol gösteren adaşı gibi seyirciye de labirentte yol gösterir. İzlerken Ariadne'nin sorularının ve rüya mekânlarında dolaşmasının seyirciye yolu nasıl açtığına bak.",
+   "kim": "Bordwell & Thompson",
+   "kimdir": "Nolan üzerine kitap yazmış film kuramcıları"
+  },
+  {
+   "soru": "Bu rüyalar bir video oyunu mu?",
+   "metin": "Buckland, rüya katlarını video oyunlarındaki bölümlere benzetir: her kat, açık ve kapalı alanları birbirine karıştıran bir labirent gibidir. İzlerken Ariadne'nin katladığı Paris sokaklarında ve aynalı köprüde açık bir şehrin nasıl kapalı bir mekâna dönüştüğüne bak.",
+   "kim": "Warren Buckland",
+   "kimdir": "karmaşık anlatılı filmleri inceleyen sinema araştırmacısı"
+  },
+  {
+   "soru": "Labirenti gerçekte kim kurdu?",
+   "metin": "Moser, mitte labirenti Ariadne'nin değil Daidalos'un kurduğunu hatırlatır. Buradan yola çıkarak filmin Ariadne'ye biçtiği rolü feminist bir bakışla, yani kadın karaktere nasıl bir yer verildiği açısından sorgular. İzlerken mekânları kimin kurduğuna, kimin yönettiğine ve Ariadne'nin bu düzende nerede durduğuna bak.",
+   "kim": "Thomas Moser",
+   "kimdir": "feminist mimarlık tarihi kitabının yazarı ve editörü"
+  }
+ ],
+ "sema": {
+  "tip": "katlanan-sehir",
+  "baslik": "Paris kendi üstüne katlanıyor",
+  "aciklama": "Görsel efekt sorumlusu Paul Franklin'e göre hayali bir yer değil, gerçek Paris'i bükmek daha önce görmediği bir şeydi; sahne filmin görsel dayanak noktası oldu.",
+  "not": "Çizim şematiktir."
+ }
 }

@@ -134,5 +134,42 @@
    "kim": "Richard King (ses tasarımcısı)",
    "metin": "Rüyaların seste fazla belirgin kılınmadığını söyler, çünkü insan rüyanın içindeyken onun gerçekliğini sorgulamaz. Nolan, katlanan Paris'in dev bir makine, kocaman bir saat mekanizması gibi ses vermesini istedi."
   }
- ]
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Şarkı fon müziği mi, bir nesne mi?",
+   "metin": "Müzikolog Waeber'e göre film, Édith Piaf şarkısından kısa bir parçayı arkada çalan bir fon müziği gibi değil, fiziksel bir ses nesnesi, yani elle tutulur bir şey gibi kullanır. İzlerken karakterlerin bu şarkıyı duyup duymadığına ve ona nasıl tepki verdiğine bak.",
+   "kim": "Jacqueline Waeber",
+   "kimdir": "müzikolog (müzik bilimci)"
+  },
+  {
+   "soru": "Ses rüyaları birbirinden ayırıyor mu?",
+   "metin": "Horton'a göre filmin ses tasarımı beşe varan sayıda dünyayı hem ayrı ayrı kurar hem de aralarındaki sınırları bulanıklaştırır. İzlerken bir rüya katındaki bir sesin öteki katlara sızıp sızmadığına dikkat et.",
+   "kim": "Justin Horton",
+   "kimdir": "ses ve karmaşık anlatı üzerine yazan araştırmacı"
+  }
+ ],
+ "sema": {
+  "tip": "akis",
+  "baslik": "Bir şarkıdan bütün müziğe",
+  "adimlar": [
+   {
+    "baslik": "Piaf'ın şarkısı",
+    "metin": "Senaryoda baştan vardı; filmde uyanma alarmı"
+   },
+   {
+    "baslik": "Girişteki iki nefesli nota",
+    "metin": "Nolan'ın fikriyle uzatılıp yavaşlatıldı"
+   },
+   {
+    "baslik": "Film müziğinin temposu",
+    "metin": "Zimmer: bütün müzik şarkının temposundan türedi"
+   },
+   {
+    "baslik": "Rüya katları arasında geçiş",
+    "metin": "Şarkıdan alınan öğeler katları birbirine bağlar"
+   }
+  ],
+  "not": "Kaynak: Hans Zimmer'in söyleşileri (TheWrap; New York Times aktarımıyla)."
+ }
 }

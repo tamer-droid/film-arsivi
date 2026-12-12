@@ -99,5 +99,31 @@
    "rol": "teyit"
   }
  ],
- "reviewStatus": "pilot"
+ "reviewStatus": "pilot",
+ "farkliOkumalar": [
+  {
+   "soru": "İnek Şaban modern bir Keloğlan mı?",
+   "metin": "Türker, İnek Şaban'ın ilk kez bu filmde ortaya çıktığını yazar ve onu dışlanmış, “alçak” görülen her şeyi temsil eden saf, güçsüz bir tip olarak anar. Erdoğan'a (1998) dayanarak onu, gölge oyunu kahramanı Karagöz'le karışmış modern bir Keloğlan diye tanımlar. İzlerken Şaban'ın sınıfta nerede durduğuna ve ona nasıl gülündüğüne bak.",
+   "kim": "Deniz Türker",
+   "kimdir": "yüksek lisans tezi yazarı (ODTÜ, 2006)"
+  },
+  {
+   "soru": "Öğretmenler dönemin eğitim sistemi mi?",
+   "metin": "Taşkaya, öğretmenleri ve öğrencileri dönemin eğitim politikasını ve okul düzenini gösteren tipler olarak okur. Serinin ilk beş filmini birlikte incelediği için örneklerinin bir kısmı devam filmlerinden gelir. İzlerken her öğretmenin sınıfa nasıl girdiğine ve öğrencilerle nasıl konuştuğuna bak.",
+   "kim": "Gözde Eken Taşkaya",
+   "kimdir": "eğitim bilimleri dergisinde makale yazarı"
+  },
+  {
+   "soru": "Bozulma okulun kendisinde mi?",
+   "metin": "Bu yazarlar filmi 1970'lerin okulunu temsil eden örnek olarak seçer ve bir “tükenmiş okul” modeli olarak okur: öğretmenler bedenen oradadır ama zihnen görevlerinden kopmuştur. Onlara göre bozulma okulun kendisinden kaynaklanır. İzlerken öğretmenlerin derste gerçekten ne kadar “orada” olduğuna bak.",
+   "kim": "Talha Göktentürk vd.",
+   "kimdir": "eğitim dergisinde makale yazarları"
+  },
+  {
+   "soru": "Bu film bir hiciv mi?",
+   "metin": "Bu kitap bölümü, Kemal Sunal'ın kendi yüksek lisans tezine (2001) dayanarak filmin bir “toplumsal hiciv”, yani toplumun aksaklıklarıyla alay eden bir eser sayılabileceğini söyler. Sunal'ın tezine doğrudan ulaşılamadı. İzlerken güldüren sahnelerin hangi aksaklığa dokunduğuna bak.",
+   "kim": "IGI Global kitap bölümü (yazarlar erişilen sayfada görünmüyor)",
+   "kimdir": "akademik kitap bölümü; yazarları belirsiz"
+  }
+ ]
 }

@@ -165,5 +165,19 @@
    "kim": "Lee Smith (kurgucu)",
    "metin": "Yüksek hızda çekilen planların çoğuna kurguda hız rampası uygulandığını söyler; 35 mm'ye basmak çok pahalı olduğu için bu malzeme, nasıl kullanılacağına karar verilene kadar dijital ortamda tutuldu."
   }
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Nolan hep aynı şeyleri mi anlatıyor?",
+   "metin": "Nolan sinemasını inceleyen akademik derleme The Cinema of Christopher Nolan, yönetmenin başlıca temaları arasında hafıza, zaman ve kimliği sayar. İzlerken bu üçünün filmde nerelerde öne çıktığına bak.",
+   "kim": "Furby & Joy (ed.)",
+   "kimdir": "Nolan üzerine akademik derlemenin editörleri"
+  },
+  {
+   "soru": "Film aynı anda birkaç yerde nasıl kalır?",
+   "metin": "Bordwell ve Thompson, Nolan'ın farklı zaman dilimlerindeki olayları dönüşümlü göstermeye, yani paralel kurguya olan ilgisini vurgular ve bunda Graham Swift'in Waterland romanının etkisine dikkat çeker. İzlerken film minibüsten otele, karlı tesise geçip geri döndüğünde her yerde ne kadar zaman geçmiş gibi geldiğine bak.",
+   "kim": "Bordwell & Thompson",
+   "kimdir": "Nolan üzerine kitap yazmış film kuramcıları"
+  }
  ]
 }

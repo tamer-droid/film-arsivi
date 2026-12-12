@@ -130,5 +130,44 @@
    "rol": "teyit"
   }
  ],
- "reviewStatus": "pilot"
+ "reviewStatus": "pilot",
+ "farkliOkumalar": [
+  {
+   "soru": "Kamera kıpırdamazsa ne olur?",
+   "metin": "Çakay'a göre Eğilmez'in kamerası pek hareket etmez; böylece sade bir sinema dili kurulur ve göz, oyuncuların oyununda kalır. Bu tespitler bu filme değil Şabanoğlu Şaban'a dayanıyor, o yüzden bir karşılaştırma olarak okunmalı. İzlerken kameranın ne kadar sabit durduğuna ve oyuncuların kadrajı nasıl doldurduğuna bak.",
+   "kim": "Bilal Çakay",
+   "kimdir": "Yeşilçam komedisi üzerine makale yazarı"
+  },
+  {
+   "soru": "Oyuncular neden hep kameraya dönük?",
+   "metin": "Erdoğan'a göre Yeşilçam, hızlı üretime yetişmek için Batı'daki “açı-karşı açı” düzeninden (konuşan iki kişiyi sırayla, karşılıklı gösteren çekimler) büyük ölçüde vazgeçip oyuncuları kameraya dönük, cepheden sahneledi. Çakay ise Eğilmez'in bu yaygın alışkanlığı bilinçli bir tarza dönüştürdüğünü savunur. İzlerken konuşan oyuncuların birbirine mi, kameraya mı döndüğüne bak.",
+   "kim": "Nezih Erdoğan (1998; Çakay'ın aktarımıyla)",
+   "kimdir": "sinema araştırmacısı"
+  }
+ ],
+ "sema": {
+  "tip": "kesme-seridi",
+  "baslik": "Bir dakikada kaç kesme?",
+  "pencere": 60,
+  "satirlar": [
+   {
+    "etiket": "Şabanoğlu Şaban (Eğilmez, 1977)",
+    "ortalama": 6.05,
+    "not": "ortalama plan ≈ 6 sn"
+   },
+   {
+    "etiket": "Sakar Şakir (Baytan)",
+    "ortalama": 5.25,
+    "not": "ortalama plan ≈ 5,3 sn"
+   },
+   {
+    "etiket": "Uzun plan: Şabanoğlu Şaban'daki konak sahnesi",
+    "ortalama": 149,
+    "vurgu": true,
+    "not": "149 saniye boyunca tek kesme yok"
+   }
+  ],
+  "aciklama": "Kesme sayısı azaldıkça sahne tek bir nefeste oynanır; seyirci kalabalık kadrajda kimin tepki verdiğini kendisi seçer.",
+  "not": "Ölçümler Bilal Çakay'ın makalesinden; Hababam Sınıfı için değil, Eğilmez'in Şabanoğlu Şaban filmi için yapılmıştır. Hababam için yayımlanmış bir ölçüm yok."
+ }
 }

@@ -131,5 +131,19 @@
    "kim": "Christopher Nolan",
    "metin": "Gazetecinin andığı Dark City ve Matrix gibi akraba filmler için 'bazıları elbette ilham kaynağıydı' der, ama bu filmde kendisi için hayati olanın gerçek bir gerçekçilik duygusu yakalamak olduğunu söyler."
   }
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Film seninle oyun mu oynuyor?",
+   "metin": "Elsaesser, “zihin oyunu filmi” dediği filmleri bir tür değil bir eğilim olarak tanımlar: dengesi bozuk ya da yanılgı içindeki kahramanlar, ters köşeler ve çözümsüz kalan ikilemler. Örnekleri arasında Memento da vardır. İzlerken Cobb'un rüyalarında beliren Mal'e ve Cobb'un kendi zihnini ne kadar kontrol edebildiğine bak.",
+   "kim": "Thomas Elsaesser",
+   "kimdir": "“zihin oyunu filmi” fikrini tanımlayan sinema araştırmacısı"
+  },
+  {
+   "soru": "Hem sanat filmi hem gişe filmi olur mu?",
+   "metin": "Bordwell, Nolan'ı ana akım sinema içinde yenilik yapan bir yönetmen olarak görür: Kubrick gibi hem sanat filmi hem de herkesin konuştuğu “olay filmi” olan tür filmleri çektiğini yazar. Ona göre ölçülü bir yenilikçilik (“orta düzey modernizm”) alışılmış kalıpları yeniden canlandırabilir. İzlerken soygun, bilimkurgu ve kara film gibi tanıdık türlerin nasıl bir araya geldiğine bak.",
+   "kim": "David Bordwell",
+   "kimdir": "Nolan üzerine kitap yazmış film kuramcısı"
+  }
  ]
 }

@@ -118,5 +118,25 @@
    "kim": "Christopher Nolan",
    "metin": "Başlangıç'ı önce 'zekâ gösterisi bir soygun filmi' olarak yazdığını söyler. Soygun filmleri bilerek yüzeysel ve gösterişli olmaya yatkın olduğu için filme duygusal bir ağırlık gerekiyordu; bunu insani bir hikâyeye çeviren de DiCaprio oldu."
   }
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Bu aslında bir soygun filmi mi?",
+   "metin": "Bordwell ve Thompson filmi özünde bir soygun filmi olarak okur: ekip toplanır, plan anlatılır. Ama tipik soygun filmlerinin aksine açıklamalar başta bitmez, bütün film boyunca sürer. İzlerken ekip her yeni katmana indiğinde kuralların yeniden anlatılıp anlatılmadığına bak.",
+   "kim": "Bordwell & Thompson",
+   "kimdir": "Nolan üzerine kitap yazmış film kuramcıları"
+  },
+  {
+   "soru": "Fazla açıklama filmi karıştırır mı?",
+   "metin": "Bordwell'in çekincesi şu: bu bitmeyen açıklamalar filmi “karmaşık” olmaktan çok “karışık” hâle getirebilir. İzlerken açıklamaların kafandakileri netleştirip netleştirmediğine, yoksa daha mı çok karıştırdığına kendin karar ver.",
+   "kim": "David Bordwell",
+   "kimdir": "Nolan üzerine kitap yazmış film kuramcısı"
+  },
+  {
+   "soru": "Ariadne'nin dersleri oyun eğitimi mi?",
+   "metin": "Buckland, Cobb'un Ariadne'ye verdiği dersleri, video oyunlarında oyuncuya kuralları öğreten eğitim bölümlerine benzetir. İzlerken Ariadne'nin rüya dünyasının kurallarını adım adım nasıl öğrendiğine ve senin de onunla birlikte öğrenip öğrenmediğine bak.",
+   "kim": "Warren Buckland",
+   "kimdir": "karmaşık anlatılı filmleri inceleyen sinema araştırmacısı"
+  }
  ]
 }
