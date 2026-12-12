@@ -188,31 +188,133 @@
   "eksenler": {
     "kurgu": {
       "ad": "Kurgu",
-      "sira": 1
+      "sira": 1,
+      "nedir": "Kurgu, çekilmiş planların seçilip hangi sırayla, ne kadar süreyle ve nasıl bir geçişle art arda geleceğine karar verme işidir.",
+      "neden": "Aynı görüntüler farklı sırayla dizildiğinde farklı anlamlar üretir. Kurgu filmin ritmini, zamanını ve seyircinin neyi ne zaman bildiğini belirler.",
+      "turAd": "Başlıca kurgu teknikleri",
+      "turler": [
+        "Devamlılık kurgusu",
+        "Çekim / karşı çekim",
+        "Paralel kurgu",
+        "Montaj sekansı",
+        "Eşleşme kesmesi",
+        "Atlama kesmesi",
+        "Ara plan (cutaway)",
+        "Sovyet montajı"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "goruntu": {
       "ad": "Görüntü",
-      "sira": 2
+      "sira": 2,
+      "nedir": "Görüntü (sinematografi), bir sahnenin kameraya nasıl kaydedileceğiyle ilgili kararların bütünüdür: kadraj, açı, kamera hareketi, ışık, lens ve renk.",
+      "neden": "Neyi ne kadar yakından, hangi açıdan ve hangi ışıkta gördüğümüz, sahneye ne hissettiğimizi doğrudan etkiler.",
+      "turAd": "Başlıca görüntü araçları",
+      "turler": [
+        "Çekim ölçeği",
+        "Kamera açısı",
+        "Kamera hareketi",
+        "Işık",
+        "Lens ve alan derinliği",
+        "Renk",
+        "Kamera içi efekt"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "ses": {
       "ad": "Ses",
-      "sira": 3
+      "sira": 3,
+      "nedir": "Film sesi; diyalog, ses efektleri, müzik ve sessizlikten oluşur. Bu öğeler çekimden sonra ayrı ayrı düzenlenip görüntüyle birleştirilir.",
+      "neden": "Ses, görüntünün göstermediği şeyleri duyurur; mekânı genişletir, zamanı hissettirir ve duyguyu yönlendirir.",
+      "turAd": "Başlıca ses öğeleri",
+      "turler": [
+        "Diyalog",
+        "Ses efektleri",
+        "Film müziği",
+        "Diegetik ses",
+        "Diegetik olmayan ses",
+        "Ses köprüsü",
+        "Sessizlik"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "mizansen": {
       "ad": "Mizansen",
-      "sira": 4
+      "sira": 4,
+      "nedir": "Mizansen, kadrajın içine yerleştirilen her şeydir: mekân ve dekor, kostüm ve makyaj, ışık, oyuncuların konumu ve hareketi.",
+      "neden": "Plan içinde neyin nerede durduğu, karakterler arasındaki ilişkiyi ve güç dengesini sözsüz biçimde anlatır.",
+      "turAd": "Mizansenin öğeleri",
+      "turler": [
+        "Mekân ve dekor",
+        "Kostüm ve makyaj",
+        "Işık",
+        "Oyuncu konumu ve hareketi",
+        "Kadraj kompozisyonu"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "anlati": {
       "ad": "Anlatı",
-      "sira": 5
+      "sira": 5,
+      "nedir": "Anlatı, olayların seyirciye hangi sırayla, kimin gözünden ve ne kadar bilgiyle sunulduğudur.",
+      "neden": "Aynı hikâye farklı bir sırayla ya da farklı bir bakış açısından anlatıldığında merak, gerilim ve sürpriz bambaşka işler.",
+      "turAd": "Başlıca anlatı araçları",
+      "turler": [
+        "Doğrusal anlatı",
+        "Doğrusal olmayan anlatı",
+        "Geriye dönüş",
+        "Bakış açısı",
+        "Açıklama (exposition)",
+        "Güvenilmez anlatıcı",
+        "Çerçeve hikâye"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "gostergebilim": {
       "ad": "Göstergebilim",
-      "sira": 6
+      "sira": 6,
+      "nedir": "Göstergebilim, işaretlerin nasıl anlam ürettiğini inceler. Filmde bir nesne, renk, ses ya da hareket kendisinden fazlasını temsil edebilir.",
+      "neden": "Filmi yalnızca olaylar üzerinden değil, tekrar eden imgeler ve semboller üzerinden de okumamızı sağlar.",
+      "turAd": "Başlıca kavramlar",
+      "turler": [
+        "Gösteren ve gösterilen",
+        "İkon, indeks, simge",
+        "Düz anlam ve yan anlam",
+        "Motif",
+        "Metafor",
+        "Kod"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     },
     "yonetmen-dili": {
       "ad": "Yönetmen dili",
-      "sira": 7
+      "sira": 7,
+      "nedir": "Yönetmen dili, bir yönetmenin filmlerinde tekrar eden tercihlerin bütünüdür: konular, görsel üslup, anlatı yapısı, tür seçimleri ve çalıştığı ekip.",
+      "neden": "Bir yönetmenin dilini tanımak, filmlerini birbirleriyle karşılaştırarak okumayı mümkün kılar; buna auteur yaklaşımı denir.",
+      "turAd": "Başlıca bakış noktaları",
+      "turler": [
+        "Tekrar eden temalar",
+        "Görsel üslup",
+        "Anlatı tercihleri",
+        "Tür kullanımı",
+        "İş birlikleri"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
+    },
+    "yapim": {
+      "ad": "Yapım ve çekim",
+      "sira": 8,
+      "nedir": "Bir filmin fikirden gösterime uzanan üretim süreci.",
+      "neden": "Çekim koşulları ve teknik tercihler, ekranda gördüğümüz sonucu doğrudan şekillendirir.",
+      "turAd": "Başlıca aşamalar",
+      "turler": [
+        "Geliştirme",
+        "Çekim öncesi",
+        "Çekim",
+        "Çekim sonrası",
+        "Dağıtım"
+      ],
+      "not": "Tek bir resmî liste yoktur; film eğitiminde en sık anılan başlıklar bunlardır."
     }
   },
   "not_ornekler": "Örnekler editör seçkisidir; okumaların yayın öncesi kontrolüyle birlikte gözden geçirilmelidir."
