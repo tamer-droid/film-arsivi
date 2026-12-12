@@ -68,6 +68,18 @@
    "rol": "birincil"
   },
   {
+   "ad": "Christopher Nolan–Jonathan Nolan söyleşisi, Inception: The Shooting Script (2010), SYFY WIRE aktarımı (Aralık 2024)",
+   "url": "https://www.syfy.com/index%2ephp/syfy-wire/christopher-nolan-explains-why-inception-dreams-are-not-fully-surreal",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Empire, 'Inception: the making of Christopher Nolan's psychological action epic'",
+   "url": "https://empireonline.com/movies/features/inception-making-christopher-nolan-psychological-action-epic",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -75,7 +87,6 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan soygun filmini model aldığını söyler: Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu belirtir.",
  "akademik": [
   {
    "kim": "Bordwell & Thompson",
@@ -88,6 +99,24 @@
   {
    "kim": "Warren Buckland",
    "metin": "Cobb'un Ariadne'ye verdiği dersleri, oyuncuya kuralları öğreten video oyunu eğitim bölümlerine benzetir."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Maclean’s dergisine verdiği söyleşide, soygun filminin açıklamaya yalnızca izin vermekle kalmayıp onu gerektiren tek tür olduğunu söyler."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Soygun filminin özünün birini ustaca kandırma sanatı olduğunu söyler. Matrix'i beğense de karakterlerin güçlerinin sınırlarını tam kavrayamadığını, bu yüzden Başlangıç'ta rüyaların neden kaosa dönmediğini açıklayan bir kurallar düzeni istediğini anlatır; mimarlara ihtiyaç duyulmasının nedeni de bu kurallar."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Başka filmlerde sıkıcı ve sorunlu olan açıklamanın, soygun filminde işin özü hâline geldiğini söyler. Karakterlerin bilgiyi edilgen biçimde almasını hiç istemez, çünkü seyircinin de öyle almasını istemez."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Başlangıç'ı önce 'zekâ gösterisi bir soygun filmi' olarak yazdığını söyler. Soygun filmleri bilerek yüzeysel ve gösterişli olmaya yatkın olduğu için filme duygusal bir ağırlık gerekiyordu; bunu insani bir hikâyeye çeviren de DiCaprio oldu."
   }
  ]
 }

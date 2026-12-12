@@ -79,6 +79,24 @@
    "rol": "birincil"
   },
   {
+   "ad": "Empire, 'Inception: the making of Christopher Nolan's psychological action epic'",
+   "url": "https://empireonline.com/movies/features/inception-making-christopher-nolan-psychological-action-epic",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Steve Pond, 'Hans Zimmer Grilled on Inception, Tragedy … and Batman', TheWrap, 17 Şubat 2011",
+   "url": "https://www.thewrap.com/hans-zimmer-grilled-inception-tragedy-and-batman-24829",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Scotland on Sunday / The Scotsman, 'Interview: Christopher Nolan, director, and Leonardo DiCaprio, actor', 4 Temmuz 2010",
+   "url": "https://www.scotsman.com/news/interview-christopher-nolan-director-and-leonardo-dicaprio-actor-2460247",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -86,7 +104,6 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan Başlangıç’ı soygun filmi yapısı üzerine kurdu; kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdi.",
  "akademik": [
   {
    "kim": "Thomas Elsaesser",
@@ -95,6 +112,24 @@
   {
    "kim": "David Bordwell",
    "metin": "Nolan'ı ana akım içinde yenilik yapan bir yönetmen olarak görür: Kubrick gibi hem sanat filmi hem olay filmi olan tür filmleri çektiğini yazar ve orta düzey bir modernizmin yerleşik kalıpları yeniden canlandırabileceğini savunur."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Başlangıç’ı soygun filmi yapısı üzerine kurduğunu, kara film ve bilimkurgu öğelerini bu yapının içine yerleştirdiğini anlatır."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "En sevdiği Bond filminin On Her Majesty's Secret Service olduğunu, çünkü aksiyon, ölçek, romantizm, trajedi ve duyguyu çok iyi dengelediğini söyler; Başlangıç bu karışımı yakalamaya çalışıyor ve her şeyin yanında bir tür aşk hikâyesi. (Karlı kale sahnelerini bu filme bağlayan yorum ise gazetecilerindir.)"
+  },
+  {
+   "kim": "Hans Zimmer",
+   "metin": "Nolan'la müziğin ayrıntılarından çok hikâye ve iddia üzerine konuştuklarını, bu konuşmalarda John Barry'nin Bond müziklerinin de sık geçtiğini söyler. Filme büyük bir aşk hikâyesi olarak yaklaştığını, Marion Cotillard'ın canlandırdığı karakterin yazdığı her şeyin temel taşı olduğunu anlatır."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Gazetecinin andığı Dark City ve Matrix gibi akraba filmler için 'bazıları elbette ilham kaynağıydı' der, ama bu filmde kendisi için hayati olanın gerçek bir gerçekçilik duygusu yakalamak olduğunu söyler."
   }
  ]
 }

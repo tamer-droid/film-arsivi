@@ -56,6 +56,18 @@
    "rol": "teyit"
   },
   {
+   "ad": "Robert Capps, 'Q&A: Christopher Nolan on Dreams, Architecture, and Ambiguity', Wired 18.12 (Collider aktarımıyla teyit)",
+   "url": "https://collider.com/inception-christopher-nolan-explains/",
+   "spoiler": true,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Princeton Class Day konuşması, 1 Haziran 2015 (Dazed, THR'ye dayanarak; Princeton News tarih/etkinlik teyidi)",
+   "url": "https://www.dazeddigital.com/artsandculture/article/24949/1/christopher-nolan-explains-the-spinning-top-in-inception",
+   "spoiler": true,
+   "rol": "teyit"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -67,6 +79,16 @@
   {
    "kim": "Todd McGowan",
    "metin": "The Fictional Christopher Nolan kitabında, Nolan filmlerinde kurgunun ve yalanın gerçekten önce geldiğini savunur; ona göre Nolan, sinemanın aldatıcı doğasını yeni bir felsefi sinemanın temeline koyar."
+  }
+ ],
+ "nedenSpoiler": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Son planda duygusal olarak en önemli şeyin Cobb'un topaca bakmaması olduğunu söyler: artık umursamıyor. Sondaki belirsizliğin işlemesi için rüya dünyalarının, gerçeklik diye sunulanla aynı kurallara uyması gerekiyordu."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "1 Haziran 2015'teki Princeton Class Day konuşmasında son sahneye dair yorumunu paylaşır: Cobb çocuklarıyla birlikte, kendi öznel gerçekliğinde ve topacın düşüp düşmediğini artık umursamıyor; belki de gerçekliğin bütün katmanları geçerlidir. Ardından mezunlara gerçekliğin önemli olduğunu söyler."
   }
  ]
 }

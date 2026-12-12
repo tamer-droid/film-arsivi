@@ -79,6 +79,24 @@
    "rol": "birincil"
   },
   {
+   "ad": "David Heuring, 'Dream Thieves', American Cinematographer, Temmuz 2010",
+   "url": "https://theasc.com/articles/inception-cinematography-pfister-nolan",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "AP (WTOP üzerinden), 'Making the cut with the editor of The Dark Knight, Inception, Dunkirk and 1917', Mart 2020",
+   "url": "https://wtop.com/entertainment/2020/03/making-the-cut-with-the-editor-of-the-dark-knight-inception-dunkirk-and-1917",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Studio Daily, 'Editing Inception for a Photochemical Finish', Temmuz 2010",
+   "url": "https://www.studiodaily.com/2010/07/editing-inception-for-a-photochemical-finish/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -122,7 +140,6 @@
   ],
   "not": "Şema oranları temsilidir; filmdeki süreleri ölçmez."
  },
- "yonetmen": "Nolan’ın filmlerinde zaman baştan beri merkezde durur; BFI Sight and Sound onun kronoloji beklentimizi bozan “zaman oyunu” filmlerini ayrı bir yazıda inceler. Nolan, farklı zaman dilimleri arasında paralel kurgu konusunda Graham Swift’in Waterland romanından etkilendiğini söylemiştir.",
  "kameraArkasi": [
   "Minibüsün düşüşü için araç yüksek hızlı kameralarla, saniyede 1.000 kareyi hedefleyerek çekildi; filmdeki ağır çekim buradan geliyor.",
   "Nolan, farklı çekim yerlerinin doğal renk tonlarını kurguya yardımcı olsun diye kullandığını söyledi."
@@ -135,6 +152,24 @@
   {
    "kim": "Bordwell & Thompson",
    "metin": "Nolan'ın farklı zaman dilimleri arasında paralel kurguya ilgisini vurgular ve Waterland etkisine dikkat çekerler."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Farklı zaman dilimleri arasında paralel kurgu konusunda Graham Swift’in Waterland romanından etkilendiğini söyler."
+  },
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Yüksek hızlı çekimi gerçek dışı bulduğu için pek kullanmadığını, Başlangıç'ta ise rüya ile uyanıklık arasındaki özel zaman ilişkisi yüzünden kullandığını söyler: amaç estetik değil anlatısal bir etkiydi."
+  },
+  {
+   "kim": "Lee Smith (kurgucu)",
+   "metin": "İşinin, Nolan'ın özgün fikrine sadık kalırken iç içe rüyaları olabildiğince anlaşılır tutmak olduğunu söyler; ona göre seyircinin kaybolduğu bir filmden kötüsü yoktur. Nolan'ın karmaşık filmlerinde seyircinin ayrıntıları kavrayıp kavramadığı test gösterimleriyle yoklanır."
+  },
+  {
+   "kim": "Lee Smith (kurgucu)",
+   "metin": "Yüksek hızda çekilen planların çoğuna kurguda hız rampası uygulandığını söyler; 35 mm'ye basmak çok pahalı olduğu için bu malzeme, nasıl kullanılacağına karar verilene kadar dijital ortamda tutuldu."
   }
  ]
 }

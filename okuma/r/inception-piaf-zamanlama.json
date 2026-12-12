@@ -68,6 +68,30 @@
    "rol": "birincil"
   },
   {
+   "ad": "Steve Pond, 'Hans Zimmer Grilled on Inception, Tragedy … and Batman', TheWrap, 17 Şubat 2011",
+   "url": "https://www.thewrap.com/hans-zimmer-grilled-inception-tragedy-and-batman-24829",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "/Film, 'Hans Zimmer Explains the Intersection Between Edith Piaf and the Inception Score' (NYT ArtsBeat ve LA Times'tan alıntı)",
+   "url": "https://www.slashfilm.com/hans-zimmer-explains-the-intersection-between-edith-piaf-and-the-inception-score",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Melena Ryzik, 'The Sound of Inception', NYT Carpetbagger, 15 Şubat 2011 (Designing Sound alıntısı)",
+   "url": "https://designingsound.org/2011/02/18/the-new-york-times-the-sound-of-inception/",
+   "spoiler": false,
+   "rol": "teyit"
+  },
+  {
+   "ad": "Mix, 'Christopher Nolan's Inception', 2010",
+   "url": "https://www.mixonline.com/sfp/christopher-nolans-inception-369267",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
    "ad": "Wikipedia: Inception",
    "url": "https://en.wikipedia.org/wiki/Inception",
    "spoiler": true,
@@ -75,7 +99,6 @@
   }
  ],
  "reviewStatus": "pilot",
- "yonetmen": "Nolan, özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler. Zimmer de müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır.",
  "akademik": [
   {
    "kim": "Jacqueline Waeber",
@@ -84,6 +107,32 @@
   {
    "kim": "Justin Horton",
    "metin": "Filmin ses tasarımının beşe varan sayıda dünyayı hem kurduğunu hem de aralarındaki sınırları bulanıklaştırdığını yazar."
+  }
+ ],
+ "neden": [
+  {
+   "kim": "Christopher Nolan",
+   "metin": "Özellikle bu filmde sesin seyirciye bilgi veren başlıca öğelerden biri olduğunu söyler."
+  },
+  {
+   "kim": "Hans Zimmer",
+   "metin": "Müziği doğrudan görüntülere göre değil, filmle paralel olarak yazdığını anlatır."
+  },
+  {
+   "kim": "Hans Zimmer",
+   "metin": "Piaf şarkısının en baştan senaryoda olduğunu ve bir alarm zili gibi işlediğini söyler. Şarkının girişinde nefeslilerin çaldığı iki notayı alıp uzatma ve yavaşlatma fikri Nolan'ındı."
+  },
+  {
+   "kim": "Hans Zimmer",
+   "metin": "Film müziğinin tamamının Piaf kaydının temposunun bölünüp katlanmasından kurulduğunu anlatır; şarkıdan alınan öğeler bir rüya katmanından ötekine geçmenin yoludur."
+  },
+  {
+   "kim": "Richard King (ses tasarımcısı)",
+   "metin": "Nolan'ın fikriyle bir sesin katmanlar boyunca dönüştüğünü anlatır: gerçeklikteki bir silah sesi bir alt katmanda gök gürültüsüne, onun altında depreme dönüşebilir. Nolan katmanlar arasında bir bağ istiyordu ve bunun yolu sesti."
+  },
+  {
+   "kim": "Richard King (ses tasarımcısı)",
+   "metin": "Rüyaların seste fazla belirgin kılınmadığını söyler, çünkü insan rüyanın içindeyken onun gerçekliğini sorgulamaz. Nolan, katlanan Paris'in dev bir makine, kocaman bir saat mekanizması gibi ses vermesini istedi."
   }
  ]
 }
