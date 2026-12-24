@@ -1,0 +1,356 @@
+{
+ "filmId": "tt32916440",
+ "durum": "pilot",
+ "onizleme": true,
+ "imza": [
+  {
+   "baslik": "Yüzlere yapışan uzun lensler",
+   "metin": "Kamera hep yüzlere çok yakın; görüntü yönetmeni Khondji uzun lenslerle \"büyüteç kullanıyormuşuz gibi\" çektiklerini anlatıyor."
+  },
+  {
+   "baslik": "Her kesme gerilimi ayarlıyor",
+   "metin": "Kurgucu Ronald Bronstein her kesmeyi gerilimi artırma ya da azaltma fırsatı olarak görüyor; geniş plan, nefes aldıran an."
+  },
+  {
+   "baslik": "1952'de 1980'ler müziği",
+   "metin": "1952'de geçen hikâyede 1980'lerin elektronik müziği ve pop şarkıları çalıyor."
+  }
+ ],
+ "izlerken": [
+  {
+   "metin": "Maçlarda masanın üstündeki ana ışığa bak: Khondji çoğunlukla tek bir ışıkla çalıştı, geri kalan her şey karanlıkta kalıyor."
+  },
+  {
+   "metin": "Konuşma sahnelerinde kameranın ne kadar uzun süre çok yakın planda kaldığına ve ne zaman geniş plana açılıp nefes aldırdığına dikkat et."
+  },
+  {
+   "metin": "1950'lerde geçen görüntülerin üstünde 1980'lerin pop şarkılarını duyacaksın; örneğin Peter Gabriel'in \"I Have the Touch\" şarkısı."
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "goruntu",
+   "baslik": "Görüntü",
+   "ozet": "Filmin büyük kısmı 35 mm film üzerine, geniş ekran formatında ve çok uzun lenslerle çekildi; kamera geniş manzaralar yerine yüzlere odaklanıyor. Maçlarda ışık bilerek az ve tek yönlü tutuldu.",
+   "maddeler": [
+    {
+     "metin": "Film 35 mm film şeridine, çok geniş sinema ekranı oranında (2.39:1) çekildi; kamera, lens ve film stoğu ayrıntıları Ölçümler bölümünde."
+    },
+    {
+     "metin": "Khondji oyunculara \"takıntılı derecede yakın\" durmak istediklerini söylüyor; bu yüzden çoğunlukla uzaktaki şeyi yaklaştıran uzun lensler kullanıldı, en geniş lens yalnızca mekân zorunlu kıldığında devreye girdi.",
+     "kim": "Darius Khondji (görüntü yönetmeni)"
+    },
+    {
+     "metin": "Filmin büyük kısmı iki kamerayla aynı anda çekilmiş; büyük geniş planlar bilerek kullanılmamış ve Uncut Gems'e göre daha uzun lensler seçilmiş.",
+     "kim": "Darius Khondji (görüntü yönetmeni)"
+    },
+    {
+     "metin": "Maçlarda ana ışık (sahneyi aydınlatan baş ışık) tek yönlü ve bilerek karanlık tutuldu; Khondji buna \"zayıf ışık\" diyor, çünkü \"eskiden şehirlerde her yerde ışık yoktu\"."
+    }
+   ],
+   "neden": [
+    {
+     "kim": "Darius Khondji (görüntü yönetmeni)",
+     "metin": "\"Fotoğrafik açıdan eski camlı lensler istedik.\" Khondji'ye göre filmin gerçekçiliği karakterlerden geliyor; mükemmellikten hoşlanmıyor."
+    },
+    {
+     "kim": "Josh Safdie (yönetmen)",
+     "metin": "Uzun lensler ve sığ alan derinliği (yalnızca dar bir mesafenin net olması), gözlerin çalışma biçimine benzeyen bir tür \"kusurluluğa\" izin veriyor."
+    },
+    {
+     "kim": "Darius Khondji (görüntü yönetmeni)",
+     "metin": "Hikâyeyi yüzler anlatıyor, masa tenisi bir araç (The Film Stage). Maçları spor filmlerindeki numaralardan uzak durarak, önden ya da yandan çok uzun lenslerle, aksiyonu neredeyse bir belgesel gibi izleyerek çektiler; referans, boksörlerin karanlıkla çevrili, tepeden aydınlatıldığı George Bellows tablolarıydı: \"Asla sansasyon için çekmedik.\" (The Playlist)"
+    }
+   ]
+  },
+  {
+   "id": "kurgu",
+   "baslik": "Kurgu",
+   "ozet": "Filmi yönetmen Josh Safdie ve ortak senarist Ronald Bronstein birlikte kurguladı. Safdie'ye göre film hızlı kesilmiş değil; gerilim, planların ne kadar tutulduğuyla ayarlanıyor.",
+   "maddeler": [
+    {
+     "metin": "Kurgucular çekim sürerken ham görüntüleri (dailies) izlemedi; filmi hikâye sırasına göre kurguladılar. Safdie'ye göre ellerindeki ilk kurgu bile ses tasarımı eklenmiş bir \"ince kurgu\" (neredeyse bitmiş kurgu).",
+     "kim": "Ronald Bronstein & Josh Safdie (kurgucular)"
+    },
+    {
+     "metin": "Safdie'ye göre film hızlı kesilmiş değil: bazı aksiyon sahneleri dışında atlamalı kesme (jump cut: aynı açıdan zamanı atlatan sert geçiş) bulamazsınız; o aksiyon sahnelerinde bazı planlar yalnızca 20 kare kadar sürüyor. \"Sahneler aslında acele etmiyor.\"",
+     "kim": "Josh Safdie (yönetmen)"
+    },
+    {
+     "metin": "İnce kurgu 25–30 dakika uzundu. Hiç sahne atmadılar, her sahneyi kısalttılar: \"Her sahneyi vakumladık\" (Safdie). Bronstein'ın kaba hesabıyla her sahneden 10–30 saniye çıkarınca, 200 sahnelik bir filmde süre 25 dakika kısalıyor.",
+     "kim": "Ronald Bronstein & Josh Safdie (kurgucular)"
+    },
+    {
+     "metin": "Diyalog sahneleri sabit bir dil izliyor: Safdie her karakter için bir yakın ve bir çok yakın plan çekiyor; en sıkı plan gerilim tamamen zirveye çıkana kadar tutuluyor, daha geniş plana kesmek \"bir tür emniyet supabı\" oluyor.",
+     "kim": "Ronald Bronstein (kurgucu)"
+    }
+   ],
+   "neden": [
+    {
+     "kim": "Ronald Bronstein (kurgucu)",
+     "metin": "\"Her kesmeyi gerilimi artırmak ya da azaltmak için bir fırsat olarak görüyorum.\""
+    },
+    {
+     "kim": "Ronald Bronstein (kurgucu)",
+     "metin": "Çekim sırasında ham görüntüleri izlememelerinin nedeni gizemi korumak: \"Bizi ham görüntülere bakmaktan alıkoyan şey sadece gizem.\" Safdie de çekilen görüntüyü \"keşfedilmeyi bekleyen bir gizem\" gibi görüyor."
+    }
+   ]
+  },
+  {
+   "id": "ses",
+   "baslik": "Ses ve müzik",
+   "ozet": "Daniel Lopatin'in (Oneohtrix Point Never) müziği elektronik seslerle orkestrayı karıştırıyor; film 1952'de geçmesine rağmen 1980'ler pop şarkıları kullanıyor. Ses ekibi kalabalık seslerle dolu, belgesel hissi veren bir ses dünyası kurmuş.",
+   "maddeler": [
+    {
+     "metin": "Müzikte synthesizer'ların yanında saksafon, bolca flüt, zither (kanuna benzeyen telli bir çalgı), Laraaji'nin perküsyonu, çocuk ve yetişkin koroları, yaylılar, klavsen, org ve perdesiz bas var; orkestra Viyana'da, koro Prag'da kaydedildi. Lopatin, Safdie ile kaba kurgu (filmin ilk, ham kurgusu) üzerinden çalıştı.",
+     "kim": "Daniel Lopatin (besteci)"
+    },
+    {
+     "metin": "Şarkılar arasında Tears for Fears (\"Change\", \"Everybody Wants to Rule the World\"), Alphaville (\"Forever Young\"), Peter Gabriel (\"I Have the Touch\"), New Order (\"The Perfect Kiss\") gibi 80'ler parçalarının yanında Les Paul, Perry Como, Fats Domino gibi dönem müzikleri de var."
+    },
+    {
+     "metin": "Şarkılar senaryoda zaten yazılıydı. Kurgu sırasında kullanılan geçici müzikler (temp: yer tutucu olarak konan müzik) yoğun biçimde kurgulanmıştı; Safdie'nin deyişiyle kurgucular parçaları birleştirerek \"Frankenstein\" geçici müzikler yaptı.",
+     "kim": "Ronald Bronstein & Josh Safdie (kurgucular)"
+    },
+    {
+     "metin": "Lievsay'e göre film \"silah sesleri yerine diyalogların olduğu bir aksiyon filmi gibi\"; Safdie belgesel çekmek değil, belgesel hissi istedi, \"beklenmedik sesler oraya buraya dalıyor\". Büyük sahnelerde yoğun kalabalık sesleri ve farklı diller var.",
+     "kim": "Skip Lievsay (süpervizör ses editörü ve miksaj)"
+    }
+   ],
+   "neden": [
+    {
+     "kim": "Daniel Lopatin (besteci)",
+     "metin": "\"Marty Mauser'ı eski dünyayı kesip geçen kızgın bir bıçak gibi görüyorum\"; elektronik sesler Marty'yi, yani yeni dünyayı, orkestra ve koro ise çevresindeki eski düzeni temsil ediyor."
+    },
+    {
+     "kim": "Josh Safdie (yönetmen)",
+     "metin": "1980'leri özellikle Reagan'ın Amerikan Rüyası'nı yeniden canlandırmaya çalıştığı dönem olduğu için seçti; ona göre \"Marty zamanının ötesindeydi\"."
+    },
+    {
+     "kim": "Josh Safdie (yönetmen)",
+     "metin": "Safdie'ye göre film \"80'lerden anlatılıyor\" (Screen Daily); içinden bir parçası, hikâyeyi yaşlanmış, 60 yaşındaki Marty'nin geriye bakarak anlattığına inanıyor (Dazed)."
+    }
+   ]
+  },
+  {
+   "id": "anlati",
+   "baslik": "Anlatı",
+   "ozet": "Film, gerçek bir masa tenisi oyuncusundan gevşek biçimde esinlenen kurgusal bir hikâye anlatıyor. New York'ta başlayan hikâye, bir şampiyonluk hayaliyle yola çıkan bir kahramanı izliyor.",
+   "maddeler": [
+    {
+     "metin": "Film, New York'ta şüphelenmeyen rakiplerini parayla oyuna çeken masa tenisi oyuncusu Marty Reisman'ın gençliğinden gevşek biçimde esinleniyor; Marty Mauser, Reisman'ın kurgulanmış bir versiyonu. Reisman'ın 1974 tarihli anı kitabı \"The Money Player\"ı Safdie'nin eşi satın almış."
+    },
+    {
+     "metin": "Smithsonian'a göre filmin en doğru yansıttığı unsur, Reisman ile Japon oyuncu Hiroji Satoh arasındaki rekabet (filmde Koto Endo karakteri); 1952 Dünya Şampiyonası'ndaki karşılaşmanın yeri ve turnuvadaki zamanlaması ise değiştirilmiş."
+    },
+    {
+     "metin": "Safdie, Bronstein'la yazma yöntemini şöyle anlatıyor: karakterleri hep istediklerini yapar, bu yüzden \"senaryoyu kurarız, sonra sonuçlarıyla uğraşırız.\"",
+     "kim": "Josh Safdie (yönetmen)"
+    },
+    {
+     "metin": "Tallerico'ya göre filmin açılışı \"neredeyse bir giriş bölümü\"; ardından Marty bir masa tenisi şampiyonası için yola çıkıyor.",
+     "kim": "Brian Tallerico (eleştirmen)"
+    }
+   ],
+   "neden": [
+    {
+     "kim": "Darius Khondji (görüntü yönetmeni)",
+     "metin": "\"Hikâyeyi yüzler anlatıyor\"; masa tenisi hikâyeyi baştan sona taşıyan bir araç, \"asıl çiçekler oyuncular\"."
+    },
+    {
+     "kim": "Josh Safdie (yönetmen)",
+     "metin": "\"Dönem filmi yapmak istiyorum ama zamansız bir hisle\" (Screen Daily); Safdie'ye göre film 1980'lerden geriye bakarak anlatılıyor."
+    }
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "baslik": "Masa tenisi maçları",
+   "spoiler": false,
+   "ne": "Maçları oyuncular canlı oynadı, topların çoğu gerçek; turnuvalardaki kalabalıkta gerçek masa tenisi şampiyonları var. Masaların üstünde çoğunlukla tek bir ışık var, çevre karanlığa gömülü.",
+   "nasil": "Masanın üstünde çoğunlukla tek bir tungsten (sıcak tonlu akkor) ana ışık (The Playlist); testlerde yüzlere en güzel düşen ışık \"mantar\" lambalar olduğu için onlar seçildi, maç alanı tepedeki bir ışık iskelesinden aydınlatıldı (ASC). Birden çok kamera çok uzun lenslerle önden ya da yandan çekti. Bazı sahnelerde toplar sonradan dijital olarak eklendi.",
+   "etki": "Ekibin amacı: George Bellows'un boks tablolarını andıran, neredeyse resim gibi çerçevelenmiş, sansasyonel değil belgesel gibi bir görüntü (Khondji, görüntü yönetmeni). Yorum: tek ışık oyuncuyu sürekli karanlığın kıyısında tutarak maçları bir spor yayınından çok bir düelloya benzetiyor."
+  },
+  {
+   "baslik": "Harlem Globetrotters montajı",
+   "spoiler": true,
+   "ne": "Marty'nin Harlem Globetrotters ile turneye çıktığı montaj sekansı ve Milton Rockwell ile Paris'teki yüzleşme.",
+   "nasil": "Kurgucu Bronstein'a göre Paris'teki diyalog sahnesi başlangıçta montajın ortasındaydı ve onu \"ikiye bölüyordu\"; sahne, müzik ve montaj başlamadan önce sekansın başına taşınarak sorun çözüldü.",
+   "etki": "Kurgucuya göre montaj, Marty'nin istemediği işi yaparak şehir şehir dolaşırken düşüşünü gösteriyor; daha önce alay ettiği Globetrotters turnesinde olduğu ortaya çıkınca \"kibri bir anda çöküyor\" (Ronald Bronstein, kurgucu)."
+  },
+  {
+   "baslik": "Japonya gösteri maçı",
+   "spoiler": true,
+   "ne": "Filmin doruk noktasındaki Japonya gösteri maçı, Tokyo'da gün ışığında açık havada çekildi.",
+   "nasil": "Tokyo'da gündüz, üç kamera ve az sayıda kişiden oluşan bir Japon ekiple çekildi (Kodak). Safdie'ye göre kurgu \"saat gibi bir hassasiyetle\", Eisenstein ruhunda bir \"şişelenmiş enerji\" zirvesine doğru kuruldu; MovieMaker'ın anlatımına göre ardından tek bir Steadicam (kamerayı titreşimsiz taşıyan gövde askısı) planı temposu değiştiriyor ve planlar uzuyor. Khondji'ye göre kamera Marty'nin yüzünde ve onun bakış açısında kalıyor; sahneye doğaüstü bir hava katacak \"çılgın, numara açılar\" istemediler.",
+   "etki": "Safdie'ye göre Marty, umutsuz Japon seyirciler ve şaşkın Milton arasında gidip gelen paralel kurgu (farklı yerlerdeki olayları dönüşümlü gösteren kurgu) izleyiciyi gördüğünü sorgulamaya itiyor; uzayan planlar izleyiciyi \"içgüdüsel bir düşünme\" hâline sokuyor. Khondji sahneyi \"sahteliğe ve sahte haberlere karşı çok güzel bir duruş\" olarak tanımlıyor. Yorum: biriken enerji tek planla boşaltılınca seyirci de karakterle birlikte nefes alıyor."
+  }
+ ],
+ "karsilastirma": [
+  {
+   "metin": "Josh Safdie'nin 2008'deki ilk filminden beri kardeşi Benny Safdie olmadan yönettiği ilk film; Benny aynı dönemde The Smashing Machine'i yönetti. Josh'a göre masa tenisi kendisi için önemliydi, kardeşi için değil: \"Elbette duygusal olarak farklıydı.\"",
+   "kim": "Josh Safdie (yönetmen)"
+  },
+  {
+   "metin": "Uncut Gems'tekinden de uzun lenslerle çekildi ama \"Uncut Gems'i çektiğimiz aciliyetle\"; Jack Fisk dekorları neredeyse her yöne tasarlasa da \"kostümlerin ve dekorların güzelliğine bakmadan, sonuç için çektik\".",
+   "kim": "Darius Khondji (görüntü yönetmeni)"
+  },
+  {
+   "metin": "Besteci Daniel Lopatin, Safdie'lerin Good Time ve Uncut Gems filmlerinin müziğini de yapmıştı."
+  },
+  {
+   "metin": "Debruge'e göre Safdie'lerin önceki filmleri Good Time ve Uncut Gems \"neredeyse gerçek zamanlı panik atak gerilimleri\"ydi; Marty'yi, Uncut Gems'te Adam Sandler'ın canlandırdığı, sınırda yaşayan karakterle yan yana koyuyor.",
+   "kim": "Peter Debruge (eleştirmen)"
+  }
+ ],
+ "olcumler": [
+  {
+   "ad": "Ortalama plan süresi",
+   "deger": "bulunamadı"
+  },
+  {
+   "ad": "Medyan plan süresi",
+   "deger": "bulunamadı"
+  },
+  {
+   "ad": "Plan sayısı",
+   "deger": "bulunamadı (Bronstein'ın kaba hesabında 200 sahne geçiyor; plan sayısı değil)"
+  },
+  {
+   "ad": "En-boy oranı",
+   "deger": "2.39:1"
+  },
+  {
+   "ad": "Film / kamera",
+   "deger": "4-perf 35 mm anamorfik, Kodak Vision3 500T 5219; Arricam LT, ST, SR (bazı planlar dijital); 35 mm ve 70 mm gösterim kopyaları"
+  },
+  {
+   "ad": "Lensler",
+   "deger": "Panavision C ve B Series anamorfik, Optica Elite; orta planlarda 65/75/100 mm, sık kullanılan bir 360 mm, uzun zumlar; en geniş 40 mm"
+  },
+  {
+   "ad": "Süre",
+   "deger": "149 dk 30 sn (BBFC, sinema versiyonu)"
+  }
+ ],
+ "farkliOkumalar": [
+  {
+   "soru": "Bu sadece \"ping-pong'lu Uncut Gems\" mi?",
+   "metin": "Tallerico'ya göre bu kısaltma indirgeyici: iki film izleyiciyi sarsmaya yönelik aynı film dilini paylaşsa da Muhteşem Marty \"basit bir yankı\" değil.",
+   "kim": "Brian Tallerico",
+   "kimdir": "eleştirmen, RogerEbert.com"
+  },
+  {
+   "soru": "1952'de 80'ler şarkıları uyumsuz değil mi?",
+   "metin": "Debruge, dönemle uyumsuz 80'ler marşlarının yarı ironik biçimde kullanıldığını ve Lopatin'in düzensiz nabızlı müziğinin bunları tamamladığını yazıyor; Tallerico ise müziğin ve şarkıların başlı başına bir karaktere dönüştüğünü, bu yerinden edilmişliğin izleyiciyi şaşırtmak için kasıtlı olduğunu söylüyor.",
+   "kim": "Peter Debruge; Brian Tallerico",
+   "kimdir": "eleştirmenler, Variety; RogerEbert.com"
+  },
+  {
+   "soru": "Kamera Marty'ye yetişebiliyor mu?",
+   "metin": "Tallerico'ya göre Safdie ve Bronstein'ın kurgusu \"kusursuz\", kamera kahramanına yetişmekte zorlanıyor gibi ve film \"yüzlerce küçük kararla\" başarıya ulaşıyor.",
+   "kim": "Brian Tallerico",
+   "kimdir": "eleştirmen, RogerEbert.com"
+  }
+ ],
+ "sources": [
+  {
+   "ad": "American Cinematographer – Darius Khondji röportajı",
+   "url": "https://theasc.com/article/marty-supreme-cinematography-khondji/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Kodak Filmmaker Stories – Marty Supreme",
+   "url": "https://www.kodak.com/en/motion/blog-post/marty-supreme/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "The Film Stage – Darius Khondji röportajı",
+   "url": "https://thefilmstage.com/the-story-is-told-by-faces-darius-khondji-on-the-cinematography-of-marty-supreme-and-his-prolific-year",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "The Playlist – Darius Khondji röportajı",
+   "url": "https://theplaylist.net/darius-khondji-on-marty-supreme-reuniting-with-josh-safdie-letting-timothee-chalamet-dance-with-the-light-and-se7en-interview-20251223/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Art of the Cut (Boris FX) – Bronstein & Safdie",
+   "url": "https://borisfx.com/blog/aotc/art-of-the-cut-marty-supreme/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "MovieMaker (Yahoo yeniden yayını) – Bronstein & Safdie kurgu röportajı",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/ronald-bronstein-josh-safdie-editing-224020365.html",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Los Angeles Times 'One Shot' (AOL yeniden yayını) – Khondji",
+   "url": "https://www.aol.com/news/one-shot-inside-marty-supremes-110000327.html",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Motion Picture Association – Daniel Lopatin röportajı",
+   "url": "https://www.motionpictures.org/2026/01/marty-supreme-composer-daniel-lopatin-on-blending-synths-orchestra-for-timothee-chalamets-ultra-ambitious-striver/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Post Magazine – Marty Supreme ses ve müzik",
+   "url": "https://www.postmagazine.com/Publications/Post-Magazine/2026/January-February-2026/Soundtrack-I-Marty-Supreme-I-.aspx",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Dazed – Josh Safdie röportajı",
+   "url": "https://www.dazeddigital.com/film-tv/article/69326/1/josh-safdie-marty-supreme-one-dream-interview-timothee-chalamet-2025",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Screen Daily – Josh Safdie röportajı",
+   "url": "https://www.screendaily.com/interviews/josh-safdie-on-working-with-a-bigger-budget-on-marty-supreme-and-why-timothee-chalamet-was-perfect-for-outcast-lead-role/5212305.article",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "NME – Marty Supreme film şarkıları listesi",
+   "url": "https://www.nme.com/news/film/every-song-on-the-marty-supreme-soundtrack-3922003",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Smithsonian Magazine – Marty Reisman",
+   "url": "https://www.smithsonianmag.com/history/how-marty-reisman-the-real-life-inspiration-behind-marty-supreme-revolutionized-the-sport-of-table-tennis-180987879/",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "BBFC – Marty Supreme",
+   "url": "https://www.bbfc.co.uk/release/marty-supreme-q29sbgvjdglvbjpwwc0xmdmymju1",
+   "spoiler": false,
+   "rol": "birincil"
+  },
+  {
+   "ad": "Variety – Peter Debruge eleştirisi (eleştirmen)",
+   "url": "https://au.variety.com/2025/film/reviews/marty-supreme-review-timothee-chalamet-josh-safdie-30516/",
+   "spoiler": true,
+   "rol": "birincil"
+  },
+  {
+   "ad": "RogerEbert.com – Brian Tallerico eleştirisi (eleştirmen)",
+   "url": "https://www.rogerebert.com/reviews/marty-supreme-movie-review-2025",
+   "spoiler": false,
+   "rol": "birincil"
+  }
+ ],
+ "trAd": "Muhteşem Marty"
+}
